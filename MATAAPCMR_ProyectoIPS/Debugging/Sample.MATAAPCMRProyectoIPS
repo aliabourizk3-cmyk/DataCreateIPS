@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<exampleModel xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" dslVersion="1.0.0.0" Id="24f3c8ea-7d18-4ec0-9514-6a64a0bc2bae" xmlns="http://schemas.microsoft.com/dsltools/MATAAPCMR_ProyectoIPS">
+  <elements>
+    <exampleElement Id="91a52357-38bc-4a3b-af3e-e8e4cb39bed9" name="ExampleElement1">
+      <targets>
+        <exampleElementMoniker name="/24f3c8ea-7d18-4ec0-9514-6a64a0bc2bae/ExampleElement2" />
+      </targets>
+    </exampleElement>
+    <exampleElement Id="69fd6d6a-e276-4122-8697-12b04422431f" name="ExampleElement2" />
+  </elements>
+</exampleModel>

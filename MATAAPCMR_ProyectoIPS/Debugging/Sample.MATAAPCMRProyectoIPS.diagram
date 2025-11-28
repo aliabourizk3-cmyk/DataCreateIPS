@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<mATAAPCMR_ProyectoIPSDiagram dslVersion="1.0.0.0" Id="36450b5e-1c0f-4b50-bc87-c36309fc359b" absoluteBounds="0, 0, 11, 8.5" name="Sample">
+  <exampleModelMoniker Id="24f3c8ea-7d18-4ec0-9514-6a64a0bc2bae" />
+  <nestedChildShapes>
+    <exampleShape Id="9999cc39-7d62-4bfd-b08c-2f93b66db785" absoluteBounds="0.5, 1.75, 2, 0.75">
+      <exampleElementMoniker name="/24f3c8ea-7d18-4ec0-9514-6a64a0bc2bae/ExampleElement1" />
+    </exampleShape>
+    <exampleShape Id="5dd2ed30-bf74-4ac0-809e-fcb268f6aa57" absoluteBounds="3, 0.5, 2, 0.75">
+      <exampleElementMoniker name="/24f3c8ea-7d18-4ec0-9514-6a64a0bc2bae/ExampleElement2" />
+    </exampleShape>
+    <exampleConnector Id="a529f0cb-3c99-4a8c-9089-49bc2905c7e9" edgePoints="[(1.5 : 1.75); (1.5 : 0.875); (3 : 0.875)]" fixedFrom="Algorithm" fixedTo="Algorithm" TargetRelationshipDomainClassId="38c0b51f-e4c0-488f-ac7b-87fc51360878">
+      <nodes>
+        <exampleShapeMoniker Id="9999cc39-7d62-4bfd-b08c-2f93b66db785" />
+        <exampleShapeMoniker Id="5dd2ed30-bf74-4ac0-809e-fcb268f6aa57" />
+      </nodes>
+    </exampleConnector>
+  </nestedChildShapes>
+</mATAAPCMR_ProyectoIPSDiagram>
