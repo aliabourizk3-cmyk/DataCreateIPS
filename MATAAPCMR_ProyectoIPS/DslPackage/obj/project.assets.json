@@ -15937,17 +15937,17 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\UPM\\.nuget\\packages\\": {},
+    "C:\\Users\\pauca\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\DslPackage.csproj",
+      "projectUniqueName": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\DslPackage.csproj",
       "projectName": "UPM_IPS.MATAAPCMR_ProyectoIPS.DslPackage",
-      "projectPath": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\DslPackage.csproj",
-      "packagesPath": "C:\\Users\\UPM\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\obj\\",
+      "projectPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\DslPackage.csproj",
+      "packagesPath": "C:\\Users\\pauca\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\DslPackage\\obj\\",
       "projectStyle": "PackageReference",
       "skipContentFileWrite": true,
       "UsingMicrosoftNETSdk": false,
@@ -15955,7 +15955,7 @@
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\UPM\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\pauca\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -15969,8 +15969,8 @@
       "frameworks": {
         "net472": {
           "projectReferences": {
-            "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {
-              "projectPath": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj"
+            "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {
+              "projectPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj"
             }
           }
         }

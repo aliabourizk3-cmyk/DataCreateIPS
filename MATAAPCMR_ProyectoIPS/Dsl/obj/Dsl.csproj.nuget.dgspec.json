@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {}
+    "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {}
   },
   "projects": {
-    "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {
+    "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj",
+        "projectUniqueName": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj",
         "projectName": "UPM_IPS.MATAAPCMR_ProyectoIPS.Dsl",
-        "projectPath": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj",
-        "packagesPath": "C:\\Users\\UPM\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\UPM\\Desktop\\IPS\\MATAAPCMR_ProyectoIPS\\Dsl\\obj\\",
+        "projectPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\Dsl.csproj",
+        "packagesPath": "C:\\Users\\pauca\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Dsl\\obj\\",
         "projectStyle": "PackageReference",
         "skipContentFileWrite": true,
         "UsingMicrosoftNETSdk": false,
@@ -19,7 +19,7 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\UPM\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\pauca\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

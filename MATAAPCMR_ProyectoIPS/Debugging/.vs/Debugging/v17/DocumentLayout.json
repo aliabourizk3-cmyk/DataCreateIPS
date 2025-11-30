@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Debugging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40C96B50-CD00-4909-82DB-DACFDBCED771}|Debugging.csproj|c:\\users\\pauca\\documents\\uni\\2025_2026\\ips\\practicaips\\datacreateips\\mataapcmr_proyectoips\\debugging\\sample.mataapcmrproyectoips||{A559A79D-AA50-40F1-92BB-C4005A60533F}|",
+      "RelativeMoniker": "D:0:0:{40C96B50-CD00-4909-82DB-DACFDBCED771}|Debugging.csproj|solutionrelative:sample.mataapcmrproyectoips||{A559A79D-AA50-40F1-92BB-C4005A60533F}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sample.MATAAPCMRProyectoIPS",
+              "DocumentMoniker": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Debugging\\Sample.MATAAPCMRProyectoIPS",
+              "RelativeDocumentMoniker": "Sample.MATAAPCMRProyectoIPS",
+              "ToolTip": "C:\\Users\\pauca\\Documents\\Uni\\2025_2026\\IPS\\PracticaIPS\\DataCreateIPS\\MATAAPCMR_ProyectoIPS\\Debugging\\Sample.MATAAPCMRProyectoIPS",
+              "RelativeToolTip": "Sample.MATAAPCMRProyectoIPS",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T18:58:03.631Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

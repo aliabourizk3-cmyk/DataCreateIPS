@@ -1,0 +1,17 @@
+﻿<!--DSL Tools Language Template-->
+<VSTemplate Version="3.0.0" Type="Item" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TemplateData>
+		<TemplateID>{7c81a136-04c8-4c43-8cd2-a7dd9e26ab55}</TemplateID>
+		<Name Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="103"/>
+		<Description Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="102"/>
+		<Icon Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="201" />
+		<ProjectType>VisualBasic</ProjectType>
+		<SortOrder>360</SortOrder>
+		<DefaultName>MATAAPCMR_ProyectoIPS.MATAAPCMRProyectoIPS</DefaultName>
+	</TemplateData>
+	<TemplateContent>
+		<ProjectItem TargetFileName="$fileinputname$.MATAAPCMRProyectoIPS">MATAAPCMRProyectoIPS.MATAAPCMRProyectoIPS</ProjectItem>
+		<ProjectItem TargetFileName="$fileinputname$.MATAAPCMRProyectoIPS.diagram">MATAAPCMRProyectoIPS.diagram</ProjectItem>
+	</TemplateContent>
+</VSTemplate>
+

@@ -1,0 +1,32 @@
+﻿<VSTemplateManifest Version="1.0" Locale="1033" xmlns="http://schemas.microsoft.com/developer/vstemplatemanifest/2015">
+  <VSTemplateContainer TemplateType="Item">
+    <RelativePathOnDisk>CSharp\1033\MATAAPCMR_ProyectoIPS</RelativePathOnDisk>
+    <TemplateFileName>CSharp.vstemplate</TemplateFileName>
+    <VSTemplateHeader>
+      <TemplateData xmlns="http://schemas.microsoft.com/developer/vstemplate/2005">
+        <TemplateID>{c32a1ca3-60ba-47b0-a6e3-cb7684490293}</TemplateID>
+        <Name Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="103" />
+        <Description Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="102" />
+        <Icon Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="201" />
+        <ProjectType>CSharp</ProjectType>
+        <SortOrder>360</SortOrder>
+        <DefaultName>MATAAPCMR_ProyectoIPS.MATAAPCMRProyectoIPS</DefaultName>
+      </TemplateData>
+    </VSTemplateHeader>
+  </VSTemplateContainer>
+  <VSTemplateContainer TemplateType="Item">
+    <RelativePathOnDisk>VisualBasic\1033\MATAAPCMR_ProyectoIPS</RelativePathOnDisk>
+    <TemplateFileName>VisualBasic.vstemplate</TemplateFileName>
+    <VSTemplateHeader>
+      <TemplateData xmlns="http://schemas.microsoft.com/developer/vstemplate/2005">
+        <TemplateID>{7c81a136-04c8-4c43-8cd2-a7dd9e26ab55}</TemplateID>
+        <Name Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="103" />
+        <Description Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="102" />
+        <Icon Package="{f12f184f-1c3a-4e17-a4e0-cf601fe87450}" ID="201" />
+        <ProjectType>VisualBasic</ProjectType>
+        <SortOrder>360</SortOrder>
+        <DefaultName>MATAAPCMR_ProyectoIPS.MATAAPCMRProyectoIPS</DefaultName>
+      </TemplateData>
+    </VSTemplateHeader>
+  </VSTemplateContainer>
+</VSTemplateManifest>
