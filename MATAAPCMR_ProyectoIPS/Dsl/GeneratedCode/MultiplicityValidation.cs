@@ -13,6 +13,30 @@ using DslValidation = global::Microsoft.VisualStudio.Modeling.Validation;
 namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 {
 	[DslValidation::ValidationState(DslValidation::ValidationState.Enabled)]
+	public partial class RelacionBinaria
+	{
+		/// <summary>
+		/// Checks that the relationships that have a multiplicity of One or OneMany do actually have a link.
+		/// </summary>
+		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode", Justification = "Generated code.")]
+		[DslValidation::ValidationMethod(DslValidation::ValidationCategories.Open | DslValidation::ValidationCategories.Save | DslValidation::ValidationCategories.Menu)]
+		private void ValidateRelacionBinariaMultiplicity (DslValidation::ValidationContext context)
+		{
+			if (this.Entidad.Count == 0)
+			{
+				context.LogViolation(DslValidation::ViolationType.Error,
+					string.Format(global::System.Globalization.CultureInfo.CurrentCulture, 
+						UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel.SingletonResourceManager.GetString("MinimumMultiplicityMissingLink"), 
+						"RelacionBinaria", "", "Entidad"),
+						"DSL0001", this);
+			}
+		} // ValidateRelacionBinariaMultiplicity
+	} // class RelacionBinaria
+} // UPM_IPS.MATAAPCMR_ProyectoIPS
+
+namespace UPM_IPS.MATAAPCMR_ProyectoIPS
+{
+	[DslValidation::ValidationState(DslValidation::ValidationState.Enabled)]
 	public partial class Entidad
 	{
 		/// <summary>
@@ -22,7 +46,15 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		[DslValidation::ValidationMethod(DslValidation::ValidationCategories.Open | DslValidation::ValidationCategories.Save | DslValidation::ValidationCategories.Menu)]
 		private void ValidateEntidadMultiplicity (DslValidation::ValidationContext context)
 		{
-			if (this.RelacionBinaria == null)
+			if (this.ClavePrimaria == null)
+			{
+				context.LogViolation(DslValidation::ViolationType.Error,
+					string.Format(global::System.Globalization.CultureInfo.CurrentCulture, 
+						UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel.SingletonResourceManager.GetString("MinimumMultiplicityMissingLink"), 
+						"Entidad", "", "ClavePrimaria"),
+						"DSL0001", this);
+			}
+			if (this.RelacionBinaria.Count == 0)
 			{
 				context.LogViolation(DslValidation::ViolationType.Error,
 					string.Format(global::System.Globalization.CultureInfo.CurrentCulture, 

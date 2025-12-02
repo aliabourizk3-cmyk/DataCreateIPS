@@ -70,7 +70,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				typeof(DERAWebBDModel),
 				typeof(ClavePrimaria),
 				typeof(RelacionBinaria),
-				typeof(Cardinalidad),
 				typeof(AtributosRelacion),
 				typeof(RestriccionDominio),
 				typeof(EstiloPortalWeb),
@@ -91,8 +90,22 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				typeof(AtributoEntidadTieneEstiloCampoFormulario),
 				typeof(AtributosRelacionTieneEstiloCampoFormulario),
 				typeof(ClavePrimariaTieneEstiloCampoFormulario),
-				typeof(RelacionBinariaReferenciasEntidad),
+				typeof(EntidadReferencesRelacionBinaria),
+				typeof(EntidadReferencesTargetEntidad),
 				typeof(MATAAPCMR_ProyectoIPSDiagram),
+				typeof(RelBinConnector),
+				typeof(EntAtrConnector),
+				typeof(EntClaveConnector),
+				typeof(EntRelConnector),
+				typeof(EntEntConnector),
+				typeof(MetaforaClavePrimaria),
+				typeof(MetaforaAtributoRel),
+				typeof(MetaforaEntidad),
+				typeof(MetaforaAtributoEnt),
+				typeof(MetaforaRelBinaria),
+				typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.FixUpDiagram),
+				typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DecoratorPropertyChanged),
+				typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ConnectorRolePlayerChanged),
 			};
 		}
 		/// <summary>
@@ -108,8 +121,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				new DomainMemberInfo(typeof(ClavePrimaria), "TipoDato", ClavePrimaria.TipoDatoDomainPropertyId, typeof(ClavePrimaria.TipoDatoPropertyHandler)),
 				new DomainMemberInfo(typeof(ClavePrimaria), "Longitud", ClavePrimaria.LongitudDomainPropertyId, typeof(ClavePrimaria.LongitudPropertyHandler)),
 				new DomainMemberInfo(typeof(RelacionBinaria), "Nombre", RelacionBinaria.NombreDomainPropertyId, typeof(RelacionBinaria.NombrePropertyHandler)),
-				new DomainMemberInfo(typeof(Cardinalidad), "Min", Cardinalidad.MinDomainPropertyId, typeof(Cardinalidad.MinPropertyHandler)),
-				new DomainMemberInfo(typeof(Cardinalidad), "Max", Cardinalidad.MaxDomainPropertyId, typeof(Cardinalidad.MaxPropertyHandler)),
 				new DomainMemberInfo(typeof(AtributosRelacion), "Nombre", AtributosRelacion.NombreDomainPropertyId, typeof(AtributosRelacion.NombrePropertyHandler)),
 				new DomainMemberInfo(typeof(AtributosRelacion), "TipoDato", AtributosRelacion.TipoDatoDomainPropertyId, typeof(AtributosRelacion.TipoDatoPropertyHandler)),
 				new DomainMemberInfo(typeof(AtributosRelacion), "Longitud", AtributosRelacion.LongitudDomainPropertyId, typeof(AtributosRelacion.LongitudPropertyHandler)),
@@ -137,6 +148,10 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				new DomainMemberInfo(typeof(AtributoEntidad), "EsNulo", AtributoEntidad.EsNuloDomainPropertyId, typeof(AtributoEntidad.EsNuloPropertyHandler)),
 				new DomainMemberInfo(typeof(AtributoEntidad), "TipoDato", AtributoEntidad.TipoDatoDomainPropertyId, typeof(AtributoEntidad.TipoDatoPropertyHandler)),
 				new DomainMemberInfo(typeof(AtributoEntidad), "EsRepetido", AtributoEntidad.EsRepetidoDomainPropertyId, typeof(AtributoEntidad.EsRepetidoPropertyHandler)),
+				new DomainMemberInfo(typeof(EntidadReferencesRelacionBinaria), "cardinalidadArriba", EntidadReferencesRelacionBinaria.cardinalidadArribaDomainPropertyId, typeof(EntidadReferencesRelacionBinaria.cardinalidadArribaPropertyHandler)),
+				new DomainMemberInfo(typeof(EntidadReferencesTargetEntidad), "cardinalidadOrigin", EntidadReferencesTargetEntidad.cardinalidadOriginDomainPropertyId, typeof(EntidadReferencesTargetEntidad.cardinalidadOriginPropertyHandler)),
+				new DomainMemberInfo(typeof(EntidadReferencesTargetEntidad), "cardinalidadTarget", EntidadReferencesTargetEntidad.cardinalidadTargetDomainPropertyId, typeof(EntidadReferencesTargetEntidad.cardinalidadTargetPropertyHandler)),
+				new DomainMemberInfo(typeof(EntidadReferencesTargetEntidad), "nombreRel", EntidadReferencesTargetEntidad.nombreRelDomainPropertyId, typeof(EntidadReferencesTargetEntidad.nombreRelPropertyHandler)),
 			};
 		}
 		/// <summary>
@@ -173,8 +188,10 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				new DomainRolePlayerInfo(typeof(AtributosRelacionTieneEstiloCampoFormulario), "EstiloCampoFormulario", AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId),
 				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneEstiloCampoFormulario), "ClavePrimaria", ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId),
 				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneEstiloCampoFormulario), "EstiloCampoFormulario", ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(RelacionBinariaReferenciasEntidad), "RelacionBinaria", RelacionBinariaReferenciasEntidad.RelacionBinariaDomainRoleId),
-				new DomainRolePlayerInfo(typeof(RelacionBinariaReferenciasEntidad), "Entidad", RelacionBinariaReferenciasEntidad.EntidadDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesRelacionBinaria), "Entidad", EntidadReferencesRelacionBinaria.EntidadDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesRelacionBinaria), "RelacionBinaria", EntidadReferencesRelacionBinaria.RelacionBinariaDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesTargetEntidad), "SourceEntidad", EntidadReferencesTargetEntidad.SourceEntidadDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesTargetEntidad), "TargetEntidad", EntidadReferencesTargetEntidad.TargetEntidadDomainRoleId),
 			};
 		}
 		#endregion
@@ -196,19 +213,28 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	
 			if (createElementMap == null)
 			{
-				createElementMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(12);
+				createElementMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(21);
 				createElementMap.Add(typeof(DERAWebBDModel), 0);
 				createElementMap.Add(typeof(ClavePrimaria), 1);
 				createElementMap.Add(typeof(RelacionBinaria), 2);
-				createElementMap.Add(typeof(Cardinalidad), 3);
-				createElementMap.Add(typeof(AtributosRelacion), 4);
-				createElementMap.Add(typeof(RestriccionDominio), 5);
-				createElementMap.Add(typeof(EstiloPortalWeb), 6);
-				createElementMap.Add(typeof(EstiloPaginaWeb), 7);
-				createElementMap.Add(typeof(EstiloCampoFormulario), 8);
-				createElementMap.Add(typeof(Entidad), 9);
-				createElementMap.Add(typeof(AtributoEntidad), 10);
-				createElementMap.Add(typeof(MATAAPCMR_ProyectoIPSDiagram), 11);
+				createElementMap.Add(typeof(AtributosRelacion), 3);
+				createElementMap.Add(typeof(RestriccionDominio), 4);
+				createElementMap.Add(typeof(EstiloPortalWeb), 5);
+				createElementMap.Add(typeof(EstiloPaginaWeb), 6);
+				createElementMap.Add(typeof(EstiloCampoFormulario), 7);
+				createElementMap.Add(typeof(Entidad), 8);
+				createElementMap.Add(typeof(AtributoEntidad), 9);
+				createElementMap.Add(typeof(MATAAPCMR_ProyectoIPSDiagram), 10);
+				createElementMap.Add(typeof(RelBinConnector), 11);
+				createElementMap.Add(typeof(EntAtrConnector), 12);
+				createElementMap.Add(typeof(EntClaveConnector), 13);
+				createElementMap.Add(typeof(EntRelConnector), 14);
+				createElementMap.Add(typeof(EntEntConnector), 15);
+				createElementMap.Add(typeof(MetaforaClavePrimaria), 16);
+				createElementMap.Add(typeof(MetaforaAtributoRel), 17);
+				createElementMap.Add(typeof(MetaforaEntidad), 18);
+				createElementMap.Add(typeof(MetaforaAtributoEnt), 19);
+				createElementMap.Add(typeof(MetaforaRelBinaria), 20);
 			}
 			int index;
 			if (!createElementMap.TryGetValue(elementType, out index))
@@ -225,15 +251,24 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				case 0: return new DERAWebBDModel(partition, propertyAssignments);
 				case 1: return new ClavePrimaria(partition, propertyAssignments);
 				case 2: return new RelacionBinaria(partition, propertyAssignments);
-				case 3: return new Cardinalidad(partition, propertyAssignments);
-				case 4: return new AtributosRelacion(partition, propertyAssignments);
-				case 5: return new RestriccionDominio(partition, propertyAssignments);
-				case 6: return new EstiloPortalWeb(partition, propertyAssignments);
-				case 7: return new EstiloPaginaWeb(partition, propertyAssignments);
-				case 8: return new EstiloCampoFormulario(partition, propertyAssignments);
-				case 9: return new Entidad(partition, propertyAssignments);
-				case 10: return new AtributoEntidad(partition, propertyAssignments);
-				case 11: return new MATAAPCMR_ProyectoIPSDiagram(partition, propertyAssignments);
+				case 3: return new AtributosRelacion(partition, propertyAssignments);
+				case 4: return new RestriccionDominio(partition, propertyAssignments);
+				case 5: return new EstiloPortalWeb(partition, propertyAssignments);
+				case 6: return new EstiloPaginaWeb(partition, propertyAssignments);
+				case 7: return new EstiloCampoFormulario(partition, propertyAssignments);
+				case 8: return new Entidad(partition, propertyAssignments);
+				case 9: return new AtributoEntidad(partition, propertyAssignments);
+				case 10: return new MATAAPCMR_ProyectoIPSDiagram(partition, propertyAssignments);
+				case 11: return new RelBinConnector(partition, propertyAssignments);
+				case 12: return new EntAtrConnector(partition, propertyAssignments);
+				case 13: return new EntClaveConnector(partition, propertyAssignments);
+				case 14: return new EntRelConnector(partition, propertyAssignments);
+				case 15: return new EntEntConnector(partition, propertyAssignments);
+				case 16: return new MetaforaClavePrimaria(partition, propertyAssignments);
+				case 17: return new MetaforaAtributoRel(partition, propertyAssignments);
+				case 18: return new MetaforaEntidad(partition, propertyAssignments);
+				case 19: return new MetaforaAtributoEnt(partition, propertyAssignments);
+				case 20: return new MetaforaRelBinaria(partition, propertyAssignments);
 				default: return null;
 			}
 		}
@@ -256,7 +291,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	
 			if (createElementLinkMap == null)
 			{
-				createElementLinkMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(14);
+				createElementLinkMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(15);
 				createElementLinkMap.Add(typeof(DERAWebBDModelTieneEntidad), 0);
 				createElementLinkMap.Add(typeof(DERAWebBDModelTieneRelacionBinaria), 1);
 				createElementLinkMap.Add(typeof(DERAWebBDModelTieneEstiloPortalWeb), 2);
@@ -270,7 +305,8 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				createElementLinkMap.Add(typeof(AtributoEntidadTieneEstiloCampoFormulario), 10);
 				createElementLinkMap.Add(typeof(AtributosRelacionTieneEstiloCampoFormulario), 11);
 				createElementLinkMap.Add(typeof(ClavePrimariaTieneEstiloCampoFormulario), 12);
-				createElementLinkMap.Add(typeof(RelacionBinariaReferenciasEntidad), 13);
+				createElementLinkMap.Add(typeof(EntidadReferencesRelacionBinaria), 13);
+				createElementLinkMap.Add(typeof(EntidadReferencesTargetEntidad), 14);
 			}
 			int index;
 			if (!createElementLinkMap.TryGetValue(elementLinkType, out index))
@@ -298,7 +334,8 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				case 10: return new AtributoEntidadTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
 				case 11: return new AtributosRelacionTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
 				case 12: return new ClavePrimariaTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
-				case 13: return new RelacionBinariaReferenciasEntidad(partition, roleAssignments, propertyAssignments);
+				case 13: return new EntidadReferencesRelacionBinaria(partition, roleAssignments, propertyAssignments);
+				case 14: return new EntidadReferencesTargetEntidad(partition, roleAssignments, propertyAssignments);
 				default: return null;
 			}
 		}
@@ -379,6 +416,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 					DslModeling::ChainingElementVisitorFilter copyFilter = new DslModeling::ChainingElementVisitorFilter();
 					copyFilter.AddFilter(new MATAAPCMR_ProyectoIPSCopyClosure());
 					copyFilter.AddFilter(new DslModeling::CoreCopyClosure());
+					copyFilter.AddFilter(new DslDiagrams::CoreDesignSurfaceCopyClosure());
 					
 					MATAAPCMR_ProyectoIPSDomainModel.copyClosure = copyFilter;
 				}
@@ -398,6 +436,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 					DslModeling::ChainingElementVisitorFilter removeFilter = new DslModeling::ChainingElementVisitorFilter();
 					removeFilter.AddFilter(new MATAAPCMR_ProyectoIPSDeleteClosure());
 					removeFilter.AddFilter(new DslModeling::CoreDeleteClosure());
+					removeFilter.AddFilter(new DslDiagrams::CoreDesignSurfaceDeleteClosure());
 		
 					MATAAPCMR_ProyectoIPSDomainModel.removeClosure = removeFilter;
 				}
@@ -416,6 +455,9 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			if(store == null) throw new global::System.ArgumentNullException("store");
 			
 			DslModeling::RuleManager ruleManager = store.RuleManager;
+			ruleManager.EnableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.FixUpDiagram));
+			ruleManager.EnableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DecoratorPropertyChanged));
+			ruleManager.EnableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ConnectorRolePlayerChanged));
 		}
 		
 		/// <summary>
@@ -426,6 +468,9 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			if(store == null) throw new global::System.ArgumentNullException("store");
 			
 			DslModeling::RuleManager ruleManager = store.RuleManager;
+			ruleManager.DisableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.FixUpDiagram));
+			ruleManager.DisableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DecoratorPropertyChanged));
+			ruleManager.DisableRule(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ConnectorRolePlayerChanged));
 		}
 		#endregion
 	}

@@ -923,15 +923,15 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		
 		/// <summary>
 		/// Gets a list of Entidad.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.RelacionBinaria
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.RelacionBinaria
 		/// </summary>
 		public virtual DslModeling::LinkedElementCollection<Entidad> Entidad
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return GetRoleCollection<DslModeling::LinkedElementCollection<Entidad>, Entidad>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.RelacionBinariaDomainRoleId);
+				return GetRoleCollection<DslModeling::LinkedElementCollection<Entidad>, Entidad>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.RelacionBinariaDomainRoleId);
 			}
 		}
 		#endregion
@@ -1031,221 +1031,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			// Fall through to base class if this class hasn't handled the unmerge.
 			base.MergeDisconnect(sourceElement);
 		}
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainClass Cardinalidad
-	/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainObjectId("2dd6958a-7729-446b-9ce2-58e655cd88b3")]
-	public partial class Cardinalidad : DslModeling::ModelElement
-	{
-		#region Constructors, domain class Id
-	
-		/// <summary>
-		/// Cardinalidad domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x2dd6958a, 0x7729, 0x446b, 0x9c, 0xe2, 0x58, 0xe6, 0x55, 0xcd, 0x88, 0xb3);
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new element is to be created.</param>
-		/// <param name="propertyAssignments">List of domain property id/value pairs to set once the element is created.</param>
-		public Cardinalidad(DslModeling::Store store, params DslModeling::PropertyAssignment[] propertyAssignments)
-			: this(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new element is to be created.</param>
-		/// <param name="propertyAssignments">List of domain property id/value pairs to set once the element is created.</param>
-		public Cardinalidad(DslModeling::Partition partition, params DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, propertyAssignments)
-		{
-		}
-		#endregion
-		#region Min domain property code
-		
-		/// <summary>
-		/// Min domain property Id.
-		/// </summary>
-		public static readonly global::System.Guid MinDomainPropertyId = new global::System.Guid(0xcbc77883, 0x1517, 0x4276, 0xa2, 0xf9, 0x66, 0x49, 0xcf, 0x5a, 0xe3, 0x4a);
-		
-		/// <summary>
-		/// Storage for Min
-		/// </summary>
-		private global::System.String minPropertyStorage = string.Empty;
-		
-		/// <summary>
-		/// Gets or sets the value of Min domain property.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.Min
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad/Min.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad/Min.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainObjectId("cbc77883-1517-4276-a2f9-6649cf5ae34a")]
-		public global::System.String Min
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return minPropertyStorage;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				MinPropertyHandler.Instance.SetValue(this, value);
-			}
-		}
-		/// <summary>
-		/// Value handler for the Cardinalidad.Min domain property.
-		/// </summary>
-		internal sealed partial class MinPropertyHandler : DslModeling::DomainPropertyValueHandler<Cardinalidad, global::System.String>
-		{
-			private MinPropertyHandler() { }
-		
-			/// <summary>
-			/// Gets the singleton instance of the Cardinalidad.Min domain property value handler.
-			/// </summary>
-			public static readonly MinPropertyHandler Instance = new MinPropertyHandler();
-		
-			/// <summary>
-			/// Gets the Id of the Cardinalidad.Min domain property.
-			/// </summary>
-			public sealed override global::System.Guid DomainPropertyId
-			{
-				[global::System.Diagnostics.DebuggerStepThrough]
-				get
-				{
-					return MinDomainPropertyId;
-				}
-			}
-			
-			/// <summary>
-			/// Gets a strongly-typed value of the property on specified element.
-			/// </summary>
-			/// <param name="element">Element which owns the property.</param>
-			/// <returns>Property value.</returns>
-			public override sealed global::System.String GetValue(Cardinalidad element)
-			{
-				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.minPropertyStorage;
-			}
-		
-			/// <summary>
-			/// Sets property value on an element.
-			/// </summary>
-			/// <param name="element">Element which owns the property.</param>
-			/// <param name="newValue">New property value.</param>
-			public override sealed void SetValue(Cardinalidad element, global::System.String newValue)
-			{
-				if (element == null) throw new global::System.ArgumentNullException("element");
-		
-				global::System.String oldValue = GetValue(element);
-				if (newValue != oldValue)
-				{
-					ValueChanging(element, oldValue, newValue);
-					element.minPropertyStorage = newValue;
-					ValueChanged(element, oldValue, newValue);
-				}
-			}
-		}
-		
-		#endregion
-		#region Max domain property code
-		
-		/// <summary>
-		/// Max domain property Id.
-		/// </summary>
-		public static readonly global::System.Guid MaxDomainPropertyId = new global::System.Guid(0xc991dec0, 0xaea9, 0x4f0a, 0xa8, 0xb5, 0x6d, 0x8a, 0xba, 0xb0, 0x73, 0x9f);
-		
-		/// <summary>
-		/// Storage for Max
-		/// </summary>
-		private global::System.String maxPropertyStorage = string.Empty;
-		
-		/// <summary>
-		/// Gets or sets the value of Max domain property.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.Max
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad/Max.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad/Max.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainObjectId("c991dec0-aea9-4f0a-a8b5-6d8abab0739f")]
-		public global::System.String Max
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return maxPropertyStorage;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				MaxPropertyHandler.Instance.SetValue(this, value);
-			}
-		}
-		/// <summary>
-		/// Value handler for the Cardinalidad.Max domain property.
-		/// </summary>
-		internal sealed partial class MaxPropertyHandler : DslModeling::DomainPropertyValueHandler<Cardinalidad, global::System.String>
-		{
-			private MaxPropertyHandler() { }
-		
-			/// <summary>
-			/// Gets the singleton instance of the Cardinalidad.Max domain property value handler.
-			/// </summary>
-			public static readonly MaxPropertyHandler Instance = new MaxPropertyHandler();
-		
-			/// <summary>
-			/// Gets the Id of the Cardinalidad.Max domain property.
-			/// </summary>
-			public sealed override global::System.Guid DomainPropertyId
-			{
-				[global::System.Diagnostics.DebuggerStepThrough]
-				get
-				{
-					return MaxDomainPropertyId;
-				}
-			}
-			
-			/// <summary>
-			/// Gets a strongly-typed value of the property on specified element.
-			/// </summary>
-			/// <param name="element">Element which owns the property.</param>
-			/// <returns>Property value.</returns>
-			public override sealed global::System.String GetValue(Cardinalidad element)
-			{
-				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.maxPropertyStorage;
-			}
-		
-			/// <summary>
-			/// Sets property value on an element.
-			/// </summary>
-			/// <param name="element">Element which owns the property.</param>
-			/// <param name="newValue">New property value.</param>
-			public override sealed void SetValue(Cardinalidad element, global::System.String newValue)
-			{
-				if (element == null) throw new global::System.ArgumentNullException("element");
-		
-				global::System.String oldValue = GetValue(element);
-				if (newValue != oldValue)
-				{
-					ValueChanging(element, oldValue, newValue);
-					element.maxPropertyStorage = newValue;
-					ValueChanged(element, oldValue, newValue);
-				}
-			}
-		}
-		
 		#endregion
 	}
 }
@@ -3840,22 +3625,58 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 		#endregion
 		#region RelacionBinaria opposite domain role accessor
+		
 		/// <summary>
-		/// Gets or sets RelacionBinaria.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.Entidad
+		/// Gets a list of RelacionBinaria.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.Entidad
 		/// </summary>
-		public virtual RelacionBinaria RelacionBinaria
+		public virtual DslModeling::LinkedElementCollection<RelacionBinaria> RelacionBinaria
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.EntidadDomainRoleId) as RelacionBinaria;
+				return GetRoleCollection<DslModeling::LinkedElementCollection<RelacionBinaria>, RelacionBinaria>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.EntidadDomainRoleId);
+			}
+		}
+		#endregion
+		#region TargetEntidad opposite domain role accessor
+		/// <summary>
+		/// Gets or sets TargetEntidad.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.SourceEntidad
+		/// </summary>
+		public virtual Entidad TargetEntidad
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.SourceEntidadDomainRoleId) as Entidad;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.EntidadDomainRoleId, value);
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.SourceEntidadDomainRoleId, value);
+			}
+		}
+		#endregion
+		#region SourceEntidad opposite domain role accessor
+		/// <summary>
+		/// Gets or sets SourceEntidad.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.TargetEntidad
+		/// </summary>
+		public virtual Entidad SourceEntidad
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.TargetEntidadDomainRoleId) as Entidad;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.TargetEntidadDomainRoleId, value);
 			}
 		}
 		#endregion

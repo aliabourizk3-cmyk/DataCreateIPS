@@ -85,20 +85,6 @@
         </ElementMergeDirective>
       </ElementMergeDirectives>
     </DomainClass>
-    <DomainClass Id="2dd6958a-7729-446b-9ce2-58e655cd88b3" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad" Name="Cardinalidad" DisplayName="Cardinalidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <Properties>
-        <DomainProperty Id="cbc77883-1517-4276-a2f9-6649cf5ae34a" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.Min" Name="Min" DisplayName="Min">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="c991dec0-aea9-4f0a-a8b5-6d8abab0739f" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Cardinalidad.Max" Name="Max" DisplayName="Max">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-    </DomainClass>
     <DomainClass Id="a8f43674-e47e-4a09-a7af-372a3eb93290" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion" Name="AtributosRelacion" DisplayName="Atributos Relacion" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <Properties>
         <DomainProperty Id="a41a52a5-695c-4142-b5b3-dbc8eb746afe" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Nombre" Name="Nombre" DisplayName="Nombre">
@@ -392,7 +378,7 @@
     </DomainRelationship>
     <DomainRelationship Id="c14d2997-9c54-4d38-be17-3e16310f539e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria" Name="EntidadTieneClavePrimaria" DisplayName="Entidad Tiene Clave Primaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
       <Source>
-        <DomainRole Id="2703d54a-4880-4f6d-adc3-19f36be4c46d" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="ClavePrimaria" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Clave Primaria">
+        <DomainRole Id="2703d54a-4880-4f6d-adc3-19f36be4c46d" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="ClavePrimaria" Multiplicity="One" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Clave Primaria">
           <RolePlayer>
             <DomainClassMoniker Name="Entidad" />
           </RolePlayer>
@@ -534,16 +520,56 @@
         </DomainRole>
       </Target>
     </DomainRelationship>
-    <DomainRelationship Id="89827025-68be-446a-8dbb-43e7356b45b6" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad" Name="RelacionBinariaReferenciasEntidad" DisplayName="Relacion Binaria Referencias Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+    <DomainRelationship Id="18059a7f-19c8-4842-b2f3-5d1a6ec7f08a" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria" Name="EntidadReferencesRelacionBinaria" DisplayName="Entidad References Relacion Binaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+      <Properties>
+        <DomainProperty Id="d0209693-4db6-425e-a76b-71ee3716a55c" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.Cardinalidad Arriba" Name="cardinalidadArriba" DisplayName="Cardinalidad Arriba" DefaultValue="0..N">
+          <Type>
+            <ExternalTypeMoniker Name="/System/String" />
+          </Type>
+        </DomainProperty>
+      </Properties>
       <Source>
-        <DomainRole Id="055bc43b-9d8d-4faf-8fdf-67df1c2c8e05" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.RelacionBinaria" Name="RelacionBinaria" DisplayName="Relacion Binaria" PropertyName="Entidad" PropertyDisplayName="Entidad">
+        <DomainRole Id="101417bf-6508-4444-9146-82c78da31236" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="RelacionBinaria" Multiplicity="OneMany" PropertyDisplayName="Relacion Binaria">
           <RolePlayer>
-            <DomainClassMoniker Name="RelacionBinaria" />
+            <DomainClassMoniker Name="Entidad" />
           </RolePlayer>
         </DomainRole>
       </Source>
       <Target>
-        <DomainRole Id="29252a16-47c9-4f43-83c8-577a88b38502" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferenciasEntidad.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="RelacionBinaria" Multiplicity="One" PropertyDisplayName="Relacion Binaria">
+        <DomainRole Id="8d84bb9d-0cd0-4f3d-8ba2-551c79ee45c9" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.RelacionBinaria" Name="RelacionBinaria" DisplayName="Relacion Binaria" PropertyName="Entidad" Multiplicity="OneMany" PropertyDisplayName="Entidad">
+          <RolePlayer>
+            <DomainClassMoniker Name="RelacionBinaria" />
+          </RolePlayer>
+        </DomainRole>
+      </Target>
+    </DomainRelationship>
+    <DomainRelationship Id="07076d55-24a2-44da-bb72-8144acd17ff9" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad" Name="EntidadReferencesTargetEntidad" DisplayName="Entidad References Target Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+      <Properties>
+        <DomainProperty Id="4b324fa3-0a74-428a-9b4b-a91899b09b3d" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.Cardinalidad Origin" Name="cardinalidadOrigin" DisplayName="Cardinalidad Origin">
+          <Type>
+            <ExternalTypeMoniker Name="/System/String" />
+          </Type>
+        </DomainProperty>
+        <DomainProperty Id="a2a41f40-bbdc-4f27-85e3-c03f6a1baf6a" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.Cardinalidad Target" Name="cardinalidadTarget" DisplayName="Cardinalidad Target">
+          <Type>
+            <ExternalTypeMoniker Name="/System/String" />
+          </Type>
+        </DomainProperty>
+        <DomainProperty Id="d5294bc1-a627-48b2-ba4d-b4da56c8f1b9" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.Nombre Rel" Name="nombreRel" DisplayName="Nombre Rel">
+          <Type>
+            <ExternalTypeMoniker Name="/System/String" />
+          </Type>
+        </DomainProperty>
+      </Properties>
+      <Source>
+        <DomainRole Id="d44368b9-18ca-451f-a4c8-4b78fce7c2f4" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.SourceEntidad" Name="SourceEntidad" DisplayName="Source Entidad" PropertyName="TargetEntidad" Multiplicity="ZeroOne" PropertyDisplayName="Target Entidad">
+          <RolePlayer>
+            <DomainClassMoniker Name="Entidad" />
+          </RolePlayer>
+        </DomainRole>
+      </Source>
+      <Target>
+        <DomainRole Id="92cfa730-b50c-4917-8e4b-2760004408b8" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad.TargetEntidad" Name="TargetEntidad" DisplayName="Target Entidad" PropertyName="SourceEntidad" Multiplicity="ZeroOne" PropertyDisplayName="Source Entidad">
           <RolePlayer>
             <DomainClassMoniker Name="Entidad" />
           </RolePlayer>
@@ -610,6 +636,54 @@
       </Literals>
     </DomainEnumeration>
   </Types>
+  <Shapes>
+    <GeometryShape Id="b16dad42-4967-4f8c-9bb1-eb05f62bfacc" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaClavePrimaria" Name="MetaforaClavePrimaria" DisplayName="Metafora Clave Primaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Clave Primaria" InitialHeight="1" Geometry="Ellipse">
+      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
+        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" FontStyle="Underline" />
+      </ShapeHasDecorators>
+    </GeometryShape>
+    <ImageShape Id="0c5e6c35-c0df-4785-b38a-b9a7c5743989" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaRelBinaria" Name="MetaforaRelBinaria" DisplayName="Metafora Rel Binaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Rel Binaria" InitialHeight="1" Image="Resources\romboIcon.bmp">
+      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
+        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
+      </ShapeHasDecorators>
+    </ImageShape>
+    <GeometryShape Id="8c1a2416-9256-4a36-a12a-69264fcb3533" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel" Name="MetaforaAtributoRel" DisplayName="Metafora Atributo Rel" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Atributo Rel" InitialHeight="1" Geometry="Ellipse">
+      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
+        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
+      </ShapeHasDecorators>
+    </GeometryShape>
+    <GeometryShape Id="660dcfa4-ab29-45cd-a840-3c397d3b161a" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad" Name="MetaforaEntidad" DisplayName="Metafora Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Entidad" InitialHeight="1" Geometry="Rectangle">
+      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
+        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
+      </ShapeHasDecorators>
+    </GeometryShape>
+    <GeometryShape Id="c13336cd-6328-46ce-bf51-90990939380d" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoEnt" Name="MetaforaAtributoEnt" DisplayName="Metafora Atributo Ent" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Atributo Ent" InitialHeight="1" Geometry="Ellipse">
+      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
+        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
+      </ShapeHasDecorators>
+    </GeometryShape>
+  </Shapes>
+  <Connectors>
+    <Connector Id="5fc4fce0-bb3d-4c7c-847d-cd6fd79d4049" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelBinConnector" Name="RelBinConnector" DisplayName="Rel Bin Connector" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Rel Bin Connector" />
+    <Connector Id="ab74b01d-ccdc-4ab0-98aa-226d14c4ccd1" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntAtrConnector" Name="EntAtrConnector" DisplayName="Ent Atr Connector" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Ent Atr Connector" />
+    <Connector Id="304c26ad-3e74-4235-93e0-793e3470a2d3" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntClaveConnector" Name="EntClaveConnector" DisplayName="Ent Clave Connector" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Ent Clave Connector" />
+    <Connector Id="09dbc5b5-ff7c-4092-9e85-daa453dc8d0b" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntRelConnector" Name="EntRelConnector" DisplayName="Ent Rel Connector" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Ent Rel Connector">
+      <ConnectorHasDecorators Position="SourceTop" OffsetFromShape="0" OffsetFromLine="0">
+        <TextDecorator Name="cardinalidad" DisplayName="Cardinalidad" DefaultText="cardinalidad" />
+      </ConnectorHasDecorators>
+    </Connector>
+    <Connector Id="134be8a4-db6e-4500-b997-d67dcc3bec7d" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntEntConnector" Name="EntEntConnector" DisplayName="Ent Ent Connector" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Ent Ent Connector">
+      <ConnectorHasDecorators Position="SourceTop" OffsetFromShape="0" OffsetFromLine="0">
+        <TextDecorator Name="cardinalidadOrigin" DisplayName="Cardinalidad Origin" DefaultText="cardinalidadOrigin" />
+      </ConnectorHasDecorators>
+      <ConnectorHasDecorators Position="SourceTop" OffsetFromShape="0" OffsetFromLine="0">
+        <TextDecorator Name="cardinalidadTarget" DisplayName="Cardinalidad Target" DefaultText="cardinalidadTarget" />
+      </ConnectorHasDecorators>
+      <ConnectorHasDecorators Position="SourceTop" OffsetFromShape="0" OffsetFromLine="0">
+        <TextDecorator Name="nombreConn" DisplayName="Nombre Conn" DefaultText="nombreConn" />
+      </ConnectorHasDecorators>
+    </Connector>
+  </Connectors>
   <XmlSerializationBehavior Name="MATAAPCMR_ProyectoIPSSerializationBehavior" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
     <ClassData>
       <XmlClassData TypeName="MATAAPCMR_ProyectoIPSDiagram" MonikerAttributeName="" SerializeId="true" MonikerElementName="MATAAPCMR_ProyectoIPSDiagramMoniker" ElementName="MATAAPCMR_ProyectoIPSDiagram" MonikerTypeName="MATAAPCMR_ProyectoIPSDiagramMoniker">
@@ -658,20 +732,6 @@
           <XmlRelationshipData UseFullForm="true" RoleElementName="atributosRelacioned">
             <DomainRelationshipMoniker Name="RelacionBinariaTieneAtributosRelacion" />
           </XmlRelationshipData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="entidad">
-            <DomainRelationshipMoniker Name="RelacionBinariaReferenciasEntidad" />
-          </XmlRelationshipData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="Cardinalidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerCardinalidad" ElementName="Cardinalidad" MonikerTypeName="MonikerCardinalidad">
-        <DomainClassMoniker Name="Cardinalidad" />
-        <ElementData>
-          <XmlPropertyData XmlName="min">
-            <DomainPropertyMoniker Name="Cardinalidad/Min" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="max">
-            <DomainPropertyMoniker Name="Cardinalidad/Max" />
-          </XmlPropertyData>
         </ElementData>
       </XmlClassData>
       <XmlClassData TypeName="AtributosRelacion" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributosRelacion" ElementName="AtributosRelacion" MonikerTypeName="MonikerAtributosRelacion">
@@ -783,6 +843,12 @@
           <XmlRelationshipData UseFullForm="true" RoleElementName="estiloPaginaWeb">
             <DomainRelationshipMoniker Name="EntidadTieneEstiloPaginaWeb" />
           </XmlRelationshipData>
+          <XmlRelationshipData UseFullForm="true" RoleElementName="relacionBinaria">
+            <DomainRelationshipMoniker Name="EntidadReferencesRelacionBinaria" />
+          </XmlRelationshipData>
+          <XmlRelationshipData UseFullForm="true" RoleElementName="targetEntidad">
+            <DomainRelationshipMoniker Name="EntidadReferencesTargetEntidad" />
+          </XmlRelationshipData>
         </ElementData>
       </XmlClassData>
       <XmlClassData TypeName="AtributoEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributoEntidad" ElementName="AtributoEntidad" MonikerTypeName="MonikerAtributoEntidad">
@@ -850,16 +916,220 @@
       <XmlClassData TypeName="ClavePrimariaTieneEstiloCampoFormulario" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerClavePrimariaTieneEstiloCampoFormulario" ElementName="ClavePrimariaTieneEstiloCampoFormulario" MonikerTypeName="MonikerClavePrimariaTieneEstiloCampoFormulario">
         <DomainRelationshipMoniker Name="ClavePrimariaTieneEstiloCampoFormulario" />
       </XmlClassData>
-      <XmlClassData TypeName="RelacionBinariaReferenciasEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerRelacionBinariaReferenciasEntidad" ElementName="RelacionBinariaReferenciasEntidad" MonikerTypeName="MonikerRelacionBinariaReferenciasEntidad">
-        <DomainRelationshipMoniker Name="RelacionBinariaReferenciasEntidad" />
+      <XmlClassData TypeName="MetaforaClavePrimaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaClavePrimariaMoniker" ElementName="metaforaClavePrimaria" MonikerTypeName="MetaforaClavePrimariaMoniker">
+        <GeometryShapeMoniker Name="MetaforaClavePrimaria" />
+      </XmlClassData>
+      <XmlClassData TypeName="MetaforaRelBinaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaRelBinariaMoniker" ElementName="metaforaRelBinaria" MonikerTypeName="MetaforaRelBinariaMoniker">
+        <ImageShapeMoniker Name="MetaforaRelBinaria" />
+      </XmlClassData>
+      <XmlClassData TypeName="MetaforaAtributoRel" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaAtributoRelMoniker" ElementName="metaforaAtributoRel" MonikerTypeName="MetaforaAtributoRelMoniker">
+        <GeometryShapeMoniker Name="MetaforaAtributoRel" />
+      </XmlClassData>
+      <XmlClassData TypeName="EntidadReferencesRelacionBinaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesRelacionBinariaMoniker" ElementName="entidadReferencesRelacionBinaria" MonikerTypeName="EntidadReferencesRelacionBinariaMoniker">
+        <DomainRelationshipMoniker Name="EntidadReferencesRelacionBinaria" />
+        <ElementData>
+          <XmlPropertyData XmlName="cardinalidadArriba">
+            <DomainPropertyMoniker Name="EntidadReferencesRelacionBinaria/cardinalidadArriba" />
+          </XmlPropertyData>
+        </ElementData>
+      </XmlClassData>
+      <XmlClassData TypeName="EntidadReferencesTargetEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesTargetEntidadMoniker" ElementName="entidadReferencesTargetEntidad" MonikerTypeName="EntidadReferencesTargetEntidadMoniker">
+        <DomainRelationshipMoniker Name="EntidadReferencesTargetEntidad" />
+        <ElementData>
+          <XmlPropertyData XmlName="cardinalidadOrigin">
+            <DomainPropertyMoniker Name="EntidadReferencesTargetEntidad/cardinalidadOrigin" />
+          </XmlPropertyData>
+          <XmlPropertyData XmlName="cardinalidadTarget">
+            <DomainPropertyMoniker Name="EntidadReferencesTargetEntidad/cardinalidadTarget" />
+          </XmlPropertyData>
+          <XmlPropertyData XmlName="nombreRel">
+            <DomainPropertyMoniker Name="EntidadReferencesTargetEntidad/nombreRel" />
+          </XmlPropertyData>
+        </ElementData>
+      </XmlClassData>
+      <XmlClassData TypeName="MetaforaEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaEntidadMoniker" ElementName="metaforaEntidad" MonikerTypeName="MetaforaEntidadMoniker">
+        <GeometryShapeMoniker Name="MetaforaEntidad" />
+      </XmlClassData>
+      <XmlClassData TypeName="MetaforaAtributoEnt" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaAtributoEntMoniker" ElementName="metaforaAtributoEnt" MonikerTypeName="MetaforaAtributoEntMoniker">
+        <GeometryShapeMoniker Name="MetaforaAtributoEnt" />
+      </XmlClassData>
+      <XmlClassData TypeName="RelBinConnector" MonikerAttributeName="" SerializeId="true" MonikerElementName="relBinConnectorMoniker" ElementName="relBinConnector" MonikerTypeName="RelBinConnectorMoniker">
+        <ConnectorMoniker Name="RelBinConnector" />
+      </XmlClassData>
+      <XmlClassData TypeName="EntAtrConnector" MonikerAttributeName="" SerializeId="true" MonikerElementName="entAtrConnectorMoniker" ElementName="entAtrConnector" MonikerTypeName="EntAtrConnectorMoniker">
+        <ConnectorMoniker Name="EntAtrConnector" />
+      </XmlClassData>
+      <XmlClassData TypeName="EntClaveConnector" MonikerAttributeName="" SerializeId="true" MonikerElementName="entClaveConnectorMoniker" ElementName="entClaveConnector" MonikerTypeName="EntClaveConnectorMoniker">
+        <ConnectorMoniker Name="EntClaveConnector" />
+      </XmlClassData>
+      <XmlClassData TypeName="EntRelConnector" MonikerAttributeName="" SerializeId="true" MonikerElementName="entRelConnectorMoniker" ElementName="entRelConnector" MonikerTypeName="EntRelConnectorMoniker">
+        <ConnectorMoniker Name="EntRelConnector" />
+      </XmlClassData>
+      <XmlClassData TypeName="EntEntConnector" MonikerAttributeName="" SerializeId="true" MonikerElementName="entEntConnectorMoniker" ElementName="entEntConnector" MonikerTypeName="EntEntConnectorMoniker">
+        <ConnectorMoniker Name="EntEntConnector" />
       </XmlClassData>
     </ClassData>
   </XmlSerializationBehavior>
   <ExplorerBehavior Name="MATAAPCMR_ProyectoIPSExplorer" />
+  <ConnectionBuilders>
+    <ConnectionBuilder Name="EntidadReferencesRelacionBinariaBuilder">
+      <LinkConnectDirective>
+        <DomainRelationshipMoniker Name="EntidadReferencesRelacionBinaria" />
+        <SourceDirectives>
+          <RolePlayerConnectDirective>
+            <AcceptingClass>
+              <DomainClassMoniker Name="Entidad" />
+            </AcceptingClass>
+          </RolePlayerConnectDirective>
+        </SourceDirectives>
+        <TargetDirectives>
+          <RolePlayerConnectDirective>
+            <AcceptingClass>
+              <DomainClassMoniker Name="RelacionBinaria" />
+            </AcceptingClass>
+          </RolePlayerConnectDirective>
+        </TargetDirectives>
+      </LinkConnectDirective>
+    </ConnectionBuilder>
+    <ConnectionBuilder Name="EntidadReferencesTargetEntidadBuilder">
+      <LinkConnectDirective>
+        <DomainRelationshipMoniker Name="EntidadReferencesTargetEntidad" />
+        <SourceDirectives>
+          <RolePlayerConnectDirective>
+            <AcceptingClass>
+              <DomainClassMoniker Name="Entidad" />
+            </AcceptingClass>
+          </RolePlayerConnectDirective>
+        </SourceDirectives>
+        <TargetDirectives>
+          <RolePlayerConnectDirective>
+            <AcceptingClass>
+              <DomainClassMoniker Name="Entidad" />
+            </AcceptingClass>
+          </RolePlayerConnectDirective>
+        </TargetDirectives>
+      </LinkConnectDirective>
+    </ConnectionBuilder>
+  </ConnectionBuilders>
   <Diagram Id="960ec639-441e-4ca5-ba4f-1c442db594d9" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDiagram" Name="MATAAPCMR_ProyectoIPSDiagram" DisplayName="Minimal Language Diagram" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
     <Class>
       <DomainClassMoniker Name="DERAWebBDModel" />
     </Class>
+    <ShapeMaps>
+      <ShapeMap>
+        <DomainClassMoniker Name="ClavePrimaria" />
+        <ParentElementPath>
+          <DomainPath>EntidadTieneClavePrimaria.Entidad/!Entidad/DERAWebBDModelTieneEntidad.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaClavePrimaria/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="ClavePrimaria/Nombre" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <GeometryShapeMoniker Name="MetaforaClavePrimaria" />
+      </ShapeMap>
+      <ShapeMap>
+        <DomainClassMoniker Name="RelacionBinaria" />
+        <ParentElementPath>
+          <DomainPath>DERAWebBDModelTieneRelacionBinaria.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaRelBinaria/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="RelacionBinaria/Nombre" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <ImageShapeMoniker Name="MetaforaRelBinaria" />
+      </ShapeMap>
+      <ShapeMap>
+        <DomainClassMoniker Name="AtributosRelacion" />
+        <ParentElementPath>
+          <DomainPath>RelacionBinariaTieneAtributosRelacion.RelacionBinaria/!RelacionBinaria/DERAWebBDModelTieneRelacionBinaria.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaAtributoRel/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="AtributosRelacion/Nombre" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <GeometryShapeMoniker Name="MetaforaAtributoRel" />
+      </ShapeMap>
+      <ShapeMap>
+        <DomainClassMoniker Name="Entidad" />
+        <ParentElementPath>
+          <DomainPath>DERAWebBDModelTieneEntidad.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaEntidad/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="Entidad/Nombre" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <GeometryShapeMoniker Name="MetaforaEntidad" />
+      </ShapeMap>
+      <ShapeMap>
+        <DomainClassMoniker Name="AtributoEntidad" />
+        <ParentElementPath>
+          <DomainPath>EntidadTieneAtributoEntidad.Entidad/!Entidad/DERAWebBDModelTieneEntidad.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaAtributoEnt/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="AtributoEntidad/Nombre" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <GeometryShapeMoniker Name="MetaforaAtributoEnt" />
+      </ShapeMap>
+    </ShapeMaps>
+    <ConnectorMaps>
+      <ConnectorMap>
+        <ConnectorMoniker Name="RelBinConnector" />
+        <DomainRelationshipMoniker Name="RelacionBinariaTieneAtributosRelacion" />
+      </ConnectorMap>
+      <ConnectorMap>
+        <ConnectorMoniker Name="EntAtrConnector" />
+        <DomainRelationshipMoniker Name="EntidadTieneAtributoEntidad" />
+      </ConnectorMap>
+      <ConnectorMap>
+        <ConnectorMoniker Name="EntClaveConnector" />
+        <DomainRelationshipMoniker Name="EntidadTieneClavePrimaria" />
+      </ConnectorMap>
+      <ConnectorMap>
+        <ConnectorMoniker Name="EntRelConnector" />
+        <DomainRelationshipMoniker Name="EntidadReferencesRelacionBinaria" />
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="EntRelConnector/cardinalidad" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="EntidadReferencesRelacionBinaria/cardinalidadArriba" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+      </ConnectorMap>
+      <ConnectorMap>
+        <ConnectorMoniker Name="EntEntConnector" />
+        <DomainRelationshipMoniker Name="EntidadReferencesTargetEntidad" />
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="EntEntConnector/nombreConn" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="EntidadReferencesTargetEntidad/nombreRel" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+      </ConnectorMap>
+    </ConnectorMaps>
   </Diagram>
   <Designer CopyPasteGeneration="CopyPasteOnly" FileExtension="MATAAPCMRProyectoIPS" EditorGuid="a559a79d-aa50-40f1-92bb-c4005a60533f">
     <RootClass>
