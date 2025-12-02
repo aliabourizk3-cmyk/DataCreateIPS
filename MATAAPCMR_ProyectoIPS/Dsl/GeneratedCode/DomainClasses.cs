@@ -48,37 +48,92 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Entidad opposite domain role accessor
+		#region titulo domain property code
 		
 		/// <summary>
-		/// Gets a list of Entidad.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.DERAWebBDModel
+		/// titulo domain property Id.
 		/// </summary>
-		public virtual DslModeling::LinkedElementCollection<Entidad> Entidad
+		public static readonly global::System.Guid tituloDomainPropertyId = new global::System.Guid(0x5643b32a, 0x9070, 0x4917, 0xba, 0xae, 0x0e, 0xe7, 0x37, 0x5f, 0x22, 0x91);
+		
+		/// <summary>
+		/// Storage for titulo
+		/// </summary>
+		private global::System.String tituloPropertyStorage = string.Empty;
+		
+		/// <summary>
+		/// Gets or sets the value of titulo domain property.
+		/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel.Titulo
+		/// </summary>
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel/titulo.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel/titulo.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainObjectId("5643b32a-9070-4917-baae-0ee7375f2291")]
+		public global::System.String titulo
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return GetRoleCollection<DslModeling::LinkedElementCollection<Entidad>, Entidad>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.DERAWebBDModelDomainRoleId);
+				return tituloPropertyStorage;
 			}
-		}
-		#endregion
-		#region RelacionBinaria opposite domain role accessor
-		
-		/// <summary>
-		/// Gets a list of RelacionBinaria.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.DERAWebBDModel
-		/// </summary>
-		public virtual DslModeling::LinkedElementCollection<RelacionBinaria> RelacionBinaria
-		{
 			[global::System.Diagnostics.DebuggerStepThrough]
-			get
+			set
 			{
-				return GetRoleCollection<DslModeling::LinkedElementCollection<RelacionBinaria>, RelacionBinaria>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.DERAWebBDModelDomainRoleId);
+				tituloPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
+		/// <summary>
+		/// Value handler for the DERAWebBDModel.titulo domain property.
+		/// </summary>
+		internal sealed partial class tituloPropertyHandler : DslModeling::DomainPropertyValueHandler<DERAWebBDModel, global::System.String>
+		{
+			private tituloPropertyHandler() { }
+		
+			/// <summary>
+			/// Gets the singleton instance of the DERAWebBDModel.titulo domain property value handler.
+			/// </summary>
+			public static readonly tituloPropertyHandler Instance = new tituloPropertyHandler();
+		
+			/// <summary>
+			/// Gets the Id of the DERAWebBDModel.titulo domain property.
+			/// </summary>
+			public sealed override global::System.Guid DomainPropertyId
+			{
+				[global::System.Diagnostics.DebuggerStepThrough]
+				get
+				{
+					return tituloDomainPropertyId;
+				}
+			}
+			
+			/// <summary>
+			/// Gets a strongly-typed value of the property on specified element.
+			/// </summary>
+			/// <param name="element">Element which owns the property.</param>
+			/// <returns>Property value.</returns>
+			public override sealed global::System.String GetValue(DERAWebBDModel element)
+			{
+				if (element == null) throw new global::System.ArgumentNullException("element");
+				return element.tituloPropertyStorage;
+			}
+		
+			/// <summary>
+			/// Sets property value on an element.
+			/// </summary>
+			/// <param name="element">Element which owns the property.</param>
+			/// <param name="newValue">New property value.</param>
+			public override sealed void SetValue(DERAWebBDModel element, global::System.String newValue)
+			{
+				if (element == null) throw new global::System.ArgumentNullException("element");
+		
+				global::System.String oldValue = GetValue(element);
+				if (newValue != oldValue)
+				{
+					ValueChanging(element, oldValue, newValue);
+					element.tituloPropertyStorage = newValue;
+					ValueChanged(element, oldValue, newValue);
+				}
+			}
+		}
+		
 		#endregion
 		#region EstiloPortalWeb opposite domain role accessor
 		/// <summary>
@@ -97,6 +152,22 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			set
 			{
 				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId, value);
+			}
+		}
+		#endregion
+		#region Figurae opposite domain role accessor
+		
+		/// <summary>
+		/// Gets a list of Figurae.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.DERAWebBDModel
+		/// </summary>
+		public virtual DslModeling::LinkedElementCollection<Figura> Figurae
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return GetRoleCollection<DslModeling::LinkedElementCollection<Figura>, Figura>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.DERAWebBDModelDomainRoleId);
 			}
 		}
 		#endregion
@@ -120,16 +191,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			{
 				DslModeling::DomainClassInfo rootElementDomainInfo = this.Partition.DomainDataDirectory.GetDomainClass(rootElement.DomainClassId);
 				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad.DomainClassId)) 
-				{
-					return true;
-				}
-				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria.DomainClassId)) 
-				{
-					return true;
-				}
-				
 				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.DomainClassId)) 
 				{
 					// Check that creating a link with this path doesn't cause multiplicity overflow: DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb
@@ -137,6 +198,11 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 					{
 						return false;
 					}
+					return true;
+				}
+				
+				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.DomainClassId)) 
+				{
 					return true;
 				}
 			}
@@ -164,29 +230,20 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			if ( sourceElement == null ) throw new global::System.ArgumentNullException("sourceElement");
 		
 				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad sourceEntidad1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad;
-			if (sourceEntidad1 != null)
-			{
-				// Create link for path DERAWebBDModelTieneEntidad.Entidad
-				this.Entidad.Add(sourceEntidad1);
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria sourceRelacionBinaria2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria;
-			if (sourceRelacionBinaria2 != null)
-			{
-				// Create link for path DERAWebBDModelTieneRelacionBinaria.RelacionBinaria
-				this.RelacionBinaria.Add(sourceRelacionBinaria2);
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb sourceEstiloPortalWeb3 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb;
-			if (sourceEstiloPortalWeb3 != null)
+			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb sourceEstiloPortalWeb1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb;
+			if (sourceEstiloPortalWeb1 != null)
 			{
 				// Create link for path DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb
-				this.EstiloPortalWeb = sourceEstiloPortalWeb3;
+				this.EstiloPortalWeb = sourceEstiloPortalWeb1;
+
+				return;
+			}
+				
+			global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura sourceFigura2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura;
+			if (sourceFigura2 != null)
+			{
+				// Create link for path DERAWebBDModelHasFigurae.Figurae
+				this.Figurae.Add(sourceFigura2);
 
 				return;
 			}
@@ -213,43 +270,29 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 			if (sourceElement == null) throw new global::System.ArgumentNullException("sourceElement");
 				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad sourceEntidad1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad;
-			if (sourceEntidad1 != null)
-			{
-				// Delete link for path DERAWebBDModelTieneEntidad.Entidad
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel)this, sourceEntidad1))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.DERAWebBDModelDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.EntidadDomainRoleId);
-				}
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria sourceRelacionBinaria2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria;
-			if (sourceRelacionBinaria2 != null)
-			{
-				// Delete link for path DERAWebBDModelTieneRelacionBinaria.RelacionBinaria
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel)this, sourceRelacionBinaria2))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.DERAWebBDModelDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.RelacionBinariaDomainRoleId);
-				}
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb sourceEstiloPortalWeb3 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb;
-			if (sourceEstiloPortalWeb3 != null)
+			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb sourceEstiloPortalWeb1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb;
+			if (sourceEstiloPortalWeb1 != null)
 			{
 				// Delete link for path DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb
 				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel)this, sourceEstiloPortalWeb3))
+				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel)this, sourceEstiloPortalWeb1))
 				{
 					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
 					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWebDomainRoleId);
+				}
+
+				return;
+			}
+				
+			global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura sourceFigura2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura;
+			if (sourceFigura2 != null)
+			{
+				// Delete link for path DERAWebBDModelHasFigurae.Figurae
+				
+				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel)this, sourceFigura2))
+				{
+					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
+					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.DERAWebBDModelDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.FiguraDomainRoleId);
 				}
 
 				return;
@@ -271,7 +314,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainObjectId("9e132e3c-766d-48bd-908d-faad869b2b50")]
-	public partial class ClavePrimaria : DslModeling::ModelElement
+	public partial class ClavePrimaria : Figura
 	{
 		#region Constructors, domain class Id
 	
@@ -299,59 +342,59 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Nombre domain property code
+		#region NombreClavePrimaria domain property code
 		
 		/// <summary>
-		/// Nombre domain property Id.
+		/// NombreClavePrimaria domain property Id.
 		/// </summary>
-		public static readonly global::System.Guid NombreDomainPropertyId = new global::System.Guid(0xbfd258fe, 0x5799, 0x40f3, 0x89, 0x72, 0x3b, 0x75, 0x7e, 0x1f, 0x78, 0xd4);
+		public static readonly global::System.Guid NombreClavePrimariaDomainPropertyId = new global::System.Guid(0xbfd258fe, 0x5799, 0x40f3, 0x89, 0x72, 0x3b, 0x75, 0x7e, 0x1f, 0x78, 0xd4);
 		
 		/// <summary>
-		/// Storage for Nombre
+		/// Storage for NombreClavePrimaria
 		/// </summary>
-		private global::System.String nombrePropertyStorage = string.Empty;
+		private global::System.String nombreClavePrimariaPropertyStorage = string.Empty;
 		
 		/// <summary>
-		/// Gets or sets the value of Nombre domain property.
+		/// Gets or sets the value of NombreClavePrimaria domain property.
 		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria.Nombre
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria/Nombre.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria/Nombre.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria/NombreClavePrimaria.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria/NombreClavePrimaria.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 		[DslModeling::DomainObjectId("bfd258fe-5799-40f3-8972-3b757e1f78d4")]
-		public global::System.String Nombre
+		public global::System.String NombreClavePrimaria
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return nombrePropertyStorage;
+				return nombreClavePrimariaPropertyStorage;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				NombrePropertyHandler.Instance.SetValue(this, value);
+				NombreClavePrimariaPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
 		/// <summary>
-		/// Value handler for the ClavePrimaria.Nombre domain property.
+		/// Value handler for the ClavePrimaria.NombreClavePrimaria domain property.
 		/// </summary>
-		internal sealed partial class NombrePropertyHandler : DslModeling::DomainPropertyValueHandler<ClavePrimaria, global::System.String>
+		internal sealed partial class NombreClavePrimariaPropertyHandler : DslModeling::DomainPropertyValueHandler<ClavePrimaria, global::System.String>
 		{
-			private NombrePropertyHandler() { }
+			private NombreClavePrimariaPropertyHandler() { }
 		
 			/// <summary>
-			/// Gets the singleton instance of the ClavePrimaria.Nombre domain property value handler.
+			/// Gets the singleton instance of the ClavePrimaria.NombreClavePrimaria domain property value handler.
 			/// </summary>
-			public static readonly NombrePropertyHandler Instance = new NombrePropertyHandler();
+			public static readonly NombreClavePrimariaPropertyHandler Instance = new NombreClavePrimariaPropertyHandler();
 		
 			/// <summary>
-			/// Gets the Id of the ClavePrimaria.Nombre domain property.
+			/// Gets the Id of the ClavePrimaria.NombreClavePrimaria domain property.
 			/// </summary>
 			public sealed override global::System.Guid DomainPropertyId
 			{
 				[global::System.Diagnostics.DebuggerStepThrough]
 				get
 				{
-					return NombreDomainPropertyId;
+					return NombreClavePrimariaDomainPropertyId;
 				}
 			}
 			
@@ -363,7 +406,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			public override sealed global::System.String GetValue(ClavePrimaria element)
 			{
 				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.nombrePropertyStorage;
+				return element.nombreClavePrimariaPropertyStorage;
 			}
 		
 			/// <summary>
@@ -379,7 +422,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if (newValue != oldValue)
 				{
 					ValueChanging(element, oldValue, newValue);
-					element.nombrePropertyStorage = newValue;
+					element.nombreClavePrimariaPropertyStorage = newValue;
 					ValueChanged(element, oldValue, newValue);
 				}
 			}
@@ -560,26 +603,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 		
 		#endregion
-		#region Entidad opposite domain role accessor
-		/// <summary>
-		/// Gets or sets Entidad.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.ClavePrimaria
-		/// </summary>
-		public virtual Entidad Entidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.ClavePrimariaDomainRoleId) as Entidad;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.ClavePrimariaDomainRoleId, value);
-			}
-		}
-		#endregion
 		#region RestriccionDominio opposite domain role accessor
 		/// <summary>
 		/// Gets or sets RestriccionDominio.
@@ -617,6 +640,26 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			set
 			{
 				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId, value);
+			}
+		}
+		#endregion
+		#region Entidad opposite domain role accessor
+		/// <summary>
+		/// Gets or sets Entidad.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.ClavePrimaria
+		/// </summary>
+		public virtual Entidad Entidad
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.ClavePrimariaDomainRoleId) as Entidad;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.ClavePrimariaDomainRoleId, value);
 			}
 		}
 		#endregion
@@ -768,7 +811,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainObjectId("43e7c83b-fbc5-495d-ba21-37267a6e8d74")]
-	public partial class RelacionBinaria : DslModeling::ModelElement
+	public partial class RelacionBinaria : Figura
 	{
 		#region Constructors, domain class Id
 	
@@ -796,59 +839,59 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Nombre domain property code
+		#region NombreRelacion domain property code
 		
 		/// <summary>
-		/// Nombre domain property Id.
+		/// NombreRelacion domain property Id.
 		/// </summary>
-		public static readonly global::System.Guid NombreDomainPropertyId = new global::System.Guid(0x2a9a0736, 0x7c51, 0x42e0, 0x9b, 0x1c, 0x8b, 0x27, 0x01, 0x78, 0x33, 0xdc);
+		public static readonly global::System.Guid NombreRelacionDomainPropertyId = new global::System.Guid(0x2a9a0736, 0x7c51, 0x42e0, 0x9b, 0x1c, 0x8b, 0x27, 0x01, 0x78, 0x33, 0xdc);
 		
 		/// <summary>
-		/// Storage for Nombre
+		/// Storage for NombreRelacion
 		/// </summary>
-		private global::System.String nombrePropertyStorage = string.Empty;
+		private global::System.String nombreRelacionPropertyStorage = string.Empty;
 		
 		/// <summary>
-		/// Gets or sets the value of Nombre domain property.
+		/// Gets or sets the value of NombreRelacion domain property.
 		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria.Nombre
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria/Nombre.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria/Nombre.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria/NombreRelacion.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria/NombreRelacion.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 		[DslModeling::DomainObjectId("2a9a0736-7c51-42e0-9b1c-8b27017833dc")]
-		public global::System.String Nombre
+		public global::System.String NombreRelacion
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return nombrePropertyStorage;
+				return nombreRelacionPropertyStorage;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				NombrePropertyHandler.Instance.SetValue(this, value);
+				NombreRelacionPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
 		/// <summary>
-		/// Value handler for the RelacionBinaria.Nombre domain property.
+		/// Value handler for the RelacionBinaria.NombreRelacion domain property.
 		/// </summary>
-		internal sealed partial class NombrePropertyHandler : DslModeling::DomainPropertyValueHandler<RelacionBinaria, global::System.String>
+		internal sealed partial class NombreRelacionPropertyHandler : DslModeling::DomainPropertyValueHandler<RelacionBinaria, global::System.String>
 		{
-			private NombrePropertyHandler() { }
+			private NombreRelacionPropertyHandler() { }
 		
 			/// <summary>
-			/// Gets the singleton instance of the RelacionBinaria.Nombre domain property value handler.
+			/// Gets the singleton instance of the RelacionBinaria.NombreRelacion domain property value handler.
 			/// </summary>
-			public static readonly NombrePropertyHandler Instance = new NombrePropertyHandler();
+			public static readonly NombreRelacionPropertyHandler Instance = new NombreRelacionPropertyHandler();
 		
 			/// <summary>
-			/// Gets the Id of the RelacionBinaria.Nombre domain property.
+			/// Gets the Id of the RelacionBinaria.NombreRelacion domain property.
 			/// </summary>
 			public sealed override global::System.Guid DomainPropertyId
 			{
 				[global::System.Diagnostics.DebuggerStepThrough]
 				get
 				{
-					return NombreDomainPropertyId;
+					return NombreRelacionDomainPropertyId;
 				}
 			}
 			
@@ -860,7 +903,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			public override sealed global::System.String GetValue(RelacionBinaria element)
 			{
 				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.nombrePropertyStorage;
+				return element.nombreRelacionPropertyStorage;
 			}
 		
 			/// <summary>
@@ -876,48 +919,12 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if (newValue != oldValue)
 				{
 					ValueChanging(element, oldValue, newValue);
-					element.nombrePropertyStorage = newValue;
+					element.nombreRelacionPropertyStorage = newValue;
 					ValueChanged(element, oldValue, newValue);
 				}
 			}
 		}
 		
-		#endregion
-		#region DERAWebBDModel opposite domain role accessor
-		/// <summary>
-		/// Gets or sets DERAWebBDModel.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.RelacionBinaria
-		/// </summary>
-		public virtual DERAWebBDModel DERAWebBDModel
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.RelacionBinariaDomainRoleId) as DERAWebBDModel;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneRelacionBinaria.RelacionBinariaDomainRoleId, value);
-			}
-		}
-		#endregion
-		#region AtributosRelacioned opposite domain role accessor
-		
-		/// <summary>
-		/// Gets a list of AtributosRelacioned.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.RelacionBinaria
-		/// </summary>
-		public virtual DslModeling::LinkedElementCollection<AtributosRelacion> AtributosRelacioned
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return GetRoleCollection<DslModeling::LinkedElementCollection<AtributosRelacion>, AtributosRelacion>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.RelacionBinariaDomainRoleId);
-			}
-		}
 		#endregion
 		#region Entidad opposite domain role accessor
 		
@@ -935,101 +942,20 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 		}
 		#endregion
-		#region ElementGroupPrototype Merge methods
-		/// <summary>
-		/// Returns a value indicating whether the source element represented by the
-		/// specified root ProtoElement can be added to this element.
-		/// </summary>
-		/// <param name="rootElement">
-		/// The root ProtoElement representing a source element.  This can be null, 
-		/// in which case the ElementGroupPrototype does not contain an ProtoElements
-		/// and the code should inspect the ElementGroupPrototype context information.
-		/// </param>
-		/// <param name="elementGroupPrototype">The ElementGroupPrototype that contains the root ProtoElement.</param>
-		/// <returns>true if the source element represented by the ProtoElement can be added to this target element.</returns>
-		protected override bool CanMerge(DslModeling::ProtoElementBase rootElement, DslModeling::ElementGroupPrototype elementGroupPrototype)
-		{
-			if ( elementGroupPrototype == null ) throw new global::System.ArgumentNullException("elementGroupPrototype");
-			
-			if (rootElement != null)
-			{
-				DslModeling::DomainClassInfo rootElementDomainInfo = this.Partition.DomainDataDirectory.GetDomainClass(rootElement.DomainClassId);
-				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.DomainClassId)) 
-				{
-					return true;
-				}
-			}
-			return base.CanMerge(rootElement, elementGroupPrototype);
-		}
+		#region AtributosRelacioned opposite domain role accessor
 		
 		/// <summary>
-		/// Called by the Merge process to create a relationship between 
-		/// this target element and the specified source element. 
-		/// Typically, a parent-child relationship is established
-		/// between the target element (the parent) and the source element 
-		/// (the child), but any relationship can be established.
+		/// Gets a list of AtributosRelacioned.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinaria
 		/// </summary>
-		/// <param name="sourceElement">The element that is to be related to this model element.</param>
-		/// <param name="elementGroup">The group of source ModelElements that have been rehydrated into the target store.</param>
-		/// <remarks>
-		/// This method is overriden to create the relationship between the target element and the specified source element.
-		/// The base method does nothing.
-		/// </remarks>
-		protected override void MergeRelate(DslModeling::ModelElement sourceElement, DslModeling::ElementGroup elementGroup)
+		public virtual DslModeling::LinkedElementCollection<AtributosRelacion> AtributosRelacioned
 		{
-			// In general, sourceElement is allowed to be null, meaning that the elementGroup must be parsed for special cases.
-			// However this is not supported in generated code.  Use double-deriving on this class and then override MergeRelate completely if you 
-			// need to support this case.
-			if ( sourceElement == null ) throw new global::System.ArgumentNullException("sourceElement");
-		
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion sourceAtributosRelacion1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion;
-			if (sourceAtributosRelacion1 != null)
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
 			{
-				// Create link for path RelacionBinariaTieneAtributosRelacion.AtributosRelacioned
-				this.AtributosRelacioned.Add(sourceAtributosRelacion1);
-
-				return;
+				return GetRoleCollection<DslModeling::LinkedElementCollection<AtributosRelacion>, AtributosRelacion>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId);
 			}
-		
-			// Sdk workaround to runtime bug #879350 (DSL: can't copy and paste a MEL that has a MEX). Avoid MergeRelate on ModelElementExtension
-			// during a "Paste".
-			if (sourceElement is DslModeling::ExtensionElement
-				&& sourceElement.Store.TransactionManager.CurrentTransaction.TopLevelTransaction.Context.ContextInfo.ContainsKey("{9DAFD42A-DC0E-4d78-8C3F-8266B2CF8B33}"))
-			{
-				return;
-			}
-		
-			// Fall through to base class if this class hasn't handled the merge.
-			base.MergeRelate(sourceElement, elementGroup);
-		}
-		
-		/// <summary>
-		/// Performs operation opposite to MergeRelate - i.e. disconnects a given
-		/// element from the current one (removes links created by MergeRelate).
-		/// </summary>
-		/// <param name="sourceElement">Element to be unmerged/disconnected.</param>
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Performance", "CA1800:DoNotCastUnnecessarily")]
-		protected override void MergeDisconnect(DslModeling::ModelElement sourceElement)
-		{
-			if (sourceElement == null) throw new global::System.ArgumentNullException("sourceElement");
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion sourceAtributosRelacion1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion;
-			if (sourceAtributosRelacion1 != null)
-			{
-				// Delete link for path RelacionBinariaTieneAtributosRelacion.AtributosRelacioned
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria)this, sourceAtributosRelacion1))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.RelacionBinariaDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.AtributosRelacionDomainRoleId);
-				}
-
-				return;
-			}
-			// Fall through to base class if this class hasn't handled the unmerge.
-			base.MergeDisconnect(sourceElement);
 		}
 		#endregion
 	}
@@ -1045,7 +971,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainObjectId("a8f43674-e47e-4a09-a7af-372a3eb93290")]
-	public partial class AtributosRelacion : DslModeling::ModelElement
+	public partial class AtributosRelacion : Figura
 	{
 		#region Constructors, domain class Id
 	
@@ -1073,59 +999,59 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Nombre domain property code
+		#region NombreAtribRel domain property code
 		
 		/// <summary>
-		/// Nombre domain property Id.
+		/// NombreAtribRel domain property Id.
 		/// </summary>
-		public static readonly global::System.Guid NombreDomainPropertyId = new global::System.Guid(0xa41a52a5, 0x695c, 0x4142, 0xb5, 0xb3, 0xdb, 0xc8, 0xeb, 0x74, 0x6a, 0xfe);
+		public static readonly global::System.Guid NombreAtribRelDomainPropertyId = new global::System.Guid(0xa41a52a5, 0x695c, 0x4142, 0xb5, 0xb3, 0xdb, 0xc8, 0xeb, 0x74, 0x6a, 0xfe);
 		
 		/// <summary>
-		/// Storage for Nombre
+		/// Storage for NombreAtribRel
 		/// </summary>
-		private global::System.String nombrePropertyStorage = string.Empty;
+		private global::System.String nombreAtribRelPropertyStorage = string.Empty;
 		
 		/// <summary>
-		/// Gets or sets the value of Nombre domain property.
+		/// Gets or sets the value of NombreAtribRel domain property.
 		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Nombre
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/Nombre.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/Nombre.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/NombreAtribRel.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/NombreAtribRel.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 		[DslModeling::DomainObjectId("a41a52a5-695c-4142-b5b3-dbc8eb746afe")]
-		public global::System.String Nombre
+		public global::System.String NombreAtribRel
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return nombrePropertyStorage;
+				return nombreAtribRelPropertyStorage;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				NombrePropertyHandler.Instance.SetValue(this, value);
+				NombreAtribRelPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
 		/// <summary>
-		/// Value handler for the AtributosRelacion.Nombre domain property.
+		/// Value handler for the AtributosRelacion.NombreAtribRel domain property.
 		/// </summary>
-		internal sealed partial class NombrePropertyHandler : DslModeling::DomainPropertyValueHandler<AtributosRelacion, global::System.String>
+		internal sealed partial class NombreAtribRelPropertyHandler : DslModeling::DomainPropertyValueHandler<AtributosRelacion, global::System.String>
 		{
-			private NombrePropertyHandler() { }
+			private NombreAtribRelPropertyHandler() { }
 		
 			/// <summary>
-			/// Gets the singleton instance of the AtributosRelacion.Nombre domain property value handler.
+			/// Gets the singleton instance of the AtributosRelacion.NombreAtribRel domain property value handler.
 			/// </summary>
-			public static readonly NombrePropertyHandler Instance = new NombrePropertyHandler();
+			public static readonly NombreAtribRelPropertyHandler Instance = new NombreAtribRelPropertyHandler();
 		
 			/// <summary>
-			/// Gets the Id of the AtributosRelacion.Nombre domain property.
+			/// Gets the Id of the AtributosRelacion.NombreAtribRel domain property.
 			/// </summary>
 			public sealed override global::System.Guid DomainPropertyId
 			{
 				[global::System.Diagnostics.DebuggerStepThrough]
 				get
 				{
-					return NombreDomainPropertyId;
+					return NombreAtribRelDomainPropertyId;
 				}
 			}
 			
@@ -1137,7 +1063,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			public override sealed global::System.String GetValue(AtributosRelacion element)
 			{
 				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.nombrePropertyStorage;
+				return element.nombreAtribRelPropertyStorage;
 			}
 		
 			/// <summary>
@@ -1153,7 +1079,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if (newValue != oldValue)
 				{
 					ValueChanging(element, oldValue, newValue);
-					element.nombrePropertyStorage = newValue;
+					element.nombreAtribRelPropertyStorage = newValue;
 					ValueChanged(element, oldValue, newValue);
 				}
 			}
@@ -1508,26 +1434,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 		
 		#endregion
-		#region RelacionBinaria opposite domain role accessor
-		/// <summary>
-		/// Gets or sets RelacionBinaria.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.AtributosRelacion
-		/// </summary>
-		public virtual RelacionBinaria RelacionBinaria
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.AtributosRelacionDomainRoleId) as RelacionBinaria;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion.AtributosRelacionDomainRoleId, value);
-			}
-		}
-		#endregion
 		#region RestriccionDominio opposite domain role accessor
 		/// <summary>
 		/// Gets or sets RestriccionDominio.
@@ -1565,6 +1471,26 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			set
 			{
 				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId, value);
+			}
+		}
+		#endregion
+		#region RelacionBinaria opposite domain role accessor
+		/// <summary>
+		/// Gets or sets RelacionBinaria.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacion
+		/// </summary>
+		public virtual RelacionBinaria RelacionBinaria
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacionDomainRoleId) as RelacionBinaria;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacionDomainRoleId, value);
 			}
 		}
 		#endregion
@@ -2864,26 +2790,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 		
 		#endregion
-		#region Entidad opposite domain role accessor
-		/// <summary>
-		/// Gets or sets Entidad.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EstiloPaginaWeb
-		/// </summary>
-		public virtual Entidad Entidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EstiloPaginaWebDomainRoleId) as Entidad;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EstiloPaginaWebDomainRoleId, value);
-			}
-		}
-		#endregion
 	}
 }
 namespace UPM_IPS.MATAAPCMR_ProyectoIPS
@@ -3437,7 +3343,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainObjectId("50a3664c-1315-4169-8f65-037d117c307a")]
-	public partial class Entidad : DslModeling::ModelElement
+	public partial class Entidad : Figura
 	{
 		#region Constructors, domain class Id
 	
@@ -3465,59 +3371,59 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Nombre domain property code
+		#region NombreEntidad domain property code
 		
 		/// <summary>
-		/// Nombre domain property Id.
+		/// NombreEntidad domain property Id.
 		/// </summary>
-		public static readonly global::System.Guid NombreDomainPropertyId = new global::System.Guid(0xeec6b71c, 0x5fee, 0x446c, 0xb4, 0x9c, 0x1f, 0x2d, 0x9c, 0x4a, 0xb4, 0x29);
+		public static readonly global::System.Guid NombreEntidadDomainPropertyId = new global::System.Guid(0xeec6b71c, 0x5fee, 0x446c, 0xb4, 0x9c, 0x1f, 0x2d, 0x9c, 0x4a, 0xb4, 0x29);
 		
 		/// <summary>
-		/// Storage for Nombre
+		/// Storage for NombreEntidad
 		/// </summary>
-		private global::System.String nombrePropertyStorage = string.Empty;
+		private global::System.String nombreEntidadPropertyStorage = string.Empty;
 		
 		/// <summary>
-		/// Gets or sets the value of Nombre domain property.
+		/// Gets or sets the value of NombreEntidad domain property.
 		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad.Nombre
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad/Nombre.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad/Nombre.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad/NombreEntidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad/NombreEntidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 		[DslModeling::DomainObjectId("eec6b71c-5fee-446c-b49c-1f2d9c4ab429")]
-		public global::System.String Nombre
+		public global::System.String NombreEntidad
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return nombrePropertyStorage;
+				return nombreEntidadPropertyStorage;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				NombrePropertyHandler.Instance.SetValue(this, value);
+				NombreEntidadPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
 		/// <summary>
-		/// Value handler for the Entidad.Nombre domain property.
+		/// Value handler for the Entidad.NombreEntidad domain property.
 		/// </summary>
-		internal sealed partial class NombrePropertyHandler : DslModeling::DomainPropertyValueHandler<Entidad, global::System.String>
+		internal sealed partial class NombreEntidadPropertyHandler : DslModeling::DomainPropertyValueHandler<Entidad, global::System.String>
 		{
-			private NombrePropertyHandler() { }
+			private NombreEntidadPropertyHandler() { }
 		
 			/// <summary>
-			/// Gets the singleton instance of the Entidad.Nombre domain property value handler.
+			/// Gets the singleton instance of the Entidad.NombreEntidad domain property value handler.
 			/// </summary>
-			public static readonly NombrePropertyHandler Instance = new NombrePropertyHandler();
+			public static readonly NombreEntidadPropertyHandler Instance = new NombreEntidadPropertyHandler();
 		
 			/// <summary>
-			/// Gets the Id of the Entidad.Nombre domain property.
+			/// Gets the Id of the Entidad.NombreEntidad domain property.
 			/// </summary>
 			public sealed override global::System.Guid DomainPropertyId
 			{
 				[global::System.Diagnostics.DebuggerStepThrough]
 				get
 				{
-					return NombreDomainPropertyId;
+					return NombreEntidadDomainPropertyId;
 				}
 			}
 			
@@ -3529,7 +3435,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			public override sealed global::System.String GetValue(Entidad element)
 			{
 				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.nombrePropertyStorage;
+				return element.nombreEntidadPropertyStorage;
 			}
 		
 			/// <summary>
@@ -3545,84 +3451,12 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if (newValue != oldValue)
 				{
 					ValueChanging(element, oldValue, newValue);
-					element.nombrePropertyStorage = newValue;
+					element.nombreEntidadPropertyStorage = newValue;
 					ValueChanged(element, oldValue, newValue);
 				}
 			}
 		}
 		
-		#endregion
-		#region DERAWebBDModel opposite domain role accessor
-		/// <summary>
-		/// Gets or sets DERAWebBDModel.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.Entidad
-		/// </summary>
-		public virtual DERAWebBDModel DERAWebBDModel
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.EntidadDomainRoleId) as DERAWebBDModel;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEntidad.EntidadDomainRoleId, value);
-			}
-		}
-		#endregion
-		#region AtributoEntidad opposite domain role accessor
-		
-		/// <summary>
-		/// Gets a list of AtributoEntidad.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.Entidad
-		/// </summary>
-		public virtual DslModeling::LinkedElementCollection<AtributoEntidad> AtributoEntidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return GetRoleCollection<DslModeling::LinkedElementCollection<AtributoEntidad>, AtributoEntidad>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.EntidadDomainRoleId);
-			}
-		}
-		#endregion
-		#region ClavePrimaria opposite domain role accessor
-		/// <summary>
-		/// Gets or sets ClavePrimaria.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.Entidad
-		/// </summary>
-		public virtual ClavePrimaria ClavePrimaria
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.EntidadDomainRoleId) as ClavePrimaria;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.EntidadDomainRoleId, value);
-			}
-		}
-		#endregion
-		#region EstiloPaginaWeb opposite domain role accessor
-		/// <summary>
-		/// Gets or sets EstiloPaginaWeb.
-		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.Entidad
-		/// </summary>
-		public virtual EstiloPaginaWeb EstiloPaginaWeb
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EntidadDomainRoleId) as EstiloPaginaWeb;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EntidadDomainRoleId, value);
-			}
-		}
 		#endregion
 		#region RelacionBinaria opposite domain role accessor
 		
@@ -3680,167 +3514,40 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 		}
 		#endregion
-		#region ElementGroupPrototype Merge methods
+		#region AtributoEntidad opposite domain role accessor
+		
 		/// <summary>
-		/// Returns a value indicating whether the source element represented by the
-		/// specified root ProtoElement can be added to this element.
+		/// Gets a list of AtributoEntidad.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Entidad
 		/// </summary>
-		/// <param name="rootElement">
-		/// The root ProtoElement representing a source element.  This can be null, 
-		/// in which case the ElementGroupPrototype does not contain an ProtoElements
-		/// and the code should inspect the ElementGroupPrototype context information.
-		/// </param>
-		/// <param name="elementGroupPrototype">The ElementGroupPrototype that contains the root ProtoElement.</param>
-		/// <returns>true if the source element represented by the ProtoElement can be added to this target element.</returns>
-		protected override bool CanMerge(DslModeling::ProtoElementBase rootElement, DslModeling::ElementGroupPrototype elementGroupPrototype)
+		public virtual DslModeling::LinkedElementCollection<AtributoEntidad> AtributoEntidad
 		{
-			if ( elementGroupPrototype == null ) throw new global::System.ArgumentNullException("elementGroupPrototype");
-			
-			if (rootElement != null)
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
 			{
-				DslModeling::DomainClassInfo rootElementDomainInfo = this.Partition.DomainDataDirectory.GetDomainClass(rootElement.DomainClassId);
-				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.DomainClassId)) 
-				{
-					return true;
-				}
-				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria.DomainClassId)) 
-				{
-					// Check that creating a link with this path doesn't cause multiplicity overflow: EntidadTieneClavePrimaria.ClavePrimaria
-					if (this.ClavePrimaria != null)
-					{
-						return false;
-					}
-					return true;
-				}
-				
-				if (rootElementDomainInfo.IsDerivedFrom(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.DomainClassId)) 
-				{
-					// Check that creating a link with this path doesn't cause multiplicity overflow: EntidadTieneEstiloPaginaWeb.EstiloPaginaWeb
-					if (this.EstiloPaginaWeb != null)
-					{
-						return false;
-					}
-					return true;
-				}
+				return GetRoleCollection<DslModeling::LinkedElementCollection<AtributoEntidad>, AtributoEntidad>(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.EntidadDomainRoleId);
 			}
-			return base.CanMerge(rootElement, elementGroupPrototype);
 		}
-		
+		#endregion
+		#region ClavePrimaria opposite domain role accessor
 		/// <summary>
-		/// Called by the Merge process to create a relationship between 
-		/// this target element and the specified source element. 
-		/// Typically, a parent-child relationship is established
-		/// between the target element (the parent) and the source element 
-		/// (the child), but any relationship can be established.
+		/// Gets or sets ClavePrimaria.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.Entidad
 		/// </summary>
-		/// <param name="sourceElement">The element that is to be related to this model element.</param>
-		/// <param name="elementGroup">The group of source ModelElements that have been rehydrated into the target store.</param>
-		/// <remarks>
-		/// This method is overriden to create the relationship between the target element and the specified source element.
-		/// The base method does nothing.
-		/// </remarks>
-		protected override void MergeRelate(DslModeling::ModelElement sourceElement, DslModeling::ElementGroup elementGroup)
+		public virtual ClavePrimaria ClavePrimaria
 		{
-			// In general, sourceElement is allowed to be null, meaning that the elementGroup must be parsed for special cases.
-			// However this is not supported in generated code.  Use double-deriving on this class and then override MergeRelate completely if you 
-			// need to support this case.
-			if ( sourceElement == null ) throw new global::System.ArgumentNullException("sourceElement");
-		
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad sourceAtributoEntidad1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad;
-			if (sourceAtributoEntidad1 != null)
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
 			{
-				// Create link for path EntidadTieneAtributoEntidad.AtributoEntidad
-				this.AtributoEntidad.Add(sourceAtributoEntidad1);
-
-				return;
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.EntidadDomainRoleId) as ClavePrimaria;
 			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria sourceClavePrimaria2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria;
-			if (sourceClavePrimaria2 != null)
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
 			{
-				// Create link for path EntidadTieneClavePrimaria.ClavePrimaria
-				this.ClavePrimaria = sourceClavePrimaria2;
-
-				return;
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.EntidadDomainRoleId, value);
 			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb sourceEstiloPaginaWeb3 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb;
-			if (sourceEstiloPaginaWeb3 != null)
-			{
-				// Create link for path EntidadTieneEstiloPaginaWeb.EstiloPaginaWeb
-				this.EstiloPaginaWeb = sourceEstiloPaginaWeb3;
-
-				return;
-			}
-		
-			// Sdk workaround to runtime bug #879350 (DSL: can't copy and paste a MEL that has a MEX). Avoid MergeRelate on ModelElementExtension
-			// during a "Paste".
-			if (sourceElement is DslModeling::ExtensionElement
-				&& sourceElement.Store.TransactionManager.CurrentTransaction.TopLevelTransaction.Context.ContextInfo.ContainsKey("{9DAFD42A-DC0E-4d78-8C3F-8266B2CF8B33}"))
-			{
-				return;
-			}
-		
-			// Fall through to base class if this class hasn't handled the merge.
-			base.MergeRelate(sourceElement, elementGroup);
-		}
-		
-		/// <summary>
-		/// Performs operation opposite to MergeRelate - i.e. disconnects a given
-		/// element from the current one (removes links created by MergeRelate).
-		/// </summary>
-		/// <param name="sourceElement">Element to be unmerged/disconnected.</param>
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Performance", "CA1800:DoNotCastUnnecessarily")]
-		protected override void MergeDisconnect(DslModeling::ModelElement sourceElement)
-		{
-			if (sourceElement == null) throw new global::System.ArgumentNullException("sourceElement");
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad sourceAtributoEntidad1 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad;
-			if (sourceAtributoEntidad1 != null)
-			{
-				// Delete link for path EntidadTieneAtributoEntidad.AtributoEntidad
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)this, sourceAtributoEntidad1))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.EntidadDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.AtributoEntidadDomainRoleId);
-				}
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria sourceClavePrimaria2 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria;
-			if (sourceClavePrimaria2 != null)
-			{
-				// Delete link for path EntidadTieneClavePrimaria.ClavePrimaria
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)this, sourceClavePrimaria2))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.EntidadDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria.ClavePrimariaDomainRoleId);
-				}
-
-				return;
-			}
-				
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb sourceEstiloPaginaWeb3 = sourceElement as global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb;
-			if (sourceEstiloPaginaWeb3 != null)
-			{
-				// Delete link for path EntidadTieneEstiloPaginaWeb.EstiloPaginaWeb
-				
-				foreach (DslModeling::ElementLink link in global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.GetLinks((global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)this, sourceEstiloPaginaWeb3))
-				{
-					// Delete the link, but without possible delete propagation to the element since it's moving to a new location.
-					link.Delete(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EntidadDomainRoleId, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneEstiloPaginaWeb.EstiloPaginaWebDomainRoleId);
-				}
-
-				return;
-			}
-			// Fall through to base class if this class hasn't handled the unmerge.
-			base.MergeDisconnect(sourceElement);
 		}
 		#endregion
 	}
@@ -3856,7 +3563,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainObjectId("46a825cb-7554-4fda-b643-c2e82e5c6cec")]
-	public partial class AtributoEntidad : DslModeling::ModelElement
+	public partial class AtributoEntidad : Figura
 	{
 		#region Constructors, domain class Id
 	
@@ -3884,59 +3591,59 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 		}
 		#endregion
-		#region Nombre domain property code
+		#region NombreAtribEnt domain property code
 		
 		/// <summary>
-		/// Nombre domain property Id.
+		/// NombreAtribEnt domain property Id.
 		/// </summary>
-		public static readonly global::System.Guid NombreDomainPropertyId = new global::System.Guid(0xf9de8645, 0x0856, 0x4cd1, 0x80, 0xd5, 0x9d, 0xdb, 0xd5, 0x61, 0xfc, 0x6e);
+		public static readonly global::System.Guid NombreAtribEntDomainPropertyId = new global::System.Guid(0xf9de8645, 0x0856, 0x4cd1, 0x80, 0xd5, 0x9d, 0xdb, 0xd5, 0x61, 0xfc, 0x6e);
 		
 		/// <summary>
-		/// Storage for Nombre
+		/// Storage for NombreAtribEnt
 		/// </summary>
-		private global::System.String nombrePropertyStorage = string.Empty;
+		private global::System.String nombreAtribEntPropertyStorage = string.Empty;
 		
 		/// <summary>
-		/// Gets or sets the value of Nombre domain property.
+		/// Gets or sets the value of NombreAtribEnt domain property.
 		/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Nombre
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/Nombre.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/Nombre.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/NombreAtribEnt.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/NombreAtribEnt.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 		[DslModeling::DomainObjectId("f9de8645-0856-4cd1-80d5-9ddbd561fc6e")]
-		public global::System.String Nombre
+		public global::System.String NombreAtribEnt
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return nombrePropertyStorage;
+				return nombreAtribEntPropertyStorage;
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				NombrePropertyHandler.Instance.SetValue(this, value);
+				NombreAtribEntPropertyHandler.Instance.SetValue(this, value);
 			}
 		}
 		/// <summary>
-		/// Value handler for the AtributoEntidad.Nombre domain property.
+		/// Value handler for the AtributoEntidad.NombreAtribEnt domain property.
 		/// </summary>
-		internal sealed partial class NombrePropertyHandler : DslModeling::DomainPropertyValueHandler<AtributoEntidad, global::System.String>
+		internal sealed partial class NombreAtribEntPropertyHandler : DslModeling::DomainPropertyValueHandler<AtributoEntidad, global::System.String>
 		{
-			private NombrePropertyHandler() { }
+			private NombreAtribEntPropertyHandler() { }
 		
 			/// <summary>
-			/// Gets the singleton instance of the AtributoEntidad.Nombre domain property value handler.
+			/// Gets the singleton instance of the AtributoEntidad.NombreAtribEnt domain property value handler.
 			/// </summary>
-			public static readonly NombrePropertyHandler Instance = new NombrePropertyHandler();
+			public static readonly NombreAtribEntPropertyHandler Instance = new NombreAtribEntPropertyHandler();
 		
 			/// <summary>
-			/// Gets the Id of the AtributoEntidad.Nombre domain property.
+			/// Gets the Id of the AtributoEntidad.NombreAtribEnt domain property.
 			/// </summary>
 			public sealed override global::System.Guid DomainPropertyId
 			{
 				[global::System.Diagnostics.DebuggerStepThrough]
 				get
 				{
-					return NombreDomainPropertyId;
+					return NombreAtribEntDomainPropertyId;
 				}
 			}
 			
@@ -3948,7 +3655,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			public override sealed global::System.String GetValue(AtributoEntidad element)
 			{
 				if (element == null) throw new global::System.ArgumentNullException("element");
-				return element.nombrePropertyStorage;
+				return element.nombreAtribEntPropertyStorage;
 			}
 		
 			/// <summary>
@@ -3964,7 +3671,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if (newValue != oldValue)
 				{
 					ValueChanging(element, oldValue, newValue);
-					element.nombrePropertyStorage = newValue;
+					element.nombreAtribEntPropertyStorage = newValue;
 					ValueChanged(element, oldValue, newValue);
 				}
 			}
@@ -4319,26 +4026,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 		
 		#endregion
-		#region Entidad opposite domain role accessor
-		/// <summary>
-		/// Gets or sets Entidad.
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.AtributoEntidad
-		/// </summary>
-		public virtual Entidad Entidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.AtributoEntidadDomainRoleId) as Entidad;
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad.AtributoEntidadDomainRoleId, value);
-			}
-		}
-		#endregion
 		#region RestriccionDominio opposite domain role accessor
 		/// <summary>
 		/// Gets or sets RestriccionDominio.
@@ -4376,6 +4063,26 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			set
 			{
 				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId, value);
+			}
+		}
+		#endregion
+		#region Entidad opposite domain role accessor
+		/// <summary>
+		/// Gets or sets Entidad.
+		/// Description for
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidad
+		/// </summary>
+		public virtual Entidad Entidad
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidadDomainRoleId) as Entidad;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidadDomainRoleId, value);
 			}
 		}
 		#endregion
@@ -4512,6 +4219,143 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 			// Fall through to base class if this class hasn't handled the unmerge.
 			base.MergeDisconnect(sourceElement);
+		}
+		#endregion
+	}
+}
+namespace UPM_IPS.MATAAPCMR_ProyectoIPS
+{
+	/// <summary>
+	/// DomainClass Figura
+	/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Figura
+	/// </summary>
+	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
+	[global::System.CLSCompliant(true)]
+	[DslModeling::DomainObjectId("90e82d6d-2953-4d89-a34e-201dcc81beda")]
+	public abstract partial class Figura : DslModeling::ModelElement
+	{
+		#region Constructors, domain class Id
+	
+		/// <summary>
+		/// Figura domain class Id.
+		/// </summary>
+		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x90e82d6d, 0x2953, 0x4d89, 0xa3, 0x4e, 0x20, 0x1d, 0xcc, 0x81, 0xbe, 0xda);
+		/// <summary>
+		/// Constructor.
+		/// </summary>
+		/// <param name="partition">Partition where new element is to be created.</param>
+		/// <param name="propertyAssignments">List of domain property id/value pairs to set once the element is created.</param>
+		protected Figura(DslModeling::Partition partition, DslModeling::PropertyAssignment[] propertyAssignments)
+			: base(partition, propertyAssignments)
+		{
+		}
+		#endregion
+		#region nombreFig domain property code
+		
+		/// <summary>
+		/// nombreFig domain property Id.
+		/// </summary>
+		public static readonly global::System.Guid nombreFigDomainPropertyId = new global::System.Guid(0x742cd499, 0x5242, 0x4e26, 0xb1, 0xac, 0x35, 0x78, 0x62, 0x91, 0x0c, 0x76);
+		
+		/// <summary>
+		/// Storage for nombreFig
+		/// </summary>
+		private global::System.String nombreFigPropertyStorage = string.Empty;
+		
+		/// <summary>
+		/// Gets or sets the value of nombreFig domain property.
+		/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.Nombre Fig
+		/// </summary>
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Figura/nombreFig.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.Figura/nombreFig.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainObjectId("742cd499-5242-4e26-b1ac-357862910c76")]
+		public global::System.String nombreFig
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return nombreFigPropertyStorage;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				nombreFigPropertyHandler.Instance.SetValue(this, value);
+			}
+		}
+		/// <summary>
+		/// Value handler for the Figura.nombreFig domain property.
+		/// </summary>
+		internal sealed partial class nombreFigPropertyHandler : DslModeling::DomainPropertyValueHandler<Figura, global::System.String>
+		{
+			private nombreFigPropertyHandler() { }
+		
+			/// <summary>
+			/// Gets the singleton instance of the Figura.nombreFig domain property value handler.
+			/// </summary>
+			public static readonly nombreFigPropertyHandler Instance = new nombreFigPropertyHandler();
+		
+			/// <summary>
+			/// Gets the Id of the Figura.nombreFig domain property.
+			/// </summary>
+			public sealed override global::System.Guid DomainPropertyId
+			{
+				[global::System.Diagnostics.DebuggerStepThrough]
+				get
+				{
+					return nombreFigDomainPropertyId;
+				}
+			}
+			
+			/// <summary>
+			/// Gets a strongly-typed value of the property on specified element.
+			/// </summary>
+			/// <param name="element">Element which owns the property.</param>
+			/// <returns>Property value.</returns>
+			public override sealed global::System.String GetValue(Figura element)
+			{
+				if (element == null) throw new global::System.ArgumentNullException("element");
+				return element.nombreFigPropertyStorage;
+			}
+		
+			/// <summary>
+			/// Sets property value on an element.
+			/// </summary>
+			/// <param name="element">Element which owns the property.</param>
+			/// <param name="newValue">New property value.</param>
+			public override sealed void SetValue(Figura element, global::System.String newValue)
+			{
+				if (element == null) throw new global::System.ArgumentNullException("element");
+		
+				global::System.String oldValue = GetValue(element);
+				if (newValue != oldValue)
+				{
+					ValueChanging(element, oldValue, newValue);
+					element.nombreFigPropertyStorage = newValue;
+					ValueChanged(element, oldValue, newValue);
+				}
+			}
+		}
+		
+		#endregion
+		#region DERAWebBDModel opposite domain role accessor
+		/// <summary>
+		/// Gets or sets DERAWebBDModel.
+		/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.Figura
+		/// </summary>
+		public virtual DERAWebBDModel DERAWebBDModel
+		{
+			[global::System.Diagnostics.DebuggerStepThrough]
+			get
+			{
+				return DslModeling::DomainRoleInfo.GetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.FiguraDomainRoleId) as DERAWebBDModel;
+			}
+			[global::System.Diagnostics.DebuggerStepThrough]
+			set
+			{
+				DslModeling::DomainRoleInfo.SetLinkedElement(this, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.FiguraDomainRoleId, value);
+			}
 		}
 		#endregion
 	}

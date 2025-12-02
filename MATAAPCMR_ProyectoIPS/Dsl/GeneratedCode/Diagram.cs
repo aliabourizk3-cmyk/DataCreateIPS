@@ -209,31 +209,16 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				if(newShape != null) newShape.Size = newShape.DefaultSize; // set default shape size
 				return newShape;
 			}
-			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
-			{
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad(this.Partition);
-				if(newShape != null) newShape.Size = newShape.DefaultSize; // set default shape size
-				return newShape;
-			}
 			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)
 			{
 				global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoEnt newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoEnt(this.Partition);
 				if(newShape != null) newShape.Size = newShape.DefaultSize; // set default shape size
 				return newShape;
 			}
-			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion)
+			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
 			{
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelBinConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelBinConnector(this.Partition);
-				return newShape;
-			}
-			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad)
-			{
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntAtrConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntAtrConnector(this.Partition);
-				return newShape;
-			}
-			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria)
-			{
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntClaveConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntClaveConnector(this.Partition);
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad(this.Partition);
+				if(newShape != null) newShape.Size = newShape.DefaultSize; // set default shape size
 				return newShape;
 			}
 			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria)
@@ -244,6 +229,21 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad)
 			{
 				global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntEntConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntEntConnector(this.Partition);
+				return newShape;
+			}
+			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned)
+			{
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelBinConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelBinConnector(this.Partition);
+				return newShape;
+			}
+			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad)
+			{
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntAtrConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntAtrConnector(this.Partition);
+				return newShape;
+			}
+			if(element is global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria)
+			{
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntClaveConnector newShape = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntClaveConnector(this.Partition);
 				return newShape;
 			}
 			return base.CreateChildShape(element);
@@ -260,8 +260,8 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaClavePrimaria.DecoratorsInitialized += MetaforaClavePrimariaDecoratorMap.OnDecoratorsInitialized;
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaRelBinaria.DecoratorsInitialized += MetaforaRelBinariaDecoratorMap.OnDecoratorsInitialized;
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel.DecoratorsInitialized += MetaforaAtributoRelDecoratorMap.OnDecoratorsInitialized;
-			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad.DecoratorsInitialized += MetaforaEntidadDecoratorMap.OnDecoratorsInitialized;
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoEnt.DecoratorsInitialized += MetaforaAtributoEntDecoratorMap.OnDecoratorsInitialized;
+			global::UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad.DecoratorsInitialized += MetaforaEntidadDecoratorMap.OnDecoratorsInitialized;
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntRelConnector.DecoratorsInitialized += EntRelConnectorDecoratorMap.OnDecoratorsInitialized;
 			global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntEntConnector.DecoratorsInitialized += EntEntConnectorDecoratorMap.OnDecoratorsInitialized;
 		}
@@ -279,7 +279,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
 				DslDiagrams::AssociatedPropertyInfo propertyInfo;
 				
-				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria.NombreDomainPropertyId);
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria.NombreClavePrimariaDomainPropertyId);
 				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
 			}
 		}
@@ -297,7 +297,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
 				DslDiagrams::AssociatedPropertyInfo propertyInfo;
 				
-				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria.NombreDomainPropertyId);
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.nombreFigDomainPropertyId);
 				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
 			}
 		}
@@ -315,25 +315,10 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
 				DslDiagrams::AssociatedPropertyInfo propertyInfo;
 				
-				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.NombreDomainPropertyId);
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.NombreAtribRelDomainPropertyId);
 				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
-			}
-		}
-		
-		/// <summary>
-		/// Class containing decorator path traversal methods for MetaforaEntidad.
-		/// </summary>
-		internal static partial class MetaforaEntidadDecoratorMap
-		{
-			/// <summary>
-			/// Event handler called when decorator initialization is complete for MetaforaEntidad.  Adds decorator mappings for this shape or connector.
-			/// </summary>
-			public static void OnDecoratorsInitialized(object sender, global::System.EventArgs e)
-			{
-				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
-				DslDiagrams::AssociatedPropertyInfo propertyInfo;
 				
-				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad.NombreDomainPropertyId);
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.NombreAtribRelDomainPropertyId);
 				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
 			}
 		}
@@ -351,7 +336,25 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
 				DslDiagrams::AssociatedPropertyInfo propertyInfo;
 				
-				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.NombreDomainPropertyId);
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.NombreAtribEntDomainPropertyId);
+				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
+			}
+		}
+		
+		/// <summary>
+		/// Class containing decorator path traversal methods for MetaforaEntidad.
+		/// </summary>
+		internal static partial class MetaforaEntidadDecoratorMap
+		{
+			/// <summary>
+			/// Event handler called when decorator initialization is complete for MetaforaEntidad.  Adds decorator mappings for this shape or connector.
+			/// </summary>
+			public static void OnDecoratorsInitialized(object sender, global::System.EventArgs e)
+			{
+				DslDiagrams::ShapeElement shape = (DslDiagrams::ShapeElement)sender;
+				DslDiagrams::AssociatedPropertyInfo propertyInfo;
+				
+				propertyInfo = new DslDiagrams::AssociatedPropertyInfo(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.nombreFigDomainPropertyId);
 				DslDiagrams::ShapeElement.FindDecorator(shape.Decorators, "nombreDec").AssociateValueWith(shape.Store, propertyInfo);
 			}
 		}
@@ -442,13 +445,13 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddShapeParentExistRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
 		internal sealed partial class FixUpDiagram : FixUpDiagramBase
 		{
 			[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Performance", "CA1800:DoNotCastUnnecessarily")]
@@ -476,13 +479,13 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				{
 					parentElement = GetParentForAtributosRelacion((global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)childElement);
 				} else
-				if(childElement is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
-				{
-					parentElement = GetParentForEntidad((global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)childElement);
-				} else
 				if(childElement is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)
 				{
 					parentElement = GetParentForAtributoEntidad((global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)childElement);
+				} else
+				if(childElement is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
+				{
+					parentElement = GetParentForEntidad((global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)childElement);
 				} else
 				{
 					parentElement = null;
@@ -493,47 +496,38 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 					DslDiagrams::Diagram.FixUpDiagram(parentElement, childElement);
 				}
 			}
-			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForClavePrimaria( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria root )
-			{
-				// Segments 0 and 1
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad root2 = root.Entidad;
-				if ( root2 == null ) return null;
-				// Segments 2 and 3
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root2.DERAWebBDModel;
-				if ( result == null ) return null;
-				return result;
-			}
-			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForRelacionBinaria( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria root )
+			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForClavePrimaria( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura root )
 			{
 				// Segments 0 and 1
 				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root.DERAWebBDModel;
 				if ( result == null ) return null;
 				return result;
 			}
-			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForAtributosRelacion( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion root )
-			{
-				// Segments 0 and 1
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria root2 = root.RelacionBinaria;
-				if ( root2 == null ) return null;
-				// Segments 2 and 3
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root2.DERAWebBDModel;
-				if ( result == null ) return null;
-				return result;
-			}
-			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForEntidad( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad root )
+			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForRelacionBinaria( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura root )
 			{
 				// Segments 0 and 1
 				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root.DERAWebBDModel;
 				if ( result == null ) return null;
 				return result;
 			}
-			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForAtributoEntidad( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad root )
+			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForAtributosRelacion( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura root )
 			{
 				// Segments 0 and 1
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad root2 = root.Entidad;
-				if ( root2 == null ) return null;
-				// Segments 2 and 3
-				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root2.DERAWebBDModel;
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root.DERAWebBDModel;
+				if ( result == null ) return null;
+				return result;
+			}
+			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForAtributoEntidad( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura root )
+			{
+				// Segments 0 and 1
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root.DERAWebBDModel;
+				if ( result == null ) return null;
+				return result;
+			}
+			public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel GetParentForEntidad( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Figura root )
+			{
+				// Segments 0 and 1
+				global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel result = root.DERAWebBDModel;
 				if ( result == null ) return null;
 				return result;
 			}
@@ -658,11 +652,11 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <summary>
 		/// Reroute a connector when the role players of its underlying relationship change
 		/// </summary>
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaTieneAtributosRelacion), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneAtributoEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
-		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadTieneClavePrimaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
 		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesTargetEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
+		[DslModeling::RuleOn(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria), FireTime = DslModeling::TimeToFire.TopLevelCommit, Priority = DslDiagrams::DiagramFixupConstants.AddConnectionRulePriority, InitiallyDisabled=true)]
 		internal sealed class ConnectorRolePlayerChanged : DslModeling::RolePlayerChangeRule
 		{
 			/// <summary>
