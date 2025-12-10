@@ -83,6 +83,9 @@
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>SerializationHelper.cs</LastGenOutput>
     </None>
+    <Compile Include="DesignerCustomization\Atributo.cs" />
+    <Compile Include="DesignerCustomization\ClavePrimaria.cs" />
+    <Compile Include="DesignerCustomization\Entidad.cs" />
     <Compile Include="GeneratedCode\ConnectionBuilders.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -161,8 +164,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="DslDefinition.dsl.diagram">
+    <None Include="..\..\..\..\..\..\..\..\Downloads\DslDefinition.dsl.diagram">
       <DependentUpon>DslDefinition.dsl</DependentUpon>
+      <Link>DslDefinition.dsl.diagram</Link>
     </None>
     <None Include="GeneratedCode\ConnectionBuilders.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
@@ -180,7 +184,9 @@
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>DomainRelationships.cs</LastGenOutput>
     </None>
-    <None Include="DslDefinition.dsl" />
+    <None Include="..\..\..\..\..\..\..\..\Downloads\DslDefinition.dsl">
+      <Link>DslDefinition.dsl</Link>
+    </None>
     <None Include="GeneratedCode\Connectors.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>Connectors.cs</LastGenOutput>

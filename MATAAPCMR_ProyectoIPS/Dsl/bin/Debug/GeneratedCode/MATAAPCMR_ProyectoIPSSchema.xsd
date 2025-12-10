@@ -10,21 +10,6 @@
     <xsd:complexContent>
       <xsd:extension base="core:ModelElement">
         <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Relationship: DERAWebBDModelTieneEstiloPortalWeb -->
-          <xsd:element name="estiloPortalWeb" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of DERAWebBDModelTieneEstiloPortalWeb</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="DERAWebBDModelTieneEstiloPortalWeb" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of DERAWebBDModelTieneEstiloPortalWeb needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
           <!-- Relationship: DERAWebBDModelHasFigurae -->
           <xsd:element name="figurae" minOccurs="0" maxOccurs="1">
             <xsd:annotation>
@@ -84,38 +69,6 @@
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="Figura">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Relationship: ClavePrimariaTieneRestriccionDominio -->
-          <xsd:element name="restriccionDominio" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of ClavePrimariaTieneRestriccionDominio</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="ClavePrimariaTieneRestriccionDominio" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of ClavePrimariaTieneRestriccionDominio needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-          <!-- Relationship: ClavePrimariaTieneEstiloCampoFormulario -->
-          <xsd:element name="estiloCampoFormulario" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of ClavePrimariaTieneEstiloCampoFormulario</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="ClavePrimariaTieneEstiloCampoFormulario" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of ClavePrimariaTieneEstiloCampoFormulario needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:sequence>
         <!-- Id -->
         <xsd:attribute name="Id" type="xsd:string">
           <xsd:annotation>
@@ -165,16 +118,16 @@
     <xsd:complexContent>
       <xsd:extension base="Figura">
         <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Relationship: RelacionBinariaReferencesAtributosRelacioned -->
-          <xsd:element name="atributosRelacioned" minOccurs="0" maxOccurs="1">
+          <!-- Relationship: RelacionBinariaReferencesAtributo -->
+          <xsd:element name="atributo" minOccurs="0" maxOccurs="1">
             <xsd:annotation>
-              <xsd:documentation>Instances of RelacionBinariaReferencesAtributosRelacioned</xsd:documentation>
+              <xsd:documentation>Instances of RelacionBinariaReferencesAtributo</xsd:documentation>
             </xsd:annotation>
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element ref="relacionBinariaReferencesAtributosRelacioned" minOccurs="0" maxOccurs="unbounded">
+                <xsd:element ref="relacionBinariaReferencesAtributo" minOccurs="0" maxOccurs="unbounded">
                   <xsd:annotation>
-                    <xsd:documentation>[Instance of RelacionBinariaReferencesAtributosRelacioned needs to be serialized in full-form]</xsd:documentation>
+                    <xsd:documentation>[Instance of RelacionBinariaReferencesAtributo needs to be serialized in full-form]</xsd:documentation>
                   </xsd:annotation>
                 </xsd:element>
               </xsd:sequence>
@@ -205,334 +158,6 @@
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="FiguraMoniker">
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacion -->
-  <xsd:element name="AtributosRelacion" type="AtributosRelacion" substitutionGroup="figura" />
-  <xsd:complexType name="AtributosRelacion">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="Figura">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Relationship: AtributosRelacionTieneRestriccionDominio -->
-          <xsd:element name="restriccionDominio" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of AtributosRelacionTieneRestriccionDominio</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="AtributosRelacionTieneRestriccionDominio" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of AtributosRelacionTieneRestriccionDominio needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-          <!-- Relationship: AtributosRelacionTieneEstiloCampoFormulario -->
-          <xsd:element name="estiloCampoFormulario" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of AtributosRelacionTieneEstiloCampoFormulario</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="AtributosRelacionTieneEstiloCampoFormulario" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of AtributosRelacionTieneEstiloCampoFormulario needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: NombreAtribRel -->
-        <xsd:attribute name="nombreAtribRel" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Nombre</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TipoDato -->
-        <xsd:attribute name="tipoDato" type="TipoDatoEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Tipo Dato</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: Longitud -->
-        <xsd:attribute name="longitud" type="xsd:integer" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Longitud</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: EsRepetido -->
-        <xsd:attribute name="esRepetido" type="xsd:boolean" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Repetido</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: EsNulo -->
-        <xsd:attribute name="esNulo" type="xsd:boolean" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Nulo</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacion Moniker -->
-  <xsd:element name="MonikerAtributosRelacion" type="MonikerAtributosRelacion" substitutionGroup="figuraMoniker" />
-  <xsd:complexType name="MonikerAtributosRelacion">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for AtributosRelacion instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="FiguraMoniker">
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- RestriccionDominio -->
-  <xsd:element name="RestriccionDominio" type="RestriccionDominio" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="RestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ValorMin -->
-        <xsd:attribute name="valorMin" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Min</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ValorMax -->
-        <xsd:attribute name="valorMax" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Max</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ValoresEnumerados -->
-        <xsd:attribute name="valoresEnumerados" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valores Enumerados</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TipoRestriccion -->
-        <xsd:attribute name="tipoRestriccion" type="TipoRestriccionEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Tipo Restriccion</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- RestriccionDominio Moniker -->
-  <xsd:element name="MonikerRestriccionDominio" type="MonikerRestriccionDominio" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for RestriccionDominio instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloPortalWeb -->
-  <xsd:element name="EstiloPortalWeb" type="EstiloPortalWeb" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="EstiloPortalWeb">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: AlineacionTitulo -->
-        <xsd:attribute name="alineacionTitulo" type="AlineacionEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Alineacion Titulo</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TituloPortal -->
-        <xsd:attribute name="tituloPortal" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Titulo Portal</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TipoLetraTitulo -->
-        <xsd:attribute name="tipoLetraTitulo" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Tipo Letra Titulo</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ColorFondo -->
-        <xsd:attribute name="colorFondo" type="ColorEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Color Fondo</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloPortalWeb Moniker -->
-  <xsd:element name="MonikerEstiloPortalWeb" type="MonikerEstiloPortalWeb" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerEstiloPortalWeb">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for EstiloPortalWeb instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloPaginaWeb -->
-  <xsd:element name="EstiloPaginaWeb" type="EstiloPaginaWeb" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="EstiloPaginaWeb">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ColorEnum -->
-        <xsd:attribute name="colorEnum" type="ColorEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Color Enum</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: Alineacion -->
-        <xsd:attribute name="alineacion" type="AlineacionEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Alineacion</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: DomainProperty3 -->
-        <xsd:attribute name="domainProperty3" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Domain Property3</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloPaginaWeb Moniker -->
-  <xsd:element name="EstiloPaginaWebMoniker" type="EstiloPaginaWebMoniker" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="EstiloPaginaWebMoniker">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for EstiloPaginaWeb instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloCampoFormulario -->
-  <xsd:element name="EstiloCampoFormulario" type="EstiloCampoFormulario" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="EstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: ColorEtiqueta -->
-        <xsd:attribute name="colorEtiqueta" type="ColorEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Color Etiqueta</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TamanoEtiqueta -->
-        <xsd:attribute name="tamanoEtiqueta" type="xsd:integer" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tamano Etiqueta</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: TipoLetraEtiqueta -->
-        <xsd:attribute name="tipoLetraEtiqueta" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tipo Letra Etiqueta</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: AlineacionEtiqueta -->
-        <xsd:attribute name="alineacionEtiqueta" type="AlineacionEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Alineacion Etiqueta</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-        <!-- Property: FormatoCampo -->
-        <xsd:attribute name="formatoCampo" type="FromatoCampoEnum" >
-          <xsd:annotation>
-            <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Formato Campo</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- EstiloCampoFormulario Moniker -->
-  <xsd:element name="MonikerEstiloCampoFormulario" type="MonikerEstiloCampoFormulario" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for EstiloCampoFormulario instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
       </xsd:extension>
     </xsd:complexContent>
   </xsd:complexType>
@@ -576,16 +201,16 @@
               </xsd:sequence>
             </xsd:complexType>
           </xsd:element>
-          <!-- Relationship: EntidadReferencesAtributoEntidad -->
-          <xsd:element name="atributoEntidad" minOccurs="0" maxOccurs="1">
+          <!-- Relationship: EntidadReferencesAtributo -->
+          <xsd:element name="atributo" minOccurs="0" maxOccurs="1">
             <xsd:annotation>
-              <xsd:documentation>Instances of EntidadReferencesAtributoEntidad</xsd:documentation>
+              <xsd:documentation>Instances of EntidadReferencesAtributo</xsd:documentation>
             </xsd:annotation>
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element ref="entidadReferencesAtributoEntidad" minOccurs="0" maxOccurs="unbounded">
+                <xsd:element ref="entidadReferencesAtributo" minOccurs="0" maxOccurs="unbounded">
                   <xsd:annotation>
-                    <xsd:documentation>[Instance of EntidadReferencesAtributoEntidad needs to be serialized in full-form]</xsd:documentation>
+                    <xsd:documentation>[Instance of EntidadReferencesAtributo needs to be serialized in full-form]</xsd:documentation>
                   </xsd:annotation>
                 </xsd:element>
               </xsd:sequence>
@@ -635,54 +260,22 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- AtributoEntidad -->
-  <xsd:element name="AtributoEntidad" type="AtributoEntidad" substitutionGroup="figura" />
-  <xsd:complexType name="AtributoEntidad">
+  <!-- Atributo -->
+  <xsd:element name="AtributoEntidad" type="Atributo" substitutionGroup="figura" />
+  <xsd:complexType name="Atributo">
     <xsd:annotation>
       <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad</xsd:documentation>
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="Figura">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Relationship: AtributoEntidadTieneRestriccionDominio -->
-          <xsd:element name="restriccionDominio" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of AtributoEntidadTieneRestriccionDominio</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="AtributoEntidadTieneRestriccionDominio" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of AtributoEntidadTieneRestriccionDominio needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-          <!-- Relationship: AtributoEntidadTieneEstiloCampoFormulario -->
-          <xsd:element name="estiloCampoFormulario" minOccurs="0" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>Instance of AtributoEntidadTieneEstiloCampoFormulario</xsd:documentation>
-            </xsd:annotation>
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element ref="AtributoEntidadTieneEstiloCampoFormulario" minOccurs="0" maxOccurs="1">
-                  <xsd:annotation>
-                    <xsd:documentation>[Instance of AtributoEntidadTieneEstiloCampoFormulario needs to be serialized in full-form]</xsd:documentation>
-                  </xsd:annotation>
-                </xsd:element>
-              </xsd:sequence>
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:sequence>
         <!-- Id -->
         <xsd:attribute name="Id" type="xsd:string">
           <xsd:annotation>
             <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
           </xsd:annotation>
         </xsd:attribute>
-        <!-- Property: NombreAtribEnt -->
-        <xsd:attribute name="nombreAtribEnt" type="xsd:string" >
+        <!-- Property: NombreAtributo -->
+        <xsd:attribute name="nombreAtributo" type="xsd:string" >
           <xsd:annotation>
             <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Nombre</xsd:documentation>
           </xsd:annotation>
@@ -715,11 +308,11 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- AtributoEntidad Moniker -->
+  <!-- Atributo Moniker -->
   <xsd:element name="MonikerAtributoEntidad" type="MonikerAtributoEntidad" substitutionGroup="figuraMoniker" />
   <xsd:complexType name="MonikerAtributoEntidad">
     <xsd:annotation>
-      <xsd:documentation>Moniker for AtributoEntidad instance.</xsd:documentation>
+      <xsd:documentation>Moniker for Atributo instance.</xsd:documentation>
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="FiguraMoniker">
@@ -749,307 +342,6 @@
   <xsd:complexType name="FiguraMoniker">
     <xsd:annotation>
       <xsd:documentation>Moniker for Figura instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- DERAWebBDModelTieneEstiloPortalWeb -->
-  <xsd:element name="DERAWebBDModelTieneEstiloPortalWeb" type="DERAWebBDModelTieneEstiloPortalWeb" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="DERAWebBDModelTieneEstiloPortalWeb">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end EstiloPortalWeb -->
-          <xsd:element ref="EstiloPortalWeb" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- DERAWebBDModelTieneEstiloPortalWeb Moniker -->
-  <xsd:element name="MonikerDERAWebBDModelTieneEstiloPortalWeb" type="MonikerDERAWebBDModelTieneEstiloPortalWeb" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerDERAWebBDModelTieneEstiloPortalWeb">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for DERAWebBDModelTieneEstiloPortalWeb instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributoEntidadTieneRestriccionDominio -->
-  <xsd:element name="AtributoEntidadTieneRestriccionDominio" type="AtributoEntidadTieneRestriccionDominio" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="AtributoEntidadTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end RestriccionDominio -->
-          <xsd:element ref="RestriccionDominio" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributoEntidadTieneRestriccionDominio Moniker -->
-  <xsd:element name="MonikerAtributoEntidadTieneRestriccionDominio" type="Moniker AtributoEntidadTieneRestriccionDominio" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="Moniker AtributoEntidadTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for AtributoEntidadTieneRestriccionDominio instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacionTieneRestriccionDominio -->
-  <xsd:element name="AtributosRelacionTieneRestriccionDominio" type="AtributosRelacionTieneRestriccionDominio" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="AtributosRelacionTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end RestriccionDominio -->
-          <xsd:element ref="RestriccionDominio" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacionTieneRestriccionDominio Moniker -->
-  <xsd:element name="MonikerAtributosRelacionTieneRestriccionDominio" type="MonikerAtributosRelacionTieneRestriccionDominio" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerAtributosRelacionTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for AtributosRelacionTieneRestriccionDominio instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- ClavePrimariaTieneRestriccionDominio -->
-  <xsd:element name="ClavePrimariaTieneRestriccionDominio" type="ClavePrimariaTieneRestriccionDominio" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="ClavePrimariaTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end RestriccionDominio -->
-          <xsd:element ref="RestriccionDominio" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- ClavePrimariaTieneRestriccionDominio Moniker -->
-  <xsd:element name="MonikerClavePrimariaTieneRestriccionDominio" type="MonikerClavePrimariaTieneRestriccionDominio" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerClavePrimariaTieneRestriccionDominio">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for ClavePrimariaTieneRestriccionDominio instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributoEntidadTieneEstiloCampoFormulario -->
-  <xsd:element name="AtributoEntidadTieneEstiloCampoFormulario" type="AtributoEntidadTieneEstiloCampoFormulario" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="AtributoEntidadTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end EstiloCampoFormulario -->
-          <xsd:element ref="EstiloCampoFormulario" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributoEntidadTieneEstiloCampoFormulario Moniker -->
-  <xsd:element name="MonikerAtributoEntidadTieneEstiloCampoFormulario" type="MonikerAtributoEntidadTieneEstiloCampoFormulario" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerAtributoEntidadTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for AtributoEntidadTieneEstiloCampoFormulario instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacionTieneEstiloCampoFormulario -->
-  <xsd:element name="AtributosRelacionTieneEstiloCampoFormulario" type="AtributosRelacionTieneEstiloCampoFormulario" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="AtributosRelacionTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end EstiloCampoFormulario -->
-          <xsd:element ref="EstiloCampoFormulario" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- AtributosRelacionTieneEstiloCampoFormulario Moniker -->
-  <xsd:element name="MonikerAtributosRelacionTieneEstiloCampoFormulario" type="MonikerAtributosRelacionTieneEstiloCampoFormulario" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerAtributosRelacionTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for AtributosRelacionTieneEstiloCampoFormulario instance.</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElementMoniker">
-        <xsd:attribute name="Id" type="xsd:string" >
-          <xsd:annotation>
-            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- ClavePrimariaTieneEstiloCampoFormulario -->
-  <xsd:element name="ClavePrimariaTieneEstiloCampoFormulario" type="ClavePrimariaTieneEstiloCampoFormulario" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="ClavePrimariaTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario</xsd:documentation>
-    </xsd:annotation>
-    <xsd:complexContent>
-      <xsd:extension base="core:ModelElement">
-        <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end EstiloCampoFormulario -->
-          <xsd:element ref="EstiloCampoFormulario" minOccurs="1" maxOccurs="1">
-            <xsd:annotation>
-              <xsd:documentation>[Target role-player]</xsd:documentation>
-            </xsd:annotation>
-          </xsd:element>
-        </xsd:sequence>
-        <!-- Id -->
-        <xsd:attribute name="Id" type="xsd:string">
-          <xsd:annotation>
-            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
-          </xsd:annotation>
-        </xsd:attribute>
-      </xsd:extension>
-    </xsd:complexContent>
-  </xsd:complexType>
-  
-  <!-- ClavePrimariaTieneEstiloCampoFormulario Moniker -->
-  <xsd:element name="MonikerClavePrimariaTieneEstiloCampoFormulario" type="MonikerClavePrimariaTieneEstiloCampoFormulario" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="MonikerClavePrimariaTieneEstiloCampoFormulario">
-    <xsd:annotation>
-      <xsd:documentation>Moniker for ClavePrimariaTieneEstiloCampoFormulario instance.</xsd:documentation>
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="core:ModelElementMoniker">
@@ -1190,13 +482,13 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- EntidadReferencesAtributoEntidad -->
-  <xsd:element name="entidadReferencesAtributoEntidad" type="EntidadReferencesAtributoEntidad" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="EntidadReferencesAtributoEntidad">
+  <!-- EntidadReferencesAtributo -->
+  <xsd:element name="entidadReferencesAtributo" type="EntidadReferencesAtributo" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="EntidadReferencesAtributo">
     <xsd:complexContent>
       <xsd:extension base="core:ModelElement">
         <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end AtributoEntidad -->
+          <!-- Target end Atributo -->
           <xsd:element ref="MonikerAtributoEntidad" minOccurs="1" maxOccurs="1">
             <xsd:annotation>
               <xsd:documentation>[Target role-player]</xsd:documentation>
@@ -1213,11 +505,11 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- EntidadReferencesAtributoEntidad Moniker -->
-  <xsd:element name="entidadReferencesAtributoEntidadMoniker" type="EntidadReferencesAtributoEntidadMoniker" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="EntidadReferencesAtributoEntidadMoniker">
+  <!-- EntidadReferencesAtributo Moniker -->
+  <xsd:element name="entidadReferencesAtributoMoniker" type="EntidadReferencesAtributoMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="EntidadReferencesAtributoMoniker">
     <xsd:annotation>
-      <xsd:documentation>Moniker for EntidadReferencesAtributoEntidad instance.</xsd:documentation>
+      <xsd:documentation>Moniker for EntidadReferencesAtributo instance.</xsd:documentation>
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="core:ModelElementMoniker">
@@ -1270,14 +562,14 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- RelacionBinariaReferencesAtributosRelacioned -->
-  <xsd:element name="relacionBinariaReferencesAtributosRelacioned" type="RelacionBinariaReferencesAtributosRelacioned" substitutionGroup="core:modelElement" />
-  <xsd:complexType name="RelacionBinariaReferencesAtributosRelacioned">
+  <!-- RelacionBinariaReferencesAtributo -->
+  <xsd:element name="relacionBinariaReferencesAtributo" type="RelacionBinariaReferencesAtributo" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="RelacionBinariaReferencesAtributo">
     <xsd:complexContent>
       <xsd:extension base="core:ModelElement">
         <xsd:sequence minOccurs="0" maxOccurs="1">
-          <!-- Target end AtributosRelacion -->
-          <xsd:element ref="MonikerAtributosRelacion" minOccurs="1" maxOccurs="1">
+          <!-- Target end Atributo -->
+          <xsd:element ref="MonikerAtributoEntidad" minOccurs="1" maxOccurs="1">
             <xsd:annotation>
               <xsd:documentation>[Target role-player]</xsd:documentation>
             </xsd:annotation>
@@ -1293,11 +585,11 @@
     </xsd:complexContent>
   </xsd:complexType>
   
-  <!-- RelacionBinariaReferencesAtributosRelacioned Moniker -->
-  <xsd:element name="relacionBinariaReferencesAtributosRelacionedMoniker" type="RelacionBinariaReferencesAtributosRelacionedMoniker" substitutionGroup="core:modelElementMoniker" />
-  <xsd:complexType name="RelacionBinariaReferencesAtributosRelacionedMoniker">
+  <!-- RelacionBinariaReferencesAtributo Moniker -->
+  <xsd:element name="relacionBinariaReferencesAtributoMoniker" type="RelacionBinariaReferencesAtributoMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="RelacionBinariaReferencesAtributoMoniker">
     <xsd:annotation>
-      <xsd:documentation>Moniker for RelacionBinariaReferencesAtributosRelacioned instance.</xsd:documentation>
+      <xsd:documentation>Moniker for RelacionBinariaReferencesAtributo instance.</xsd:documentation>
     </xsd:annotation>
     <xsd:complexContent>
       <xsd:extension base="core:ModelElementMoniker">

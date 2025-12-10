@@ -189,214 +189,6 @@
     <value>Nombre Relacion</value>
     <comment>DisplayName for DomainProperty &apos;NombreRelacion&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion</value>
-    <comment>Description for DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>DisplayName for DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/NombreAtribRel.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Nombre</value>
-    <comment>Description for DomainProperty &apos;NombreAtribRel&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/NombreAtribRel.DisplayName" xml:space="preserve">
-    <value>Nombre Atrib Rel</value>
-    <comment>DisplayName for DomainProperty &apos;NombreAtribRel&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/TipoDato.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Tipo Dato</value>
-    <comment>Description for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/TipoDato.DisplayName" xml:space="preserve">
-    <value>Tipo Dato</value>
-    <comment>DisplayName for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/Longitud.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Longitud</value>
-    <comment>Description for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/Longitud.DisplayName" xml:space="preserve">
-    <value>Longitud</value>
-    <comment>DisplayName for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/EsRepetido.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Repetido</value>
-    <comment>Description for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/EsRepetido.DisplayName" xml:space="preserve">
-    <value>Es Repetido</value>
-    <comment>DisplayName for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/EsNulo.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Nulo</value>
-    <comment>Description for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion/EsNulo.DisplayName" xml:space="preserve">
-    <value>Es Nulo</value>
-    <comment>DisplayName for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;AtributosRelacion&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio</value>
-    <comment>Description for DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>DisplayName for DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValorMin.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Min</value>
-    <comment>Description for DomainProperty &apos;ValorMin&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValorMin.DisplayName" xml:space="preserve">
-    <value>Valor Min</value>
-    <comment>DisplayName for DomainProperty &apos;ValorMin&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValorMax.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Max</value>
-    <comment>Description for DomainProperty &apos;ValorMax&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValorMax.DisplayName" xml:space="preserve">
-    <value>Valor Max</value>
-    <comment>DisplayName for DomainProperty &apos;ValorMax&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValoresEnumerados.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valores Enumerados</value>
-    <comment>Description for DomainProperty &apos;ValoresEnumerados&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/ValoresEnumerados.DisplayName" xml:space="preserve">
-    <value>Valores Enumerados</value>
-    <comment>DisplayName for DomainProperty &apos;ValoresEnumerados&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/TipoRestriccion.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Tipo Restriccion</value>
-    <comment>Description for DomainProperty &apos;TipoRestriccion&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio/TipoRestriccion.DisplayName" xml:space="preserve">
-    <value>Tipo Restriccion</value>
-    <comment>DisplayName for DomainProperty &apos;TipoRestriccion&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb</value>
-    <comment>Description for DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.DisplayName" xml:space="preserve">
-    <value>Estilo Portal Web</value>
-    <comment>DisplayName for DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/AlineacionTitulo.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Alineacion Titulo</value>
-    <comment>Description for DomainProperty &apos;AlineacionTitulo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/AlineacionTitulo.DisplayName" xml:space="preserve">
-    <value>Alineacion Titulo</value>
-    <comment>DisplayName for DomainProperty &apos;AlineacionTitulo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/TituloPortal.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Titulo Portal</value>
-    <comment>Description for DomainProperty &apos;TituloPortal&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/TituloPortal.DisplayName" xml:space="preserve">
-    <value>Titulo Portal</value>
-    <comment>DisplayName for DomainProperty &apos;TituloPortal&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/TipoLetraTitulo.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Tipo Letra Titulo</value>
-    <comment>Description for DomainProperty &apos;TipoLetraTitulo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/TipoLetraTitulo.DisplayName" xml:space="preserve">
-    <value>Tipo Letra Titulo</value>
-    <comment>DisplayName for DomainProperty &apos;TipoLetraTitulo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/ColorFondo.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Color Fondo</value>
-    <comment>Description for DomainProperty &apos;ColorFondo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb/ColorFondo.DisplayName" xml:space="preserve">
-    <value>Color Fondo</value>
-    <comment>DisplayName for DomainProperty &apos;ColorFondo&apos; on DomainClass &apos;EstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb</value>
-    <comment>Description for DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.DisplayName" xml:space="preserve">
-    <value>Estilo Pagina Web</value>
-    <comment>DisplayName for DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/ColorEnum.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Color Enum</value>
-    <comment>Description for DomainProperty &apos;ColorEnum&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/ColorEnum.DisplayName" xml:space="preserve">
-    <value>Color Enum</value>
-    <comment>DisplayName for DomainProperty &apos;ColorEnum&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/Alineacion.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Alineacion</value>
-    <comment>Description for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/Alineacion.DisplayName" xml:space="preserve">
-    <value>Alineacion</value>
-    <comment>DisplayName for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/DomainProperty3.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Domain Property3</value>
-    <comment>Description for DomainProperty &apos;DomainProperty3&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb/DomainProperty3.DisplayName" xml:space="preserve">
-    <value>Domain Property3</value>
-    <comment>DisplayName for DomainProperty &apos;DomainProperty3&apos; on DomainClass &apos;EstiloPaginaWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario</value>
-    <comment>Description for DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/ColorEtiqueta.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Color Etiqueta</value>
-    <comment>Description for DomainProperty &apos;ColorEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/ColorEtiqueta.DisplayName" xml:space="preserve">
-    <value>Color Etiqueta</value>
-    <comment>DisplayName for DomainProperty &apos;ColorEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/TamanoEtiqueta.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tamano Etiqueta</value>
-    <comment>Description for DomainProperty &apos;TamanoEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/TamanoEtiqueta.DisplayName" xml:space="preserve">
-    <value>Tamano Etiqueta</value>
-    <comment>DisplayName for DomainProperty &apos;TamanoEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/TipoLetraEtiqueta.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tipo Letra Etiqueta</value>
-    <comment>Description for DomainProperty &apos;TipoLetraEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/TipoLetraEtiqueta.DisplayName" xml:space="preserve">
-    <value>Tipo Letra Etiqueta</value>
-    <comment>DisplayName for DomainProperty &apos;TipoLetraEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/AlineacionEtiqueta.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Alineacion Etiqueta</value>
-    <comment>Description for DomainProperty &apos;AlineacionEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/AlineacionEtiqueta.DisplayName" xml:space="preserve">
-    <value>Alineacion Etiqueta</value>
-    <comment>DisplayName for DomainProperty &apos;AlineacionEtiqueta&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/FormatoCampo.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Formato Campo</value>
-    <comment>Description for DomainProperty &apos;FormatoCampo&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario/FormatoCampo.DisplayName" xml:space="preserve">
-    <value>Formato Campo</value>
-    <comment>DisplayName for DomainProperty &apos;FormatoCampo&apos; on DomainClass &apos;EstiloCampoFormulario&apos;</comment>
-  </data>
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad</value>
     <comment>Description for DomainClass &apos;Entidad&apos;</comment>
@@ -413,53 +205,61 @@
     <value>Nombre Entidad</value>
     <comment>DisplayName for DomainProperty &apos;NombreEntidad&apos; on DomainClass &apos;Entidad&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad</value>
-    <comment>Description for DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>DisplayName for DomainClass &apos;AtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/NombreAtribEnt.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/NombreAtributo.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Nombre</value>
-    <comment>Description for DomainProperty &apos;NombreAtribEnt&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainProperty &apos;NombreAtributo&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/NombreAtribEnt.DisplayName" xml:space="preserve">
-    <value>Nombre Atrib Ent</value>
-    <comment>DisplayName for DomainProperty &apos;NombreAtribEnt&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/NombreAtributo.DisplayName" xml:space="preserve">
+    <value>Nombre Atributo</value>
+    <comment>DisplayName for DomainProperty &apos;NombreAtributo&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/Longitud.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/Longitud.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Longitud</value>
-    <comment>Description for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainProperty &apos;Longitud&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/Longitud.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/Longitud.DisplayName" xml:space="preserve">
     <value>Longitud</value>
-    <comment>DisplayName for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>DisplayName for DomainProperty &apos;Longitud&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/EsNulo.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/EsNulo.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Es Nulo</value>
-    <comment>Description for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/EsNulo.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/EsNulo.DisplayName" xml:space="preserve">
     <value>Es Nulo</value>
-    <comment>DisplayName for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>DisplayName for DomainProperty &apos;EsNulo&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/TipoDato.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/TipoDato.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Tipo Dato</value>
-    <comment>Description for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/TipoDato.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/TipoDato.DisplayName" xml:space="preserve">
     <value>Tipo Dato</value>
-    <comment>DisplayName for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>DisplayName for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/EsRepetido.Description" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/EsRepetido.Description" xml:space="preserve">
     <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Es Repetido</value>
-    <comment>Description for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>Description for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad/EsRepetido.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/EsRepetido.DisplayName" xml:space="preserve">
     <value>Es Repetido</value>
-    <comment>DisplayName for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;AtributoEntidad&apos;</comment>
+    <comment>DisplayName for DomainProperty &apos;EsRepetido&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/NombreTipo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo.Nombre Tipo</value>
+    <comment>Description for DomainProperty &apos;NombreTipo&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo/NombreTipo.DisplayName" xml:space="preserve">
+    <value>Nombre Tipo</value>
+    <comment>DisplayName for DomainProperty &apos;NombreTipo&apos; on DomainClass &apos;Atributo&apos;</comment>
   </data>
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Figura.Description" xml:space="preserve">
     <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Figura</value>
@@ -476,230 +276,6 @@
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.Figura/nombreFig.DisplayName" xml:space="preserve">
     <value>Nombre Fig</value>
     <comment>DisplayName for DomainProperty &apos;nombreFig&apos; on DomainClass &apos;Figura&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb</value>
-    <comment>Description for DomainClass &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DisplayName" xml:space="preserve">
-    <value>DERAWeb BDModel Tiene Estilo Portal Web</value>
-    <comment>DisplayName for DomainClass &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModel</value>
-    <comment>Description for DomainRole &apos;DERAWebBDModel&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.DisplayName" xml:space="preserve">
-    <value>DERAWeb BDModel</value>
-    <comment>DisplayName for DomainRole &apos;DERAWebBDModel&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.PropertyDisplayName" xml:space="preserve">
-    <value>Estilo Portal Web</value>
-    <comment>PropertyDisplayName for DomainRole &apos;DERAWebBDModel&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb</value>
-    <comment>Description for DomainRole &apos;EstiloPortalWeb&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.DisplayName" xml:space="preserve">
-    <value>Estilo Portal Web</value>
-    <comment>DisplayName for DomainRole &apos;EstiloPortalWeb&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.PropertyDisplayName" xml:space="preserve">
-    <value>DERAWeb BDModel</value>
-    <comment>PropertyDisplayName for DomainRole &apos;EstiloPortalWeb&apos; on DomainRelationship &apos;DERAWebBDModelTieneEstiloPortalWeb&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio</value>
-    <comment>Description for DomainClass &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad Tiene Restriccion Dominio</value>
-    <comment>DisplayName for DomainClass &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidad</value>
-    <comment>Description for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>DisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.PropertyDisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.RestriccionDominio</value>
-    <comment>Description for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>DisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>PropertyDisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoEntidadTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio</value>
-    <comment>Description for DomainClass &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion Tiene Restriccion Dominio</value>
-    <comment>DisplayName for DomainClass &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacion</value>
-    <comment>Description for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>DisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.PropertyDisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.RestriccionDominio</value>
-    <comment>Description for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>DisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>PropertyDisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributosRelacionTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio</value>
-    <comment>Description for DomainClass &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Clave Primaria Tiene Restriccion Dominio</value>
-    <comment>DisplayName for DomainClass &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimaria</value>
-    <comment>Description for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.DisplayName" xml:space="preserve">
-    <value>Clave Primaria</value>
-    <comment>DisplayName for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.PropertyDisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>PropertyDisplayName for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.RestriccionDominio</value>
-    <comment>Description for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.DisplayName" xml:space="preserve">
-    <value>Restriccion Dominio</value>
-    <comment>DisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName" xml:space="preserve">
-    <value>Clave Primaria</value>
-    <comment>PropertyDisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;ClavePrimariaTieneRestriccionDominio&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario</value>
-    <comment>Description for DomainClass &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad Tiene Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainClass &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidad</value>
-    <comment>Description for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>DisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.PropertyDisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormulario</value>
-    <comment>Description for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>PropertyDisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributoEntidadTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario</value>
-    <comment>Description for DomainClass &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion Tiene Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainClass &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacion</value>
-    <comment>Description for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>DisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.PropertyDisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormulario</value>
-    <comment>Description for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>PropertyDisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;AtributosRelacionTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario</value>
-    <comment>Description for DomainClass &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Clave Primaria Tiene Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainClass &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimaria</value>
-    <comment>Description for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.DisplayName" xml:space="preserve">
-    <value>Clave Primaria</value>
-    <comment>DisplayName for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.PropertyDisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>PropertyDisplayName for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.Description" xml:space="preserve">
-    <value>Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormulario</value>
-    <comment>Description for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName" xml:space="preserve">
-    <value>Estilo Campo Formulario</value>
-    <comment>DisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName" xml:space="preserve">
-    <value>Clave Primaria</value>
-    <comment>PropertyDisplayName for DomainRole &apos;EstiloCampoFormulario&apos; on DomainRelationship &apos;ClavePrimariaTieneEstiloCampoFormulario&apos;</comment>
   </data>
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.Description" xml:space="preserve">
     <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria</value>
@@ -829,37 +405,37 @@
     <value>DERAWeb BDModel</value>
     <comment>PropertyDisplayName for DomainRole &apos;Figura&apos; on DomainRelationship &apos;DERAWebBDModelHasFigurae&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad</value>
-    <comment>Description for DomainClass &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo</value>
+    <comment>Description for DomainClass &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.DisplayName" xml:space="preserve">
-    <value>Entidad References Atributo Entidad</value>
-    <comment>DisplayName for DomainClass &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.DisplayName" xml:space="preserve">
+    <value>Entidad References Atributo</value>
+    <comment>DisplayName for DomainClass &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Entidad</value>
-    <comment>Description for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Entidad</value>
+    <comment>Description for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.DisplayName" xml:space="preserve">
     <value>Entidad</value>
-    <comment>DisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+    <comment>DisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.PropertyDisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>PropertyDisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidad</value>
-    <comment>Description for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Atributo</value>
+    <comment>Description for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.DisplayName" xml:space="preserve">
-    <value>Atributo Entidad</value>
-    <comment>DisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.PropertyDisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.PropertyDisplayName" xml:space="preserve">
     <value>Entidad</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributoEntidad&apos; on DomainRelationship &apos;EntidadReferencesAtributoEntidad&apos;</comment>
+    <comment>PropertyDisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadReferencesAtributo&apos;</comment>
   </data>
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria.Description" xml:space="preserve">
     <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesClavePrimaria</value>
@@ -893,37 +469,37 @@
     <value>Entidad</value>
     <comment>PropertyDisplayName for DomainRole &apos;ClavePrimaria&apos; on DomainRelationship &apos;EntidadReferencesClavePrimaria&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned</value>
-    <comment>Description for DomainClass &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo</value>
+    <comment>Description for DomainClass &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.DisplayName" xml:space="preserve">
-    <value>Relacion Binaria References Atributos Relacioned</value>
-    <comment>DisplayName for DomainClass &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria References Atributo</value>
+    <comment>DisplayName for DomainClass &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinaria</value>
-    <comment>Description for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinaria</value>
+    <comment>Description for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.DisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.DisplayName" xml:space="preserve">
     <value>Relacion Binaria</value>
-    <comment>DisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+    <comment>DisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.PropertyDisplayName" xml:space="preserve">
-    <value>Atributos Relacioned</value>
-    <comment>PropertyDisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacion</value>
-    <comment>Description for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.Atributo</value>
+    <comment>Description for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.DisplayName" xml:space="preserve">
-    <value>Atributos Relacion</value>
-    <comment>DisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.PropertyDisplayName" xml:space="preserve">
+  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.PropertyDisplayName" xml:space="preserve">
     <value>Relacion Binaria</value>
-    <comment>PropertyDisplayName for DomainRole &apos;AtributosRelacion&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributosRelacioned&apos;</comment>
+    <comment>PropertyDisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;RelacionBinariaReferencesAtributo&apos;</comment>
   </data>
   <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.TipoDatoEnum/Entero.DisplayName" xml:space="preserve">
     <value>Entero</value>
@@ -1122,18 +698,6 @@
     <comment>DisplayName for DomainClass &apos;MetaforaRelBinaria&apos;</comment>
   </data>
   <data name="MetaforaRelBinarianombreDecDefaultText" xml:space="preserve">
-    <value>nombreDec</value>
-    <comment>Text decorator default text</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel.Description" xml:space="preserve">
-    <value>Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel</value>
-    <comment>Description for DomainClass &apos;MetaforaAtributoRel&apos;</comment>
-  </data>
-  <data name="UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel.DisplayName" xml:space="preserve">
-    <value>Metafora Atributo Rel</value>
-    <comment>DisplayName for DomainClass &apos;MetaforaAtributoRel&apos;</comment>
-  </data>
-  <data name="MetaforaAtributoRelnombreDecDefaultText" xml:space="preserve">
     <value>nombreDec</value>
     <comment>Text decorator default text</comment>
   </data>

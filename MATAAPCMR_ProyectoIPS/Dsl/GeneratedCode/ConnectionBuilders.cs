@@ -277,7 +277,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	/// <summary>
 	/// ConnectionBuilder class to provide logic for constructing connections between elements.
 	/// </summary>
-	public static partial class EntidadReferencesAtributoEntidadBuilder
+	public static partial class EntidadReferencesAtributoBuilder
 	{
 		#region Accept Connection Methods
 		/// <summary>
@@ -306,7 +306,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		public static bool CanAcceptTarget(DslModeling::ModelElement candidate)
 		{
 			if (candidate == null) return false;
-			else if (candidate is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)
+			else if (candidate is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 			{ 
 				return true;
 			}
@@ -347,12 +347,12 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			{
 				if (candidateSource is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
 				{
-					if (candidateTarget is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)
+					if (candidateTarget is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 					{
 						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad sourceEntidad = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)candidateSource;
-						global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad targetAtributoEntidad = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)candidateTarget;
-						if(targetAtributoEntidad == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.GetLinkToEntidad(targetAtributoEntidad) != null) return false;
-						if(targetAtributoEntidad == null || sourceEntidad == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.GetLinks(sourceEntidad, targetAtributoEntidad).Count > 0) return false;
+						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo targetAtributo = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)candidateTarget;
+						if(targetAtributo == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.GetLinkToEntidad(targetAtributo) != null) return false;
+						if(targetAtributo == null || sourceEntidad == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.GetLinks(sourceEntidad, targetAtributo).Count > 0) return false;
 						return true;
 					}
 				}
@@ -386,11 +386,11 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			{
 				if (source is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)
 				{
-					if (target is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)
+					if (target is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 					{
 						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad sourceAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad)source;
-						global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad targetAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad)target;
-						DslModeling::ElementLink result = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad(sourceAccepted, targetAccepted);
+						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo targetAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)target;
+						DslModeling::ElementLink result = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo(sourceAccepted, targetAccepted);
 						if (DslModeling::DomainClassInfo.HasNameProperty(result))
 						{
 							DslModeling::DomainClassInfo.SetUniqueName(result);
@@ -540,7 +540,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	/// <summary>
 	/// ConnectionBuilder class to provide logic for constructing connections between elements.
 	/// </summary>
-	public static partial class RelacionBinariaReferencesAtributosRelacionedBuilder
+	public static partial class RelacionBinariaReferencesAtributoBuilder
 	{
 		#region Accept Connection Methods
 		/// <summary>
@@ -569,7 +569,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		public static bool CanAcceptTarget(DslModeling::ModelElement candidate)
 		{
 			if (candidate == null) return false;
-			else if (candidate is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)
+			else if (candidate is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 			{ 
 				return true;
 			}
@@ -610,12 +610,12 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			{
 				if (candidateSource is global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria)
 				{
-					if (candidateTarget is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)
+					if (candidateTarget is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 					{
 						global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria sourceRelacionBinaria = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria)candidateSource;
-						global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion targetAtributosRelacion = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)candidateTarget;
-						if(targetAtributosRelacion == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.GetLinkToRelacionBinaria(targetAtributosRelacion) != null) return false;
-						if(targetAtributosRelacion == null || sourceRelacionBinaria == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.GetLinks(sourceRelacionBinaria, targetAtributosRelacion).Count > 0) return false;
+						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo targetAtributo = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)candidateTarget;
+						if(targetAtributo == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.GetLinkToRelacionBinaria(targetAtributo) != null) return false;
+						if(targetAtributo == null || sourceRelacionBinaria == null || global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.GetLinks(sourceRelacionBinaria, targetAtributo).Count > 0) return false;
 						return true;
 					}
 				}
@@ -649,11 +649,11 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			{
 				if (source is global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria)
 				{
-					if (target is global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)
+					if (target is global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)
 					{
 						global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria sourceAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria)source;
-						global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion targetAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion)target;
-						DslModeling::ElementLink result = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned(sourceAccepted, targetAccepted);
+						global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo targetAccepted = (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo)target;
+						DslModeling::ElementLink result = new global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo(sourceAccepted, targetAccepted);
 						if (DslModeling::DomainClassInfo.HasNameProperty(result))
 						{
 							DslModeling::DomainClassInfo.SetUniqueName(result);

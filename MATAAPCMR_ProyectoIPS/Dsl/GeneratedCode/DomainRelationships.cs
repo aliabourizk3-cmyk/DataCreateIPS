@@ -12,1832 +12,6 @@ using DslDesign = global::Microsoft.VisualStudio.Modeling.Design;
 namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 {
 	/// <summary>
-	/// DomainRelationship DERAWebBDModelTieneEstiloPortalWeb
-	/// Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("1264ded3-4f63-4c02-a50e-03a01b6d0b80")]
-	public partial class DERAWebBDModelTieneEstiloPortalWeb : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// DERAWebBDModelTieneEstiloPortalWeb domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x1264ded3, 0x4f63, 0x4c02, 0xa5, 0x0e, 0x03, 0xa0, 0x1b, 0x6d, 0x0b, 0x80);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a DERAWebBDModelTieneEstiloPortalWeb link in the same Partition as the given DERAWebBDModel
-		/// </summary>
-		/// <param name="source">DERAWebBDModel to use as the source of the relationship.</param>
-		/// <param name="target">EstiloPortalWeb to use as the target of the relationship.</param>
-		public DERAWebBDModelTieneEstiloPortalWeb(DERAWebBDModel source, EstiloPortalWeb target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId, source), new DslModeling::RoleAssignment(DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWebDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public DERAWebBDModelTieneEstiloPortalWeb(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public DERAWebBDModelTieneEstiloPortalWeb(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public DERAWebBDModelTieneEstiloPortalWeb(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public DERAWebBDModelTieneEstiloPortalWeb(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region DERAWebBDModel domain role code
-		
-		/// <summary>
-		/// DERAWebBDModel domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid DERAWebBDModelDomainRoleId = new global::System.Guid(0x526ac985, 0x4470, 0x44b3, 0x96, 0x3b, 0xff, 0xc4, 0xb9, 0x40, 0xf5, 0x6f);
-		
-		/// <summary>
-		/// DomainRole DERAWebBDModel
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModel
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "EstiloPortalWeb", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/DERAWebBDModel.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("526ac985-4470-44b3-963b-ffc4b940f56f")]
-		public virtual DERAWebBDModel DERAWebBDModel
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (DERAWebBDModel)DslModeling::DomainRoleInfo.GetRolePlayer(this, DERAWebBDModelDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, DERAWebBDModelDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access DERAWebBDModel of a EstiloPortalWeb
-		/// <summary>
-		/// Gets DERAWebBDModel.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static DERAWebBDModel GetDERAWebBDModel(EstiloPortalWeb element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, EstiloPortalWebDomainRoleId) as DERAWebBDModel;
-		}
-		
-		/// <summary>
-		/// Sets DERAWebBDModel.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetDERAWebBDModel(EstiloPortalWeb element, DERAWebBDModel newDERAWebBDModel)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, EstiloPortalWebDomainRoleId, newDERAWebBDModel);
-		}
-		#endregion
-		#region EstiloPortalWeb domain role code
-		
-		/// <summary>
-		/// EstiloPortalWeb domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid EstiloPortalWebDomainRoleId = new global::System.Guid(0x785bc8d2, 0x5b99, 0x4e2e, 0x82, 0x62, 0x79, 0x7d, 0x3c, 0x20, 0x1b, 0x46);
-		
-		/// <summary>
-		/// DomainRole EstiloPortalWeb
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "DERAWebBDModel", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb/EstiloPortalWeb.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.One)]
-		[DslModeling::DomainObjectId("785bc8d2-5b99-4e2e-8262-797d3c201b46")]
-		public virtual EstiloPortalWeb EstiloPortalWeb
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (EstiloPortalWeb)DslModeling::DomainRoleInfo.GetRolePlayer(this, EstiloPortalWebDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, EstiloPortalWebDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access EstiloPortalWeb of a DERAWebBDModel
-		/// <summary>
-		/// Gets EstiloPortalWeb.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static EstiloPortalWeb GetEstiloPortalWeb(DERAWebBDModel element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, DERAWebBDModelDomainRoleId) as EstiloPortalWeb;
-		}
-		
-		/// <summary>
-		/// Sets EstiloPortalWeb.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetEstiloPortalWeb(DERAWebBDModel element, EstiloPortalWeb newEstiloPortalWeb)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, DERAWebBDModelDomainRoleId, newEstiloPortalWeb);
-		}
-		#endregion
-		#region DERAWebBDModel link accessor
-		/// <summary>
-		/// Get the DERAWebBDModelTieneEstiloPortalWeb link to a DERAWebBDModel.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb GetLinkToEstiloPortalWeb (global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel dERAWebBDModelInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb>(dERAWebBDModelInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of DERAWebBDModel not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region EstiloPortalWeb link accessor
-		/// <summary>
-		/// Get the DERAWebBDModelTieneEstiloPortalWeb link to a EstiloPortalWeb.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb GetLinkToDERAWebBDModel (global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb estiloPortalWebInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb>(estiloPortalWebInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWebDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of EstiloPortalWeb not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region DERAWebBDModelTieneEstiloPortalWeb instance accessors
-		
-		/// <summary>
-		/// Get any DERAWebBDModelTieneEstiloPortalWeb links between a given DERAWebBDModel and a EstiloPortalWeb.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb link in links )
-			{
-				if ( target.Equals(link.EstiloPortalWeb) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one DERAWebBDModelTieneEstiloPortalWeb link between a given DERAWebBDModeland a EstiloPortalWeb.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModel source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb link in links )
-			{
-				if ( target.Equals(link.EstiloPortalWeb) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship AtributoEntidadTieneRestriccionDominio
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("a6fba25a-6052-4f35-b128-f5b9547affdf")]
-	public partial class AtributoEntidadTieneRestriccionDominio : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// AtributoEntidadTieneRestriccionDominio domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0xa6fba25a, 0x6052, 0x4f35, 0xb1, 0x28, 0xf5, 0xb9, 0x54, 0x7a, 0xff, 0xdf);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a AtributoEntidadTieneRestriccionDominio link in the same Partition as the given AtributoEntidad
-		/// </summary>
-		/// <param name="source">AtributoEntidad to use as the source of the relationship.</param>
-		/// <param name="target">RestriccionDominio to use as the target of the relationship.</param>
-		public AtributoEntidadTieneRestriccionDominio(AtributoEntidad source, RestriccionDominio target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(AtributoEntidadTieneRestriccionDominio.AtributoEntidadDomainRoleId, source), new DslModeling::RoleAssignment(AtributoEntidadTieneRestriccionDominio.RestriccionDominioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributoEntidadTieneRestriccionDominio(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributoEntidadTieneRestriccionDominio(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributoEntidadTieneRestriccionDominio(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributoEntidadTieneRestriccionDominio(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region AtributoEntidad domain role code
-		
-		/// <summary>
-		/// AtributoEntidad domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid AtributoEntidadDomainRoleId = new global::System.Guid(0x1c2c4819, 0x3373, 0x4171, 0xad, 0x16, 0x06, 0x52, 0x54, 0x64, 0x0d, 0x48);
-		
-		/// <summary>
-		/// DomainRole AtributoEntidad
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidad
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "RestriccionDominio", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/AtributoEntidad.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("1c2c4819-3373-4171-ad16-065254640d48")]
-		public virtual AtributoEntidad AtributoEntidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (AtributoEntidad)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributoEntidadDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributoEntidadDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access AtributoEntidad of a RestriccionDominio
-		/// <summary>
-		/// Gets AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static AtributoEntidad GetAtributoEntidad(RestriccionDominio element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, RestriccionDominioDomainRoleId) as AtributoEntidad;
-		}
-		
-		/// <summary>
-		/// Sets AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetAtributoEntidad(RestriccionDominio element, AtributoEntidad newAtributoEntidad)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, RestriccionDominioDomainRoleId, newAtributoEntidad);
-		}
-		#endregion
-		#region RestriccionDominio domain role code
-		
-		/// <summary>
-		/// RestriccionDominio domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid RestriccionDominioDomainRoleId = new global::System.Guid(0xb08dfa30, 0x608f, 0x4ee7, 0x81, 0x1e, 0xe2, 0x3a, 0x1b, 0x8d, 0xf5, 0x5a);
-		
-		/// <summary>
-		/// DomainRole RestriccionDominio
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.RestriccionDominio
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "AtributoEntidad", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("b08dfa30-608f-4ee7-811e-e23a1b8df55a")]
-		public virtual RestriccionDominio RestriccionDominio
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (RestriccionDominio)DslModeling::DomainRoleInfo.GetRolePlayer(this, RestriccionDominioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, RestriccionDominioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access RestriccionDominio of a AtributoEntidad
-		/// <summary>
-		/// Gets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static RestriccionDominio GetRestriccionDominio(AtributoEntidad element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributoEntidadDomainRoleId) as RestriccionDominio;
-		}
-		
-		/// <summary>
-		/// Sets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetRestriccionDominio(AtributoEntidad element, RestriccionDominio newRestriccionDominio)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributoEntidadDomainRoleId, newRestriccionDominio);
-		}
-		#endregion
-		#region AtributoEntidad link accessor
-		/// <summary>
-		/// Get the AtributoEntidadTieneRestriccionDominio link to a AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio GetLinkToRestriccionDominio (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad atributoEntidadInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio>(atributoEntidadInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidadDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributoEntidad not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region RestriccionDominio link accessor
-		/// <summary>
-		/// Get the AtributoEntidadTieneRestriccionDominio link to a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio GetLinkToAtributoEntidad (global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio restriccionDominioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio>(restriccionDominioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.RestriccionDominioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of RestriccionDominio not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region AtributoEntidadTieneRestriccionDominio instance accessors
-		
-		/// <summary>
-		/// Get any AtributoEntidadTieneRestriccionDominio links between a given AtributoEntidad and a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one AtributoEntidadTieneRestriccionDominio link between a given AtributoEntidadand a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship AtributosRelacionTieneRestriccionDominio
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("49c815ee-44c2-4943-876e-2d6e6c05f77e")]
-	public partial class AtributosRelacionTieneRestriccionDominio : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// AtributosRelacionTieneRestriccionDominio domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x49c815ee, 0x44c2, 0x4943, 0x87, 0x6e, 0x2d, 0x6e, 0x6c, 0x05, 0xf7, 0x7e);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a AtributosRelacionTieneRestriccionDominio link in the same Partition as the given AtributosRelacion
-		/// </summary>
-		/// <param name="source">AtributosRelacion to use as the source of the relationship.</param>
-		/// <param name="target">RestriccionDominio to use as the target of the relationship.</param>
-		public AtributosRelacionTieneRestriccionDominio(AtributosRelacion source, RestriccionDominio target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(AtributosRelacionTieneRestriccionDominio.AtributosRelacionDomainRoleId, source), new DslModeling::RoleAssignment(AtributosRelacionTieneRestriccionDominio.RestriccionDominioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributosRelacionTieneRestriccionDominio(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributosRelacionTieneRestriccionDominio(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributosRelacionTieneRestriccionDominio(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributosRelacionTieneRestriccionDominio(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region AtributosRelacion domain role code
-		
-		/// <summary>
-		/// AtributosRelacion domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid AtributosRelacionDomainRoleId = new global::System.Guid(0xef4087d2, 0x44c9, 0x4f96, 0xb2, 0x49, 0x56, 0x53, 0x9a, 0x62, 0x4b, 0x6c);
-		
-		/// <summary>
-		/// DomainRole AtributosRelacion
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacion
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "RestriccionDominio", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/AtributosRelacion.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("ef4087d2-44c9-4f96-b249-56539a624b6c")]
-		public virtual AtributosRelacion AtributosRelacion
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (AtributosRelacion)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributosRelacionDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributosRelacionDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access AtributosRelacion of a RestriccionDominio
-		/// <summary>
-		/// Gets AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static AtributosRelacion GetAtributosRelacion(RestriccionDominio element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, RestriccionDominioDomainRoleId) as AtributosRelacion;
-		}
-		
-		/// <summary>
-		/// Sets AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetAtributosRelacion(RestriccionDominio element, AtributosRelacion newAtributosRelacion)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, RestriccionDominioDomainRoleId, newAtributosRelacion);
-		}
-		#endregion
-		#region RestriccionDominio domain role code
-		
-		/// <summary>
-		/// RestriccionDominio domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid RestriccionDominioDomainRoleId = new global::System.Guid(0x735fdac6, 0xc0d0, 0x4685, 0xb6, 0xed, 0x2e, 0x66, 0xd8, 0xc4, 0x6e, 0x0f);
-		
-		/// <summary>
-		/// DomainRole RestriccionDominio
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.RestriccionDominio
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "AtributosRelacion", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("735fdac6-c0d0-4685-b6ed-2e66d8c46e0f")]
-		public virtual RestriccionDominio RestriccionDominio
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (RestriccionDominio)DslModeling::DomainRoleInfo.GetRolePlayer(this, RestriccionDominioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, RestriccionDominioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access RestriccionDominio of a AtributosRelacion
-		/// <summary>
-		/// Gets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static RestriccionDominio GetRestriccionDominio(AtributosRelacion element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributosRelacionDomainRoleId) as RestriccionDominio;
-		}
-		
-		/// <summary>
-		/// Sets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetRestriccionDominio(AtributosRelacion element, RestriccionDominio newRestriccionDominio)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributosRelacionDomainRoleId, newRestriccionDominio);
-		}
-		#endregion
-		#region AtributosRelacion link accessor
-		/// <summary>
-		/// Get the AtributosRelacionTieneRestriccionDominio link to a AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio GetLinkToRestriccionDominio (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion atributosRelacionInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio>(atributosRelacionInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacionDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributosRelacion not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region RestriccionDominio link accessor
-		/// <summary>
-		/// Get the AtributosRelacionTieneRestriccionDominio link to a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio GetLinkToAtributosRelacion (global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio restriccionDominioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio>(restriccionDominioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.RestriccionDominioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of RestriccionDominio not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region AtributosRelacionTieneRestriccionDominio instance accessors
-		
-		/// <summary>
-		/// Get any AtributosRelacionTieneRestriccionDominio links between a given AtributosRelacion and a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacionDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one AtributosRelacionTieneRestriccionDominio link between a given AtributosRelacionand a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacionDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship ClavePrimariaTieneRestriccionDominio
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("ecf99cf0-b639-4c8e-adef-d2eb76a81a6a")]
-	public partial class ClavePrimariaTieneRestriccionDominio : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// ClavePrimariaTieneRestriccionDominio domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0xecf99cf0, 0xb639, 0x4c8e, 0xad, 0xef, 0xd2, 0xeb, 0x76, 0xa8, 0x1a, 0x6a);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a ClavePrimariaTieneRestriccionDominio link in the same Partition as the given ClavePrimaria
-		/// </summary>
-		/// <param name="source">ClavePrimaria to use as the source of the relationship.</param>
-		/// <param name="target">RestriccionDominio to use as the target of the relationship.</param>
-		public ClavePrimariaTieneRestriccionDominio(ClavePrimaria source, RestriccionDominio target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(ClavePrimariaTieneRestriccionDominio.ClavePrimariaDomainRoleId, source), new DslModeling::RoleAssignment(ClavePrimariaTieneRestriccionDominio.RestriccionDominioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public ClavePrimariaTieneRestriccionDominio(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public ClavePrimariaTieneRestriccionDominio(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public ClavePrimariaTieneRestriccionDominio(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public ClavePrimariaTieneRestriccionDominio(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region ClavePrimaria domain role code
-		
-		/// <summary>
-		/// ClavePrimaria domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid ClavePrimariaDomainRoleId = new global::System.Guid(0xaf320559, 0xc109, 0x4004, 0xa7, 0x3e, 0x18, 0x68, 0xec, 0x35, 0xdc, 0xfe);
-		
-		/// <summary>
-		/// DomainRole ClavePrimaria
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimaria
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "RestriccionDominio", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/ClavePrimaria.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("af320559-c109-4004-a73e-1868ec35dcfe")]
-		public virtual ClavePrimaria ClavePrimaria
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (ClavePrimaria)DslModeling::DomainRoleInfo.GetRolePlayer(this, ClavePrimariaDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, ClavePrimariaDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access ClavePrimaria of a RestriccionDominio
-		/// <summary>
-		/// Gets ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static ClavePrimaria GetClavePrimaria(RestriccionDominio element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, RestriccionDominioDomainRoleId) as ClavePrimaria;
-		}
-		
-		/// <summary>
-		/// Sets ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetClavePrimaria(RestriccionDominio element, ClavePrimaria newClavePrimaria)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, RestriccionDominioDomainRoleId, newClavePrimaria);
-		}
-		#endregion
-		#region RestriccionDominio domain role code
-		
-		/// <summary>
-		/// RestriccionDominio domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid RestriccionDominioDomainRoleId = new global::System.Guid(0x1a587c21, 0xacb9, 0x48bf, 0xb2, 0xd9, 0x8b, 0x18, 0xe3, 0xad, 0x8f, 0x2c);
-		
-		/// <summary>
-		/// DomainRole RestriccionDominio
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.RestriccionDominio
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "ClavePrimaria", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("1a587c21-acb9-48bf-b2d9-8b18e3ad8f2c")]
-		public virtual RestriccionDominio RestriccionDominio
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (RestriccionDominio)DslModeling::DomainRoleInfo.GetRolePlayer(this, RestriccionDominioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, RestriccionDominioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access RestriccionDominio of a ClavePrimaria
-		/// <summary>
-		/// Gets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static RestriccionDominio GetRestriccionDominio(ClavePrimaria element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, ClavePrimariaDomainRoleId) as RestriccionDominio;
-		}
-		
-		/// <summary>
-		/// Sets RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetRestriccionDominio(ClavePrimaria element, RestriccionDominio newRestriccionDominio)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, ClavePrimariaDomainRoleId, newRestriccionDominio);
-		}
-		#endregion
-		#region ClavePrimaria link accessor
-		/// <summary>
-		/// Get the ClavePrimariaTieneRestriccionDominio link to a ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio GetLinkToRestriccionDominio (global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria clavePrimariaInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio>(clavePrimariaInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimariaDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of ClavePrimaria not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region RestriccionDominio link accessor
-		/// <summary>
-		/// Get the ClavePrimariaTieneRestriccionDominio link to a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio GetLinkToClavePrimaria (global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio restriccionDominioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio>(restriccionDominioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.RestriccionDominioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of RestriccionDominio not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region ClavePrimariaTieneRestriccionDominio instance accessors
-		
-		/// <summary>
-		/// Get any ClavePrimariaTieneRestriccionDominio links between a given ClavePrimaria and a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one ClavePrimariaTieneRestriccionDominio link between a given ClavePrimariaand a RestriccionDominio.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio link in links )
-			{
-				if ( target.Equals(link.RestriccionDominio) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship AtributoEntidadTieneEstiloCampoFormulario
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("28ec8d45-a6d1-4c41-970f-f38e3e21a715")]
-	public partial class AtributoEntidadTieneEstiloCampoFormulario : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// AtributoEntidadTieneEstiloCampoFormulario domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x28ec8d45, 0xa6d1, 0x4c41, 0x97, 0x0f, 0xf3, 0x8e, 0x3e, 0x21, 0xa7, 0x15);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a AtributoEntidadTieneEstiloCampoFormulario link in the same Partition as the given AtributoEntidad
-		/// </summary>
-		/// <param name="source">AtributoEntidad to use as the source of the relationship.</param>
-		/// <param name="target">EstiloCampoFormulario to use as the target of the relationship.</param>
-		public AtributoEntidadTieneEstiloCampoFormulario(AtributoEntidad source, EstiloCampoFormulario target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId, source), new DslModeling::RoleAssignment(AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributoEntidadTieneEstiloCampoFormulario(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributoEntidadTieneEstiloCampoFormulario(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributoEntidadTieneEstiloCampoFormulario(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributoEntidadTieneEstiloCampoFormulario(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region AtributoEntidad domain role code
-		
-		/// <summary>
-		/// AtributoEntidad domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid AtributoEntidadDomainRoleId = new global::System.Guid(0x0c5d441a, 0x873f, 0x479a, 0x8e, 0x29, 0x2a, 0xe1, 0x65, 0xc9, 0xeb, 0x49);
-		
-		/// <summary>
-		/// DomainRole AtributoEntidad
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidad
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "EstiloCampoFormulario", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/AtributoEntidad.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("0c5d441a-873f-479a-8e29-2ae165c9eb49")]
-		public virtual AtributoEntidad AtributoEntidad
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (AtributoEntidad)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributoEntidadDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributoEntidadDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access AtributoEntidad of a EstiloCampoFormulario
-		/// <summary>
-		/// Gets AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static AtributoEntidad GetAtributoEntidad(EstiloCampoFormulario element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, EstiloCampoFormularioDomainRoleId) as AtributoEntidad;
-		}
-		
-		/// <summary>
-		/// Sets AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetAtributoEntidad(EstiloCampoFormulario element, AtributoEntidad newAtributoEntidad)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, EstiloCampoFormularioDomainRoleId, newAtributoEntidad);
-		}
-		#endregion
-		#region EstiloCampoFormulario domain role code
-		
-		/// <summary>
-		/// EstiloCampoFormulario domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid EstiloCampoFormularioDomainRoleId = new global::System.Guid(0xf26a513a, 0x8a42, 0x4f58, 0xa5, 0xa7, 0x84, 0xba, 0xc1, 0xac, 0x58, 0x7e);
-		
-		/// <summary>
-		/// DomainRole EstiloCampoFormulario
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormulario
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "AtributoEntidad", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("f26a513a-8a42-4f58-a5a7-84bac1ac587e")]
-		public virtual EstiloCampoFormulario EstiloCampoFormulario
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (EstiloCampoFormulario)DslModeling::DomainRoleInfo.GetRolePlayer(this, EstiloCampoFormularioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, EstiloCampoFormularioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access EstiloCampoFormulario of a AtributoEntidad
-		/// <summary>
-		/// Gets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static EstiloCampoFormulario GetEstiloCampoFormulario(AtributoEntidad element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributoEntidadDomainRoleId) as EstiloCampoFormulario;
-		}
-		
-		/// <summary>
-		/// Sets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetEstiloCampoFormulario(AtributoEntidad element, EstiloCampoFormulario newEstiloCampoFormulario)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributoEntidadDomainRoleId, newEstiloCampoFormulario);
-		}
-		#endregion
-		#region AtributoEntidad link accessor
-		/// <summary>
-		/// Get the AtributoEntidadTieneEstiloCampoFormulario link to a AtributoEntidad.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario GetLinkToEstiloCampoFormulario (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad atributoEntidadInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario>(atributoEntidadInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributoEntidad not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region EstiloCampoFormulario link accessor
-		/// <summary>
-		/// Get the AtributoEntidadTieneEstiloCampoFormulario link to a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario GetLinkToAtributoEntidad (global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario estiloCampoFormularioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario>(estiloCampoFormularioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of EstiloCampoFormulario not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region AtributoEntidadTieneEstiloCampoFormulario instance accessors
-		
-		/// <summary>
-		/// Get any AtributoEntidadTieneEstiloCampoFormulario links between a given AtributoEntidad and a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one AtributoEntidadTieneEstiloCampoFormulario link between a given AtributoEntidadand a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship AtributosRelacionTieneEstiloCampoFormulario
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("311c5587-35cb-4fd3-9f7b-4c43ab5906f6")]
-	public partial class AtributosRelacionTieneEstiloCampoFormulario : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// AtributosRelacionTieneEstiloCampoFormulario domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x311c5587, 0x35cb, 0x4fd3, 0x9f, 0x7b, 0x4c, 0x43, 0xab, 0x59, 0x06, 0xf6);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a AtributosRelacionTieneEstiloCampoFormulario link in the same Partition as the given AtributosRelacion
-		/// </summary>
-		/// <param name="source">AtributosRelacion to use as the source of the relationship.</param>
-		/// <param name="target">EstiloCampoFormulario to use as the target of the relationship.</param>
-		public AtributosRelacionTieneEstiloCampoFormulario(AtributosRelacion source, EstiloCampoFormulario target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId, source), new DslModeling::RoleAssignment(AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributosRelacionTieneEstiloCampoFormulario(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributosRelacionTieneEstiloCampoFormulario(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public AtributosRelacionTieneEstiloCampoFormulario(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public AtributosRelacionTieneEstiloCampoFormulario(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region AtributosRelacion domain role code
-		
-		/// <summary>
-		/// AtributosRelacion domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid AtributosRelacionDomainRoleId = new global::System.Guid(0x3b10f709, 0xc38a, 0x4dd9, 0x82, 0x48, 0x24, 0x80, 0x64, 0x81, 0x3d, 0x1c);
-		
-		/// <summary>
-		/// DomainRole AtributosRelacion
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacion
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "EstiloCampoFormulario", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/AtributosRelacion.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("3b10f709-c38a-4dd9-8248-248064813d1c")]
-		public virtual AtributosRelacion AtributosRelacion
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (AtributosRelacion)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributosRelacionDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributosRelacionDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access AtributosRelacion of a EstiloCampoFormulario
-		/// <summary>
-		/// Gets AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static AtributosRelacion GetAtributosRelacion(EstiloCampoFormulario element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, EstiloCampoFormularioDomainRoleId) as AtributosRelacion;
-		}
-		
-		/// <summary>
-		/// Sets AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetAtributosRelacion(EstiloCampoFormulario element, AtributosRelacion newAtributosRelacion)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, EstiloCampoFormularioDomainRoleId, newAtributosRelacion);
-		}
-		#endregion
-		#region EstiloCampoFormulario domain role code
-		
-		/// <summary>
-		/// EstiloCampoFormulario domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid EstiloCampoFormularioDomainRoleId = new global::System.Guid(0x22a08719, 0xe7d9, 0x47a1, 0x93, 0x64, 0x62, 0xea, 0xa6, 0xf6, 0x7b, 0xad);
-		
-		/// <summary>
-		/// DomainRole EstiloCampoFormulario
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormulario
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "AtributosRelacion", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("22a08719-e7d9-47a1-9364-62eaa6f67bad")]
-		public virtual EstiloCampoFormulario EstiloCampoFormulario
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (EstiloCampoFormulario)DslModeling::DomainRoleInfo.GetRolePlayer(this, EstiloCampoFormularioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, EstiloCampoFormularioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access EstiloCampoFormulario of a AtributosRelacion
-		/// <summary>
-		/// Gets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static EstiloCampoFormulario GetEstiloCampoFormulario(AtributosRelacion element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributosRelacionDomainRoleId) as EstiloCampoFormulario;
-		}
-		
-		/// <summary>
-		/// Sets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetEstiloCampoFormulario(AtributosRelacion element, EstiloCampoFormulario newEstiloCampoFormulario)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributosRelacionDomainRoleId, newEstiloCampoFormulario);
-		}
-		#endregion
-		#region AtributosRelacion link accessor
-		/// <summary>
-		/// Get the AtributosRelacionTieneEstiloCampoFormulario link to a AtributosRelacion.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario GetLinkToEstiloCampoFormulario (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion atributosRelacionInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario>(atributosRelacionInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributosRelacion not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region EstiloCampoFormulario link accessor
-		/// <summary>
-		/// Get the AtributosRelacionTieneEstiloCampoFormulario link to a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario GetLinkToAtributosRelacion (global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario estiloCampoFormularioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario>(estiloCampoFormularioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of EstiloCampoFormulario not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region AtributosRelacionTieneEstiloCampoFormulario instance accessors
-		
-		/// <summary>
-		/// Get any AtributosRelacionTieneEstiloCampoFormulario links between a given AtributosRelacion and a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one AtributosRelacionTieneEstiloCampoFormulario link between a given AtributosRelacionand a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
-	/// DomainRelationship ClavePrimariaTieneEstiloCampoFormulario
-	/// Descripción de
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario
-	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
-	[global::System.CLSCompliant(true)]
-	[DslModeling::DomainRelationship(IsEmbedding=true)]
-	[DslModeling::DomainObjectId("35b48d51-7c4e-4fdf-ae13-6e931162a985")]
-	public partial class ClavePrimariaTieneEstiloCampoFormulario : DslModeling::ElementLink
-	{
-		#region Constructors, domain class Id
-		
-		/// <summary>
-		/// ClavePrimariaTieneEstiloCampoFormulario domain class Id.
-		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x35b48d51, 0x7c4e, 0x4fdf, 0xae, 0x13, 0x6e, 0x93, 0x11, 0x62, 0xa9, 0x85);
-	
-				
-		/// <summary>
-		/// Constructor
-		/// Creates a ClavePrimariaTieneEstiloCampoFormulario link in the same Partition as the given ClavePrimaria
-		/// </summary>
-		/// <param name="source">ClavePrimaria to use as the source of the relationship.</param>
-		/// <param name="target">EstiloCampoFormulario to use as the target of the relationship.</param>
-		public ClavePrimariaTieneEstiloCampoFormulario(ClavePrimaria source, EstiloCampoFormulario target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId, source), new DslModeling::RoleAssignment(ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, target)}, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public ClavePrimariaTieneEstiloCampoFormulario(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="store">Store where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public ClavePrimariaTieneEstiloCampoFormulario(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public ClavePrimariaTieneEstiloCampoFormulario(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
-			: base(partition, roleAssignments, null)
-		{
-		}
-		
-		/// <summary>
-		/// Constructor
-		/// </summary>
-		/// <param name="partition">Partition where new link is to be created.</param>
-		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public ClavePrimariaTieneEstiloCampoFormulario(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
-			: base(partition, roleAssignments, propertyAssignments)
-		{
-		}
-		#endregion
-		#region ClavePrimaria domain role code
-		
-		/// <summary>
-		/// ClavePrimaria domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid ClavePrimariaDomainRoleId = new global::System.Guid(0x6f3f4442, 0x738e, 0x433a, 0xbc, 0xd2, 0x82, 0xeb, 0xe6, 0xf8, 0xb0, 0xf8);
-		
-		/// <summary>
-		/// DomainRole ClavePrimaria
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimaria
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "EstiloCampoFormulario", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/ClavePrimaria.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.PropagatesCopyToLinkAndOppositeRolePlayer, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("6f3f4442-738e-433a-bcd2-82ebe6f8b0f8")]
-		public virtual ClavePrimaria ClavePrimaria
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (ClavePrimaria)DslModeling::DomainRoleInfo.GetRolePlayer(this, ClavePrimariaDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, ClavePrimariaDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access ClavePrimaria of a EstiloCampoFormulario
-		/// <summary>
-		/// Gets ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static ClavePrimaria GetClavePrimaria(EstiloCampoFormulario element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, EstiloCampoFormularioDomainRoleId) as ClavePrimaria;
-		}
-		
-		/// <summary>
-		/// Sets ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetClavePrimaria(EstiloCampoFormulario element, ClavePrimaria newClavePrimaria)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, EstiloCampoFormularioDomainRoleId, newClavePrimaria);
-		}
-		#endregion
-		#region EstiloCampoFormulario domain role code
-		
-		/// <summary>
-		/// EstiloCampoFormulario domain role Id.
-		/// </summary>
-		public static readonly global::System.Guid EstiloCampoFormularioDomainRoleId = new global::System.Guid(0x31ca0e34, 0xab8c, 0x4c13, 0x87, 0xbc, 0x5d, 0xbc, 0x00, 0xff, 0xeb, 0xb0);
-		
-		/// <summary>
-		/// DomainRole EstiloCampoFormulario
-		/// Descripción de
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormulario
-		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "ClavePrimaria", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario/EstiloCampoFormulario.PropertyDisplayName", PropagatesDelete = true,  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
-		[DslModeling::DomainObjectId("31ca0e34-ab8c-4c13-87bc-5dbc00ffebb0")]
-		public virtual EstiloCampoFormulario EstiloCampoFormulario
-		{
-			[global::System.Diagnostics.DebuggerStepThrough]
-			get
-			{
-				return (EstiloCampoFormulario)DslModeling::DomainRoleInfo.GetRolePlayer(this, EstiloCampoFormularioDomainRoleId);
-			}
-			[global::System.Diagnostics.DebuggerStepThrough]
-			set
-			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, EstiloCampoFormularioDomainRoleId, value);
-			}
-		}
-				
-		#endregion
-		#region Static methods to access EstiloCampoFormulario of a ClavePrimaria
-		/// <summary>
-		/// Gets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static EstiloCampoFormulario GetEstiloCampoFormulario(ClavePrimaria element)
-		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, ClavePrimariaDomainRoleId) as EstiloCampoFormulario;
-		}
-		
-		/// <summary>
-		/// Sets EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetEstiloCampoFormulario(ClavePrimaria element, EstiloCampoFormulario newEstiloCampoFormulario)
-		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, ClavePrimariaDomainRoleId, newEstiloCampoFormulario);
-		}
-		#endregion
-		#region ClavePrimaria link accessor
-		/// <summary>
-		/// Get the ClavePrimariaTieneEstiloCampoFormulario link to a ClavePrimaria.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario GetLinkToEstiloCampoFormulario (global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria clavePrimariaInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario>(clavePrimariaInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of ClavePrimaria not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region EstiloCampoFormulario link accessor
-		/// <summary>
-		/// Get the ClavePrimariaTieneEstiloCampoFormulario link to a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario GetLinkToClavePrimaria (global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario estiloCampoFormularioInstance)
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario>(estiloCampoFormularioInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of EstiloCampoFormulario not obeyed.");
-			if ( links.Count == 0 )
-			{
-				return null;
-			}
-			else
-			{
-				return links[0];
-			}
-		}
-		#endregion
-		#region ClavePrimariaTieneEstiloCampoFormulario instance accessors
-		
-		/// <summary>
-		/// Get any ClavePrimariaTieneEstiloCampoFormulario links between a given ClavePrimaria and a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					outLinks.Add(link);
-				}
-			}
-			return outLinks.AsReadOnly();
-		}
-		/// <summary>
-		/// Get the one ClavePrimariaTieneEstiloCampoFormulario link between a given ClavePrimariaand a EstiloCampoFormulario.
-		/// </summary>
-		[global::System.Diagnostics.DebuggerStepThrough]
-		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario target )
-		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario link in links )
-			{
-				if ( target.Equals(link.EstiloCampoFormulario) )
-				{
-					return link;
-				}
-			}
-			return null;
-		}
-		
-		#endregion
-	}
-}
-namespace UPM_IPS.MATAAPCMR_ProyectoIPS
-{
-	/// <summary>
 	/// DomainRelationship EntidadReferencesRelacionBinaria
 	/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria
 	/// </summary>
@@ -2914,33 +1088,33 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 {
 	/// <summary>
-	/// DomainRelationship EntidadReferencesAtributoEntidad
-	/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad
+	/// DomainRelationship EntidadReferencesAtributo
+	/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo
 	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainRelationship()]
 	[DslModeling::DomainObjectId("2729d77d-5192-4d25-8f1c-7c7dff632692")]
-	public partial class EntidadReferencesAtributoEntidad : DslModeling::ElementLink
+	public partial class EntidadReferencesAtributo : DslModeling::ElementLink
 	{
 		#region Constructors, domain class Id
 		
 		/// <summary>
-		/// EntidadReferencesAtributoEntidad domain class Id.
+		/// EntidadReferencesAtributo domain class Id.
 		/// </summary>
 		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0x2729d77d, 0x5192, 0x4d25, 0x8f, 0x1c, 0x7c, 0x7d, 0xff, 0x63, 0x26, 0x92);
 	
 				
 		/// <summary>
 		/// Constructor
-		/// Creates a EntidadReferencesAtributoEntidad link in the same Partition as the given Entidad
+		/// Creates a EntidadReferencesAtributo link in the same Partition as the given Entidad
 		/// </summary>
 		/// <param name="source">Entidad to use as the source of the relationship.</param>
-		/// <param name="target">AtributoEntidad to use as the target of the relationship.</param>
-		public EntidadReferencesAtributoEntidad(Entidad source, AtributoEntidad target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(EntidadReferencesAtributoEntidad.EntidadDomainRoleId, source), new DslModeling::RoleAssignment(EntidadReferencesAtributoEntidad.AtributoEntidadDomainRoleId, target)}, null)
+		/// <param name="target">Atributo to use as the target of the relationship.</param>
+		public EntidadReferencesAtributo(Entidad source, Atributo target)
+			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(EntidadReferencesAtributo.EntidadDomainRoleId, source), new DslModeling::RoleAssignment(EntidadReferencesAtributo.AtributoDomainRoleId, target)}, null)
 		{
 		}
 		
@@ -2949,7 +1123,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		/// <param name="store">Store where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public EntidadReferencesAtributoEntidad(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
+		public EntidadReferencesAtributo(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
 			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
 		{
 		}
@@ -2960,7 +1134,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <param name="store">Store where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
 		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public EntidadReferencesAtributoEntidad(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
+		public EntidadReferencesAtributo(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
 			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
 		{
 		}
@@ -2970,7 +1144,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		/// <param name="partition">Partition where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public EntidadReferencesAtributoEntidad(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
+		public EntidadReferencesAtributo(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
 			: base(partition, roleAssignments, null)
 		{
 		}
@@ -2981,7 +1155,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <param name="partition">Partition where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
 		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public EntidadReferencesAtributoEntidad(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
+		public EntidadReferencesAtributo(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
 			: base(partition, roleAssignments, propertyAssignments)
 		{
 		}
@@ -2995,12 +1169,11 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		
 		/// <summary>
 		/// DomainRole Entidad
-		/// Description for
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Entidad
+		/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Entidad
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "AtributoEntidad", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/Entidad.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroMany)]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "Atributo", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Entidad.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroMany)]
 		[DslModeling::DomainObjectId("cafe8093-1540-419a-9f73-f1850aef34e4")]
 		public virtual Entidad Entidad
 		{
@@ -3017,15 +1190,15 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 				
 		#endregion
-		#region Static methods to access Entidad of a AtributoEntidad
+		#region Static methods to access Entidad of a Atributo
 		/// <summary>
 		/// Gets Entidad.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static Entidad GetEntidad(AtributoEntidad element)
+		public static Entidad GetEntidad(Atributo element)
 		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributoEntidadDomainRoleId) as Entidad;
+			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributoDomainRoleId) as Entidad;
 		}
 		
 		/// <summary>
@@ -3033,74 +1206,73 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetEntidad(AtributoEntidad element, Entidad newEntidad)
+		public static void SetEntidad(Atributo element, Entidad newEntidad)
 		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributoEntidadDomainRoleId, newEntidad);
+			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributoDomainRoleId, newEntidad);
 		}
 		#endregion
-		#region AtributoEntidad domain role code
+		#region Atributo domain role code
 		
 		/// <summary>
-		/// AtributoEntidad domain role Id.
+		/// Atributo domain role Id.
 		/// </summary>
-		public static readonly global::System.Guid AtributoEntidadDomainRoleId = new global::System.Guid(0x9df500ef, 0xf81b, 0x44dc, 0x9b, 0x5d, 0x2b, 0x56, 0xbd, 0x40, 0xf4, 0xc0);
+		public static readonly global::System.Guid AtributoDomainRoleId = new global::System.Guid(0x9df500ef, 0xf81b, 0x44dc, 0x9b, 0x5d, 0x2b, 0x56, 0xbd, 0x40, 0xf4, 0xc0);
 		
 		/// <summary>
-		/// DomainRole AtributoEntidad
-		/// Description for
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidad
+		/// DomainRole Atributo
+		/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Atributo
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "Entidad", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad/AtributoEntidad.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.One)]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "Entidad", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo/Atributo.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
 		[DslModeling::DomainObjectId("9df500ef-f81b-44dc-9b5d-2b56bd40f4c0")]
-		public virtual AtributoEntidad AtributoEntidad
+		public virtual Atributo Atributo
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return (AtributoEntidad)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributoEntidadDomainRoleId);
+				return (Atributo)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributoDomainRoleId);
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributoEntidadDomainRoleId, value);
+				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributoDomainRoleId, value);
 			}
 		}
 				
 		#endregion
-		#region Static methods to access AtributoEntidad of a Entidad
+		#region Static methods to access Atributo of a Entidad
 		/// <summary>
-		/// Gets a list of AtributoEntidad.
+		/// Gets a list of Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static DslModeling::LinkedElementCollection<AtributoEntidad> GetAtributoEntidad(Entidad element)
+		public static DslModeling::LinkedElementCollection<Atributo> GetAtributo(Entidad element)
 		{
-			return GetRoleCollection<DslModeling::LinkedElementCollection<AtributoEntidad>, AtributoEntidad>(element, EntidadDomainRoleId);
+			return GetRoleCollection<DslModeling::LinkedElementCollection<Atributo>, Atributo>(element, EntidadDomainRoleId);
 		}
 		#endregion
 		#region Entidad link accessor
 		/// <summary>
-		/// Get the list of EntidadReferencesAtributoEntidad links to a Entidad.
+		/// Get the list of EntidadReferencesAtributo links to a Entidad.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> GetLinksToAtributoEntidad ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad entidadInstance )
+		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> GetLinksToAtributo ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad entidadInstance )
 		{
-			return DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad>(entidadInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.EntidadDomainRoleId);
+			return DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo>(entidadInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.EntidadDomainRoleId);
 		}
 		#endregion
-		#region AtributoEntidad link accessor
+		#region Atributo link accessor
 		/// <summary>
-		/// Get the EntidadReferencesAtributoEntidad link to a AtributoEntidad.
+		/// Get the EntidadReferencesAtributo link to a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad GetLinkToEntidad (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad atributoEntidadInstance)
+		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo GetLinkToEntidad (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo atributoInstance)
 		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad>(atributoEntidadInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidadDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributoEntidad not obeyed.");
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo>(atributoInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.AtributoDomainRoleId);
+			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of Atributo not obeyed.");
 			if ( links.Count == 0 )
 			{
 				return null;
@@ -3111,20 +1283,20 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 		}
 		#endregion
-		#region EntidadReferencesAtributoEntidad instance accessors
+		#region EntidadReferencesAtributo instance accessors
 		
 		/// <summary>
-		/// Get any EntidadReferencesAtributoEntidad links between a given Entidad and a AtributoEntidad.
+		/// Get any EntidadReferencesAtributo links between a given Entidad and a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad target )
+		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo target )
 		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.EntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad link in links )
+			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo>();
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.EntidadDomainRoleId);
+			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo link in links )
 			{
-				if ( target.Equals(link.AtributoEntidad) )
+				if ( target.Equals(link.Atributo) )
 				{
 					outLinks.Add(link);
 				}
@@ -3132,16 +1304,16 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			return outLinks.AsReadOnly();
 		}
 		/// <summary>
-		/// Get the one EntidadReferencesAtributoEntidad link between a given Entidadand a AtributoEntidad.
+		/// Get the one EntidadReferencesAtributo link between a given Entidadand a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad target )
+		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.Entidad source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo target )
 		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.EntidadDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad link in links )
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.EntidadDomainRoleId);
+			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo link in links )
 			{
-				if ( target.Equals(link.AtributoEntidad) )
+				if ( target.Equals(link.Atributo) )
 				{
 					return link;
 				}
@@ -3415,34 +1587,33 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 {
 	/// <summary>
-	/// DomainRelationship RelacionBinariaReferencesAtributosRelacioned
-	/// Description for
-	/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned
+	/// DomainRelationship RelacionBinariaReferencesAtributo
+	/// Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo
 	/// </summary>
-	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+	[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
 	[DslModeling::DomainModelOwner(typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel))]
 	[global::System.CLSCompliant(true)]
 	[DslModeling::DomainRelationship()]
-	[DslModeling::DomainObjectId("a9bba64d-2a71-44bc-8bdc-ae918ade9ddf")]
-	public partial class RelacionBinariaReferencesAtributosRelacioned : DslModeling::ElementLink
+	[DslModeling::DomainObjectId("fa941a90-3e13-48ff-9ec5-38608d17a718")]
+	public partial class RelacionBinariaReferencesAtributo : DslModeling::ElementLink
 	{
 		#region Constructors, domain class Id
 		
 		/// <summary>
-		/// RelacionBinariaReferencesAtributosRelacioned domain class Id.
+		/// RelacionBinariaReferencesAtributo domain class Id.
 		/// </summary>
-		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0xa9bba64d, 0x2a71, 0x44bc, 0x8b, 0xdc, 0xae, 0x91, 0x8a, 0xde, 0x9d, 0xdf);
+		public static readonly new global::System.Guid DomainClassId = new global::System.Guid(0xfa941a90, 0x3e13, 0x48ff, 0x9e, 0xc5, 0x38, 0x60, 0x8d, 0x17, 0xa7, 0x18);
 	
 				
 		/// <summary>
 		/// Constructor
-		/// Creates a RelacionBinariaReferencesAtributosRelacioned link in the same Partition as the given RelacionBinaria
+		/// Creates a RelacionBinariaReferencesAtributo link in the same Partition as the given RelacionBinaria
 		/// </summary>
 		/// <param name="source">RelacionBinaria to use as the source of the relationship.</param>
-		/// <param name="target">AtributosRelacion to use as the target of the relationship.</param>
-		public RelacionBinariaReferencesAtributosRelacioned(RelacionBinaria source, AtributosRelacion target)
-			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId, source), new DslModeling::RoleAssignment(RelacionBinariaReferencesAtributosRelacioned.AtributosRelacionDomainRoleId, target)}, null)
+		/// <param name="target">Atributo to use as the target of the relationship.</param>
+		public RelacionBinariaReferencesAtributo(RelacionBinaria source, Atributo target)
+			: base((source != null ? source.Partition : null), new DslModeling::RoleAssignment[]{new DslModeling::RoleAssignment(RelacionBinariaReferencesAtributo.RelacionBinariaDomainRoleId, source), new DslModeling::RoleAssignment(RelacionBinariaReferencesAtributo.AtributoDomainRoleId, target)}, null)
 		{
 		}
 		
@@ -3451,7 +1622,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		/// <param name="store">Store where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public RelacionBinariaReferencesAtributosRelacioned(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
+		public RelacionBinariaReferencesAtributo(DslModeling::Store store, params DslModeling::RoleAssignment[] roleAssignments)
 			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, null)
 		{
 		}
@@ -3462,7 +1633,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <param name="store">Store where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
 		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public RelacionBinariaReferencesAtributosRelacioned(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
+		public RelacionBinariaReferencesAtributo(DslModeling::Store store, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
 			: base(store != null ? store.DefaultPartitionForClass(DomainClassId) : null, roleAssignments, propertyAssignments)
 		{
 		}
@@ -3472,7 +1643,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		/// <param name="partition">Partition where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
-		public RelacionBinariaReferencesAtributosRelacioned(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
+		public RelacionBinariaReferencesAtributo(DslModeling::Partition partition, params DslModeling::RoleAssignment[] roleAssignments)
 			: base(partition, roleAssignments, null)
 		{
 		}
@@ -3483,7 +1654,7 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <param name="partition">Partition where new link is to be created.</param>
 		/// <param name="roleAssignments">List of relationship role assignments.</param>
 		/// <param name="propertyAssignments">List of properties assignments to set on the new link.</param>
-		public RelacionBinariaReferencesAtributosRelacioned(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
+		public RelacionBinariaReferencesAtributo(DslModeling::Partition partition, DslModeling::RoleAssignment[] roleAssignments, DslModeling::PropertyAssignment[] propertyAssignments)
 			: base(partition, roleAssignments, propertyAssignments)
 		{
 		}
@@ -3493,17 +1664,17 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// <summary>
 		/// RelacionBinaria domain role Id.
 		/// </summary>
-		public static readonly global::System.Guid RelacionBinariaDomainRoleId = new global::System.Guid(0x8da07101, 0xca1c, 0x460c, 0x97, 0x01, 0x04, 0x3d, 0x56, 0xcd, 0xd2, 0xd5);
+		public static readonly global::System.Guid RelacionBinariaDomainRoleId = new global::System.Guid(0x430eee9c, 0x05ef, 0x4ffe, 0xbc, 0xc5, 0x4a, 0x43, 0xc8, 0xb6, 0x2b, 0x27);
 		
 		/// <summary>
 		/// DomainRole RelacionBinaria
 		/// Description for
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinaria
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinaria
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "AtributosRelacioned", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/RelacionBinaria.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroMany)]
-		[DslModeling::DomainObjectId("8da07101-ca1c-460c-9701-043d56cdd2d5")]
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Source, PropertyName = "Atributo", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/RelacionBinaria.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroMany)]
+		[DslModeling::DomainObjectId("430eee9c-05ef-4ffe-bcc5-4a43c8b62b27")]
 		public virtual RelacionBinaria RelacionBinaria
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
@@ -3519,15 +1690,15 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		}
 				
 		#endregion
-		#region Static methods to access RelacionBinaria of a AtributosRelacion
+		#region Static methods to access RelacionBinaria of a Atributo
 		/// <summary>
 		/// Gets RelacionBinaria.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static RelacionBinaria GetRelacionBinaria(AtributosRelacion element)
+		public static RelacionBinaria GetRelacionBinaria(Atributo element)
 		{
-			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributosRelacionDomainRoleId) as RelacionBinaria;
+			return DslModeling::DomainRoleInfo.GetLinkedElement(element, AtributoDomainRoleId) as RelacionBinaria;
 		}
 		
 		/// <summary>
@@ -3535,74 +1706,74 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static void SetRelacionBinaria(AtributosRelacion element, RelacionBinaria newRelacionBinaria)
+		public static void SetRelacionBinaria(Atributo element, RelacionBinaria newRelacionBinaria)
 		{
-			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributosRelacionDomainRoleId, newRelacionBinaria);
+			DslModeling::DomainRoleInfo.SetLinkedElement(element, AtributoDomainRoleId, newRelacionBinaria);
 		}
 		#endregion
-		#region AtributosRelacion domain role code
+		#region Atributo domain role code
 		
 		/// <summary>
-		/// AtributosRelacion domain role Id.
+		/// Atributo domain role Id.
 		/// </summary>
-		public static readonly global::System.Guid AtributosRelacionDomainRoleId = new global::System.Guid(0x05b2f523, 0x954a, 0x4e18, 0xbb, 0x0a, 0x40, 0xb1, 0xa7, 0x8d, 0x3f, 0x98);
+		public static readonly global::System.Guid AtributoDomainRoleId = new global::System.Guid(0x9ed379dc, 0x2f52, 0x45df, 0xaf, 0x50, 0xd5, 0xec, 0x91, 0xa7, 0x27, 0xbd);
 		
 		/// <summary>
-		/// DomainRole AtributosRelacion
+		/// DomainRole Atributo
 		/// Description for
-		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacion
+		/// UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.Atributo
 		/// </summary>
-		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
-		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "RelacionBinaria", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned/AtributosRelacion.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.One)]
-		[DslModeling::DomainObjectId("05b2f523-954a-4e18-bb0a-40b1a78d3f98")]
-		public virtual AtributosRelacion AtributosRelacion
+		[DslDesign::DisplayNameResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.DisplayName", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslDesign::DescriptionResource("UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.Description", typeof(global::UPM_IPS.MATAAPCMR_ProyectoIPS.MATAAPCMR_ProyectoIPSDomainModel), "UPM_IPS.MATAAPCMR_ProyectoIPS.GeneratedCode.DomainModelResx")]
+		[DslModeling::DomainRole(DslModeling::DomainRoleOrder.Target, PropertyName = "RelacionBinaria", PropertyDisplayNameKey="UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo/Atributo.PropertyDisplayName",  PropagatesCopy = DslModeling::PropagatesCopyOption.DoNotPropagateCopy, Multiplicity = DslModeling::Multiplicity.ZeroOne)]
+		[DslModeling::DomainObjectId("9ed379dc-2f52-45df-af50-d5ec91a727bd")]
+		public virtual Atributo Atributo
 		{
 			[global::System.Diagnostics.DebuggerStepThrough]
 			get
 			{
-				return (AtributosRelacion)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributosRelacionDomainRoleId);
+				return (Atributo)DslModeling::DomainRoleInfo.GetRolePlayer(this, AtributoDomainRoleId);
 			}
 			[global::System.Diagnostics.DebuggerStepThrough]
 			set
 			{
-				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributosRelacionDomainRoleId, value);
+				DslModeling::DomainRoleInfo.SetRolePlayer(this, AtributoDomainRoleId, value);
 			}
 		}
 				
 		#endregion
-		#region Static methods to access AtributosRelacioned of a RelacionBinaria
+		#region Static methods to access Atributo of a RelacionBinaria
 		/// <summary>
-		/// Gets a list of AtributosRelacioned.
+		/// Gets a list of Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static DslModeling::LinkedElementCollection<AtributosRelacion> GetAtributosRelacioned(RelacionBinaria element)
+		public static DslModeling::LinkedElementCollection<Atributo> GetAtributo(RelacionBinaria element)
 		{
-			return GetRoleCollection<DslModeling::LinkedElementCollection<AtributosRelacion>, AtributosRelacion>(element, RelacionBinariaDomainRoleId);
+			return GetRoleCollection<DslModeling::LinkedElementCollection<Atributo>, Atributo>(element, RelacionBinariaDomainRoleId);
 		}
 		#endregion
 		#region RelacionBinaria link accessor
 		/// <summary>
-		/// Get the list of RelacionBinariaReferencesAtributosRelacioned links to a RelacionBinaria.
+		/// Get the list of RelacionBinariaReferencesAtributo links to a RelacionBinaria.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> GetLinksToAtributosRelacioned ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria relacionBinariaInstance )
+		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> GetLinksToAtributo ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria relacionBinariaInstance )
 		{
-			return DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned>(relacionBinariaInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId);
+			return DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo>(relacionBinariaInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinariaDomainRoleId);
 		}
 		#endregion
-		#region AtributosRelacion link accessor
+		#region Atributo link accessor
 		/// <summary>
-		/// Get the RelacionBinariaReferencesAtributosRelacioned link to a AtributosRelacion.
+		/// Get the RelacionBinariaReferencesAtributo link to a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned GetLinkToRelacionBinaria (global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion atributosRelacionInstance)
+		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo GetLinkToRelacionBinaria (global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo atributoInstance)
 		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned>(atributosRelacionInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacionDomainRoleId);
-			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of AtributosRelacion not obeyed.");
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo>(atributoInstance, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.AtributoDomainRoleId);
+			global::System.Diagnostics.Debug.Assert(links.Count <= 1, "Multiplicity of Atributo not obeyed.");
 			if ( links.Count == 0 )
 			{
 				return null;
@@ -3613,20 +1784,20 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 		}
 		#endregion
-		#region RelacionBinariaReferencesAtributosRelacioned instance accessors
+		#region RelacionBinariaReferencesAtributo instance accessors
 		
 		/// <summary>
-		/// Get any RelacionBinariaReferencesAtributosRelacioned links between a given RelacionBinaria and a AtributosRelacion.
+		/// Get any RelacionBinariaReferencesAtributo links between a given RelacionBinaria and a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion target )
+		public static global::System.Collections.ObjectModel.ReadOnlyCollection<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> GetLinks( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo target )
 		{
-			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned>();
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned link in links )
+			global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> outLinks = new global::System.Collections.Generic.List<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo>();
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinariaDomainRoleId);
+			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo link in links )
 			{
-				if ( target.Equals(link.AtributosRelacion) )
+				if ( target.Equals(link.Atributo) )
 				{
 					outLinks.Add(link);
 				}
@@ -3634,16 +1805,16 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			return outLinks.AsReadOnly();
 		}
 		/// <summary>
-		/// Get the one RelacionBinariaReferencesAtributosRelacioned link between a given RelacionBinariaand a AtributosRelacion.
+		/// Get the one RelacionBinariaReferencesAtributo link between a given RelacionBinariaand a Atributo.
 		/// </summary>
 		[global::System.Diagnostics.DebuggerStepThrough]
 		[global::System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Design", "CA1011")]
-		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion target )
+		public static global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo GetLink( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo target )
 		{
-			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId);
-			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned link in links )
+			global::System.Collections.Generic.IList<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo> links = DslModeling::DomainRoleInfo.GetElementLinks<global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo>(source, global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinariaDomainRoleId);
+			foreach ( global::UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo link in links )
 			{
-				if ( target.Equals(link.AtributosRelacion) )
+				if ( target.Equals(link.Atributo) )
 				{
 					return link;
 				}

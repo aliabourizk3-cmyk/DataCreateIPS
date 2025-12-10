@@ -12,14 +12,6 @@
       <ElementMergeDirectives>
         <ElementMergeDirective>
           <Index>
-            <DomainClassMoniker Name="EstiloPortalWeb" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-        <ElementMergeDirective>
-          <Index>
             <DomainClassMoniker Name="Figura" />
           </Index>
           <LinkCreationPaths>
@@ -49,24 +41,6 @@
           </Type>
         </DomainProperty>
       </Properties>
-      <ElementMergeDirectives>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>ClavePrimariaTieneRestriccionDominio.RestriccionDominio</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormulario</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-      </ElementMergeDirectives>
     </DomainClass>
     <DomainClass Id="43e7c83b-fbc5-495d-ba21-37267a6e8d74" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria" Name="RelacionBinaria" DisplayName="Relacion Binaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <BaseClass>
@@ -76,152 +50,6 @@
         <DomainProperty Id="2a9a0736-7c51-42e0-9b1c-8b27017833dc" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinaria.Nombre" Name="NombreRelacion" DisplayName="Nombre Relacion">
           <Type>
             <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-    </DomainClass>
-    <DomainClass Id="a8f43674-e47e-4a09-a7af-372a3eb93290" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion" Name="AtributosRelacion" DisplayName="Atributos Relacion" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <BaseClass>
-        <DomainClassMoniker Name="Figura" />
-      </BaseClass>
-      <Properties>
-        <DomainProperty Id="a41a52a5-695c-4142-b5b3-dbc8eb746afe" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Nombre" Name="NombreAtribRel" DisplayName="Nombre Atrib Rel">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="0d8be11a-e66e-43c7-beae-d8dd309f4133" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Tipo Dato" Name="TipoDato" DisplayName="Tipo Dato">
-          <Type>
-            <DomainEnumerationMoniker Name="TipoDatoEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="7bf63022-fe97-4e7b-99a1-6c937495f3e7" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Longitud" Name="Longitud" DisplayName="Longitud">
-          <Type>
-            <ExternalTypeMoniker Name="/System/Int32" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="8042b07b-be55-491a-8778-04f74312250a" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Repetido" Name="EsRepetido" DisplayName="Es Repetido">
-          <Type>
-            <ExternalTypeMoniker Name="/System/Boolean" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="44539262-a1cf-48cc-9ea7-726b3e86dc33" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacion.Es Nulo" Name="EsNulo" DisplayName="Es Nulo">
-          <Type>
-            <ExternalTypeMoniker Name="/System/Boolean" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-      <ElementMergeDirectives>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>AtributosRelacionTieneRestriccionDominio.RestriccionDominio</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormulario</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-      </ElementMergeDirectives>
-    </DomainClass>
-    <DomainClass Id="e7e118d2-8039-4f80-b37e-5d83bb937f0f" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio" Name="RestriccionDominio" DisplayName="Restriccion Dominio" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <Properties>
-        <DomainProperty Id="1c1d1b1e-5068-4a15-950b-542b3d930d69" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Min" Name="ValorMin" DisplayName="Valor Min">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="e271420a-b9cd-4126-9f15-358a14d62983" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valor Max" Name="ValorMax" DisplayName="Valor Max">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="04be0c19-eed9-41cb-a0fa-76aadf7c7b54" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Valores Enumerados" Name="ValoresEnumerados" DisplayName="Valores Enumerados">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="ab965ec4-b27c-41ca-9a06-482a44021b0c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.RestriccionDominio.Tipo Restriccion" Name="TipoRestriccion" DisplayName="Tipo Restriccion">
-          <Type>
-            <DomainEnumerationMoniker Name="TipoRestriccionEnum" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-    </DomainClass>
-    <DomainClass Id="b0b728f4-78f6-4304-affd-3bb96afdfe7c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb" Name="EstiloPortalWeb" DisplayName="Estilo Portal Web" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <Properties>
-        <DomainProperty Id="b6a9bd91-f08e-4aa0-b0e6-177980c544f3" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Alineacion Titulo" Name="AlineacionTitulo" DisplayName="Alineacion Titulo">
-          <Type>
-            <DomainEnumerationMoniker Name="AlineacionEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="f696c5b4-1c1e-4883-af05-48b373ad504c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Titulo Portal" Name="TituloPortal" DisplayName="Titulo Portal">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="6dfa09a5-391b-4484-a364-9cff50e6742f" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Tipo Letra Titulo" Name="TipoLetraTitulo" DisplayName="Tipo Letra Titulo">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="5281e46f-2040-454a-b5d8-6b6b563d6842" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPortalWeb.Color Fondo" Name="ColorFondo" DisplayName="Color Fondo">
-          <Type>
-            <DomainEnumerationMoniker Name="ColorEnum" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-    </DomainClass>
-    <DomainClass Id="0eeb64df-94db-4bfb-bbcf-4f11cbe10655" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb" Name="EstiloPaginaWeb" DisplayName="Estilo Pagina Web" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <Properties>
-        <DomainProperty Id="5d6a0422-64cf-4cbb-86e3-9e6672bbef35" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Color Enum" Name="ColorEnum" DisplayName="Color Enum">
-          <Type>
-            <DomainEnumerationMoniker Name="ColorEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="42dfe8f2-aa9c-4423-8d69-ab88666055c0" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Alineacion" Name="Alineacion" DisplayName="Alineacion">
-          <Type>
-            <DomainEnumerationMoniker Name="AlineacionEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="5f62b98f-758c-457e-8130-2a92550a3a97" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloPaginaWeb.Domain Property3" Name="DomainProperty3" DisplayName="Domain Property3">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-      </Properties>
-    </DomainClass>
-    <DomainClass Id="a722f454-52a2-405a-b758-5aab255a7ce6" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario" Name="EstiloCampoFormulario" DisplayName="Estilo Campo Formulario" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
-      <Properties>
-        <DomainProperty Id="87d71ada-fb8d-4ed1-bd6c-545c24441965" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Color Etiqueta" Name="ColorEtiqueta" DisplayName="Color Etiqueta">
-          <Type>
-            <DomainEnumerationMoniker Name="ColorEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="f06f7ff0-49ac-49b7-a368-9444e5a780f5" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tamano Etiqueta" Name="TamanoEtiqueta" DisplayName="Tamano Etiqueta">
-          <Type>
-            <ExternalTypeMoniker Name="/System/Int32" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="374c3c14-07aa-4ceb-9fd8-e2974bb4e3c2" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Tipo Letra Etiqueta" Name="TipoLetraEtiqueta" DisplayName="Tipo Letra Etiqueta">
-          <Type>
-            <ExternalTypeMoniker Name="/System/String" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="28e6e78a-1c67-496c-8894-53c93b970eb1" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Alineacion Etiqueta" Name="AlineacionEtiqueta" DisplayName="Alineacion Etiqueta">
-          <Type>
-            <DomainEnumerationMoniker Name="AlineacionEnum" />
-          </Type>
-        </DomainProperty>
-        <DomainProperty Id="7e1e19dc-4e0b-4147-bed8-3613ea47342e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.EstiloCampoFormulario.Formato Campo" Name="FormatoCampo" DisplayName="Formato Campo">
-          <Type>
-            <DomainEnumerationMoniker Name="FromatoCampoEnum" />
           </Type>
         </DomainProperty>
       </Properties>
@@ -238,12 +66,12 @@
         </DomainProperty>
       </Properties>
     </DomainClass>
-    <DomainClass Id="46a825cb-7554-4fda-b643-c2e82e5c6cec" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad" Name="AtributoEntidad" DisplayName="Atributo Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+    <DomainClass Id="46a825cb-7554-4fda-b643-c2e82e5c6cec" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad" Name="Atributo" DisplayName="Atributo" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <BaseClass>
         <DomainClassMoniker Name="Figura" />
       </BaseClass>
       <Properties>
-        <DomainProperty Id="f9de8645-0856-4cd1-80d5-9ddbd561fc6e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Nombre" Name="NombreAtribEnt" DisplayName="Nombre Atrib Ent">
+        <DomainProperty Id="f9de8645-0856-4cd1-80d5-9ddbd561fc6e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidad.Nombre" Name="NombreAtributo" DisplayName="Nombre Atributo">
           <Type>
             <ExternalTypeMoniker Name="/System/String" />
           </Type>
@@ -268,25 +96,12 @@
             <ExternalTypeMoniker Name="/System/Boolean" />
           </Type>
         </DomainProperty>
+        <DomainProperty Id="af94016f-f6d3-4dd0-a10d-79efce5e75e7" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Atributo.Nombre Tipo" Name="NombreTipo" DisplayName="Nombre Tipo" Kind="Calculated" IsBrowsable="false" IsUIReadOnly="true">
+          <Type>
+            <ExternalTypeMoniker Name="/System/String" />
+          </Type>
+        </DomainProperty>
       </Properties>
-      <ElementMergeDirectives>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>AtributoEntidadTieneRestriccionDominio.RestriccionDominio</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-        <ElementMergeDirective>
-          <Index>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </Index>
-          <LinkCreationPaths>
-            <DomainPath>AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormulario</DomainPath>
-          </LinkCreationPaths>
-        </ElementMergeDirective>
-      </ElementMergeDirectives>
     </DomainClass>
     <DomainClass Id="90e82d6d-2953-4d89-a34e-201dcc81beda" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.Figura" Name="Figura" DisplayName="Figura" InheritanceModifier="Abstract" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <Properties>
@@ -299,118 +114,6 @@
     </DomainClass>
   </Classes>
   <Relationships>
-    <DomainRelationship Id="1264ded3-4f63-4c02-a50e-03a01b6d0b80" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb" Name="DERAWebBDModelTieneEstiloPortalWeb" DisplayName="DERAWeb BDModel Tiene Estilo Portal Web" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="526ac985-4470-44b3-963b-ffc4b940f56f" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModel" Name="DERAWebBDModel" DisplayName="DERAWeb BDModel" PropertyName="EstiloPortalWeb" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Estilo Portal Web">
-          <RolePlayer>
-            <DomainClassMoniker Name="DERAWebBDModel" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="785bc8d2-5b99-4e2e-8262-797d3c201b46" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWeb" Name="EstiloPortalWeb" DisplayName="Estilo Portal Web" PropertyName="DERAWebBDModel" Multiplicity="One" PropagatesDelete="true" PropertyDisplayName="DERAWeb BDModel">
-          <RolePlayer>
-            <DomainClassMoniker Name="EstiloPortalWeb" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="a6fba25a-6052-4f35-b128-f5b9547affdf" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio" Name="AtributoEntidadTieneRestriccionDominio" DisplayName="Atributo Entidad Tiene Restriccion Dominio" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="1c2c4819-3373-4171-ad16-065254640d48" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.AtributoEntidad" Name="AtributoEntidad" DisplayName="Atributo Entidad" PropertyName="RestriccionDominio" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Restriccion Dominio">
-          <RolePlayer>
-            <DomainClassMoniker Name="AtributoEntidad" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="b08dfa30-608f-4ee7-811e-e23a1b8df55a" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.RestriccionDominio" Name="RestriccionDominio" DisplayName="Restriccion Dominio" PropertyName="AtributoEntidad" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Atributo Entidad">
-          <RolePlayer>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="49c815ee-44c2-4943-876e-2d6e6c05f77e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio" Name="AtributosRelacionTieneRestriccionDominio" DisplayName="Atributos Relacion Tiene Restriccion Dominio" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="ef4087d2-44c9-4f96-b249-56539a624b6c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.AtributosRelacion" Name="AtributosRelacion" DisplayName="Atributos Relacion" PropertyName="RestriccionDominio" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Restriccion Dominio">
-          <RolePlayer>
-            <DomainClassMoniker Name="AtributosRelacion" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="735fdac6-c0d0-4685-b6ed-2e66d8c46e0f" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.RestriccionDominio" Name="RestriccionDominio" DisplayName="Restriccion Dominio" PropertyName="AtributosRelacion" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Atributos Relacion">
-          <RolePlayer>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="ecf99cf0-b639-4c8e-adef-d2eb76a81a6a" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio" Name="ClavePrimariaTieneRestriccionDominio" DisplayName="Clave Primaria Tiene Restriccion Dominio" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="af320559-c109-4004-a73e-1868ec35dcfe" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.ClavePrimaria" Name="ClavePrimaria" DisplayName="Clave Primaria" PropertyName="RestriccionDominio" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Restriccion Dominio">
-          <RolePlayer>
-            <DomainClassMoniker Name="ClavePrimaria" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="1a587c21-acb9-48bf-b2d9-8b18e3ad8f2c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.RestriccionDominio" Name="RestriccionDominio" DisplayName="Restriccion Dominio" PropertyName="ClavePrimaria" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Clave Primaria">
-          <RolePlayer>
-            <DomainClassMoniker Name="RestriccionDominio" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="28ec8d45-a6d1-4c41-970f-f38e3e21a715" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario" Name="AtributoEntidadTieneEstiloCampoFormulario" DisplayName="Atributo Entidad Tiene Estilo Campo Formulario" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="0c5d441a-873f-479a-8e29-2ae165c9eb49" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidad" Name="AtributoEntidad" DisplayName="Atributo Entidad" PropertyName="EstiloCampoFormulario" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Estilo Campo Formulario">
-          <RolePlayer>
-            <DomainClassMoniker Name="AtributoEntidad" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="f26a513a-8a42-4f58-a5a7-84bac1ac587e" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormulario" Name="EstiloCampoFormulario" DisplayName="Estilo Campo Formulario" PropertyName="AtributoEntidad" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Atributo Entidad">
-          <RolePlayer>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="311c5587-35cb-4fd3-9f7b-4c43ab5906f6" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario" Name="AtributosRelacionTieneEstiloCampoFormulario" DisplayName="Atributos Relacion Tiene Estilo Campo Formulario" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="3b10f709-c38a-4dd9-8248-248064813d1c" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacion" Name="AtributosRelacion" DisplayName="Atributos Relacion" PropertyName="EstiloCampoFormulario" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Estilo Campo Formulario">
-          <RolePlayer>
-            <DomainClassMoniker Name="AtributosRelacion" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="22a08719-e7d9-47a1-9364-62eaa6f67bad" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormulario" Name="EstiloCampoFormulario" DisplayName="Estilo Campo Formulario" PropertyName="AtributosRelacion" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Atributos Relacion">
-          <RolePlayer>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
-    <DomainRelationship Id="35b48d51-7c4e-4fdf-ae13-6e931162a985" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario" Name="ClavePrimariaTieneEstiloCampoFormulario" DisplayName="Clave Primaria Tiene Estilo Campo Formulario" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" IsEmbedding="true">
-      <Source>
-        <DomainRole Id="6f3f4442-738e-433a-bcd2-82ebe6f8b0f8" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.ClavePrimaria" Name="ClavePrimaria" DisplayName="Clave Primaria" PropertyName="EstiloCampoFormulario" Multiplicity="ZeroOne" PropagatesCopy="PropagatesCopyToLinkAndOppositeRolePlayer" PropertyDisplayName="Estilo Campo Formulario">
-          <RolePlayer>
-            <DomainClassMoniker Name="ClavePrimaria" />
-          </RolePlayer>
-        </DomainRole>
-      </Source>
-      <Target>
-        <DomainRole Id="31ca0e34-ab8c-4c13-87bc-5dbc00ffebb0" Description="Descripción de UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormulario" Name="EstiloCampoFormulario" DisplayName="Estilo Campo Formulario" PropertyName="ClavePrimaria" Multiplicity="ZeroOne" PropagatesDelete="true" PropertyDisplayName="Clave Primaria">
-          <RolePlayer>
-            <DomainClassMoniker Name="EstiloCampoFormulario" />
-          </RolePlayer>
-        </DomainRole>
-      </Target>
-    </DomainRelationship>
     <DomainRelationship Id="18059a7f-19c8-4842-b2f3-5d1a6ec7f08a" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria" Name="EntidadReferencesRelacionBinaria" DisplayName="Entidad References Relacion Binaria" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <Properties>
         <DomainProperty Id="d0209693-4db6-425e-a76b-71ee3716a55c" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesRelacionBinaria.Cardinalidad Arriba" Name="cardinalidadArriba" DisplayName="Cardinalidad Arriba" DefaultValue="0..N">
@@ -483,18 +186,18 @@
         </DomainRole>
       </Target>
     </DomainRelationship>
-    <DomainRelationship Id="2729d77d-5192-4d25-8f1c-7c7dff632692" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad" Name="EntidadReferencesAtributoEntidad" DisplayName="Entidad References Atributo Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+    <DomainRelationship Id="2729d77d-5192-4d25-8f1c-7c7dff632692" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo" Name="EntidadReferencesAtributo" DisplayName="Entidad References Atributo" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <Source>
-        <DomainRole Id="cafe8093-1540-419a-9f73-f1850aef34e4" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="AtributoEntidad" PropertyDisplayName="Atributo Entidad">
+        <DomainRole Id="cafe8093-1540-419a-9f73-f1850aef34e4" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Entidad" Name="Entidad" DisplayName="Entidad" PropertyName="Atributo" PropertyDisplayName="Atributo">
           <RolePlayer>
             <DomainClassMoniker Name="Entidad" />
           </RolePlayer>
         </DomainRole>
       </Source>
       <Target>
-        <DomainRole Id="9df500ef-f81b-44dc-9b5d-2b56bd40f4c0" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributoEntidad.AtributoEntidad" Name="AtributoEntidad" DisplayName="Atributo Entidad" PropertyName="Entidad" Multiplicity="One" PropertyDisplayName="Entidad">
+        <DomainRole Id="9df500ef-f81b-44dc-9b5d-2b56bd40f4c0" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.EntidadReferencesAtributo.Atributo" Name="Atributo" DisplayName="Atributo" PropertyName="Entidad" Multiplicity="ZeroOne" PropertyDisplayName="Entidad">
           <RolePlayer>
-            <DomainClassMoniker Name="AtributoEntidad" />
+            <DomainClassMoniker Name="Atributo" />
           </RolePlayer>
         </DomainRole>
       </Target>
@@ -515,18 +218,18 @@
         </DomainRole>
       </Target>
     </DomainRelationship>
-    <DomainRelationship Id="a9bba64d-2a71-44bc-8bdc-ae918ade9ddf" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned" Name="RelacionBinariaReferencesAtributosRelacioned" DisplayName="Relacion Binaria References Atributos Relacioned" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
+    <DomainRelationship Id="fa941a90-3e13-48ff-9ec5-38608d17a718" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo" Name="RelacionBinariaReferencesAtributo" DisplayName="Relacion Binaria References Atributo" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS">
       <Source>
-        <DomainRole Id="8da07101-ca1c-460c-9701-043d56cdd2d5" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.RelacionBinaria" Name="RelacionBinaria" DisplayName="Relacion Binaria" PropertyName="AtributosRelacioned" PropertyDisplayName="Atributos Relacioned">
+        <DomainRole Id="430eee9c-05ef-4ffe-bcc5-4a43c8b62b27" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.RelacionBinaria" Name="RelacionBinaria" DisplayName="Relacion Binaria" PropertyName="Atributo" PropertyDisplayName="Atributo">
           <RolePlayer>
             <DomainClassMoniker Name="RelacionBinaria" />
           </RolePlayer>
         </DomainRole>
       </Source>
       <Target>
-        <DomainRole Id="05b2f523-954a-4e18-bb0a-40b1a78d3f98" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributosRelacioned.AtributosRelacion" Name="AtributosRelacion" DisplayName="Atributos Relacion" PropertyName="RelacionBinaria" Multiplicity="One" PropertyDisplayName="Relacion Binaria">
+        <DomainRole Id="9ed379dc-2f52-45df-af50-d5ec91a727bd" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.RelacionBinariaReferencesAtributo.Atributo" Name="Atributo" DisplayName="Atributo" PropertyName="RelacionBinaria" Multiplicity="ZeroOne" PropertyDisplayName="Relacion Binaria">
           <RolePlayer>
-            <DomainClassMoniker Name="AtributosRelacion" />
+            <DomainClassMoniker Name="Atributo" />
           </RolePlayer>
         </DomainRole>
       </Target>
@@ -602,11 +305,6 @@
         <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
       </ShapeHasDecorators>
     </ImageShape>
-    <GeometryShape Id="8c1a2416-9256-4a36-a12a-69264fcb3533" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaAtributoRel" Name="MetaforaAtributoRel" DisplayName="Metafora Atributo Rel" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Atributo Rel" InitialHeight="1" Geometry="Ellipse">
-      <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
-        <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
-      </ShapeHasDecorators>
-    </GeometryShape>
     <GeometryShape Id="660dcfa4-ab29-45cd-a840-3c397d3b161a" Description="Description for UPM_IPS.MATAAPCMR_ProyectoIPS.MetaforaEntidad" Name="MetaforaEntidad" DisplayName="Metafora Entidad" Namespace="UPM_IPS.MATAAPCMR_ProyectoIPS" FixedTooltipText="Metafora Entidad" InitialHeight="1" Geometry="Rectangle">
       <ShapeHasDecorators Position="InnerTopLeft" HorizontalOffset="0" VerticalOffset="0">
         <TextDecorator Name="nombreDec" DisplayName="Nombre Dec" DefaultText="nombreDec" />
@@ -647,9 +345,6 @@
       <XmlClassData TypeName="DERAWebBDModel" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerDERAWebBDModel" ElementName="DERAWebBDModel" MonikerTypeName="MonikerDERAWebBDModel">
         <DomainClassMoniker Name="DERAWebBDModel" />
         <ElementData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="estiloPortalWeb">
-            <DomainRelationshipMoniker Name="DERAWebBDModelTieneEstiloPortalWeb" />
-          </XmlRelationshipData>
           <XmlRelationshipData UseFullForm="true" RoleElementName="figurae">
             <DomainRelationshipMoniker Name="DERAWebBDModelHasFigurae" />
           </XmlRelationshipData>
@@ -670,12 +365,6 @@
           <XmlPropertyData XmlName="longitud">
             <DomainPropertyMoniker Name="ClavePrimaria/Longitud" />
           </XmlPropertyData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="restriccionDominio">
-            <DomainRelationshipMoniker Name="ClavePrimariaTieneRestriccionDominio" />
-          </XmlRelationshipData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="estiloCampoFormulario">
-            <DomainRelationshipMoniker Name="ClavePrimariaTieneEstiloCampoFormulario" />
-          </XmlRelationshipData>
         </ElementData>
       </XmlClassData>
       <XmlClassData TypeName="RelacionBinaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerRelacionBinaria" ElementName="RelacionBinaria" MonikerTypeName="MonikerRelacionBinaria">
@@ -684,103 +373,9 @@
           <XmlPropertyData XmlName="nombreRelacion">
             <DomainPropertyMoniker Name="RelacionBinaria/NombreRelacion" />
           </XmlPropertyData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="atributosRelacioned">
-            <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributosRelacioned" />
+          <XmlRelationshipData UseFullForm="true" RoleElementName="atributo">
+            <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributo" />
           </XmlRelationshipData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="AtributosRelacion" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributosRelacion" ElementName="AtributosRelacion" MonikerTypeName="MonikerAtributosRelacion">
-        <DomainClassMoniker Name="AtributosRelacion" />
-        <ElementData>
-          <XmlPropertyData XmlName="nombreAtribRel">
-            <DomainPropertyMoniker Name="AtributosRelacion/NombreAtribRel" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tipoDato">
-            <DomainPropertyMoniker Name="AtributosRelacion/TipoDato" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="longitud">
-            <DomainPropertyMoniker Name="AtributosRelacion/Longitud" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="esRepetido">
-            <DomainPropertyMoniker Name="AtributosRelacion/EsRepetido" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="esNulo">
-            <DomainPropertyMoniker Name="AtributosRelacion/EsNulo" />
-          </XmlPropertyData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="restriccionDominio">
-            <DomainRelationshipMoniker Name="AtributosRelacionTieneRestriccionDominio" />
-          </XmlRelationshipData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="estiloCampoFormulario">
-            <DomainRelationshipMoniker Name="AtributosRelacionTieneEstiloCampoFormulario" />
-          </XmlRelationshipData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="RestriccionDominio" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerRestriccionDominio" ElementName="RestriccionDominio" MonikerTypeName="MonikerRestriccionDominio">
-        <DomainClassMoniker Name="RestriccionDominio" />
-        <ElementData>
-          <XmlPropertyData XmlName="valorMin">
-            <DomainPropertyMoniker Name="RestriccionDominio/ValorMin" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="valorMax">
-            <DomainPropertyMoniker Name="RestriccionDominio/ValorMax" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="valoresEnumerados">
-            <DomainPropertyMoniker Name="RestriccionDominio/ValoresEnumerados" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tipoRestriccion">
-            <DomainPropertyMoniker Name="RestriccionDominio/TipoRestriccion" />
-          </XmlPropertyData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="EstiloPortalWeb" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerEstiloPortalWeb" ElementName="EstiloPortalWeb" MonikerTypeName="MonikerEstiloPortalWeb">
-        <DomainClassMoniker Name="EstiloPortalWeb" />
-        <ElementData>
-          <XmlPropertyData XmlName="alineacionTitulo">
-            <DomainPropertyMoniker Name="EstiloPortalWeb/AlineacionTitulo" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tituloPortal">
-            <DomainPropertyMoniker Name="EstiloPortalWeb/TituloPortal" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tipoLetraTitulo">
-            <DomainPropertyMoniker Name="EstiloPortalWeb/TipoLetraTitulo" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="colorFondo">
-            <DomainPropertyMoniker Name="EstiloPortalWeb/ColorFondo" />
-          </XmlPropertyData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="EstiloPaginaWeb" MonikerAttributeName="" SerializeId="true" MonikerElementName="EstiloPaginaWebMoniker" ElementName="EstiloPaginaWeb" MonikerTypeName="EstiloPaginaWebMoniker">
-        <DomainClassMoniker Name="EstiloPaginaWeb" />
-        <ElementData>
-          <XmlPropertyData XmlName="colorEnum">
-            <DomainPropertyMoniker Name="EstiloPaginaWeb/ColorEnum" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="alineacion">
-            <DomainPropertyMoniker Name="EstiloPaginaWeb/Alineacion" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="domainProperty3">
-            <DomainPropertyMoniker Name="EstiloPaginaWeb/DomainProperty3" />
-          </XmlPropertyData>
-        </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="EstiloCampoFormulario" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerEstiloCampoFormulario" ElementName="EstiloCampoFormulario" MonikerTypeName="MonikerEstiloCampoFormulario">
-        <DomainClassMoniker Name="EstiloCampoFormulario" />
-        <ElementData>
-          <XmlPropertyData XmlName="colorEtiqueta">
-            <DomainPropertyMoniker Name="EstiloCampoFormulario/ColorEtiqueta" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tamanoEtiqueta">
-            <DomainPropertyMoniker Name="EstiloCampoFormulario/TamanoEtiqueta" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="tipoLetraEtiqueta">
-            <DomainPropertyMoniker Name="EstiloCampoFormulario/TipoLetraEtiqueta" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="alineacionEtiqueta">
-            <DomainPropertyMoniker Name="EstiloCampoFormulario/AlineacionEtiqueta" />
-          </XmlPropertyData>
-          <XmlPropertyData XmlName="formatoCampo">
-            <DomainPropertyMoniker Name="EstiloCampoFormulario/FormatoCampo" />
-          </XmlPropertyData>
         </ElementData>
       </XmlClassData>
       <XmlClassData TypeName="Entidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerEntidad" ElementName="Entidad" MonikerTypeName="MonikerEntidad">
@@ -795,69 +390,42 @@
           <XmlRelationshipData UseFullForm="true" RoleElementName="targetEntidad">
             <DomainRelationshipMoniker Name="EntidadReferencesTargetEntidad" />
           </XmlRelationshipData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="atributoEntidad">
-            <DomainRelationshipMoniker Name="EntidadReferencesAtributoEntidad" />
+          <XmlRelationshipData UseFullForm="true" RoleElementName="atributo">
+            <DomainRelationshipMoniker Name="EntidadReferencesAtributo" />
           </XmlRelationshipData>
           <XmlRelationshipData UseFullForm="true" RoleElementName="clavePrimaria">
             <DomainRelationshipMoniker Name="EntidadReferencesClavePrimaria" />
           </XmlRelationshipData>
         </ElementData>
       </XmlClassData>
-      <XmlClassData TypeName="AtributoEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributoEntidad" ElementName="AtributoEntidad" MonikerTypeName="MonikerAtributoEntidad">
-        <DomainClassMoniker Name="AtributoEntidad" />
+      <XmlClassData TypeName="Atributo" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributoEntidad" ElementName="AtributoEntidad" MonikerTypeName="MonikerAtributoEntidad">
+        <DomainClassMoniker Name="Atributo" />
         <ElementData>
-          <XmlPropertyData XmlName="nombreAtribEnt">
-            <DomainPropertyMoniker Name="AtributoEntidad/NombreAtribEnt" />
+          <XmlPropertyData XmlName="nombreAtributo">
+            <DomainPropertyMoniker Name="Atributo/NombreAtributo" />
           </XmlPropertyData>
           <XmlPropertyData XmlName="longitud">
-            <DomainPropertyMoniker Name="AtributoEntidad/Longitud" />
+            <DomainPropertyMoniker Name="Atributo/Longitud" />
           </XmlPropertyData>
           <XmlPropertyData XmlName="esNulo">
-            <DomainPropertyMoniker Name="AtributoEntidad/EsNulo" />
+            <DomainPropertyMoniker Name="Atributo/EsNulo" />
           </XmlPropertyData>
           <XmlPropertyData XmlName="tipoDato">
-            <DomainPropertyMoniker Name="AtributoEntidad/TipoDato" />
+            <DomainPropertyMoniker Name="Atributo/TipoDato" />
           </XmlPropertyData>
           <XmlPropertyData XmlName="esRepetido">
-            <DomainPropertyMoniker Name="AtributoEntidad/EsRepetido" />
+            <DomainPropertyMoniker Name="Atributo/EsRepetido" />
           </XmlPropertyData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="restriccionDominio">
-            <DomainRelationshipMoniker Name="AtributoEntidadTieneRestriccionDominio" />
-          </XmlRelationshipData>
-          <XmlRelationshipData UseFullForm="true" RoleElementName="estiloCampoFormulario">
-            <DomainRelationshipMoniker Name="AtributoEntidadTieneEstiloCampoFormulario" />
-          </XmlRelationshipData>
+          <XmlPropertyData XmlName="nombreTipo" Representation="Ignore">
+            <DomainPropertyMoniker Name="Atributo/NombreTipo" />
+          </XmlPropertyData>
         </ElementData>
-      </XmlClassData>
-      <XmlClassData TypeName="DERAWebBDModelTieneEstiloPortalWeb" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerDERAWebBDModelTieneEstiloPortalWeb" ElementName="DERAWebBDModelTieneEstiloPortalWeb" MonikerTypeName="MonikerDERAWebBDModelTieneEstiloPortalWeb">
-        <DomainRelationshipMoniker Name="DERAWebBDModelTieneEstiloPortalWeb" />
-      </XmlClassData>
-      <XmlClassData TypeName="AtributoEntidadTieneRestriccionDominio" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributoEntidadTieneRestriccionDominio" ElementName="AtributoEntidadTieneRestriccionDominio" MonikerTypeName="Moniker AtributoEntidadTieneRestriccionDominio">
-        <DomainRelationshipMoniker Name="AtributoEntidadTieneRestriccionDominio" />
-      </XmlClassData>
-      <XmlClassData TypeName="AtributosRelacionTieneRestriccionDominio" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributosRelacionTieneRestriccionDominio" ElementName="AtributosRelacionTieneRestriccionDominio" MonikerTypeName="MonikerAtributosRelacionTieneRestriccionDominio">
-        <DomainRelationshipMoniker Name="AtributosRelacionTieneRestriccionDominio" />
-      </XmlClassData>
-      <XmlClassData TypeName="ClavePrimariaTieneRestriccionDominio" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerClavePrimariaTieneRestriccionDominio" ElementName="ClavePrimariaTieneRestriccionDominio" MonikerTypeName="MonikerClavePrimariaTieneRestriccionDominio">
-        <DomainRelationshipMoniker Name="ClavePrimariaTieneRestriccionDominio" />
-      </XmlClassData>
-      <XmlClassData TypeName="AtributoEntidadTieneEstiloCampoFormulario" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributoEntidadTieneEstiloCampoFormulario" ElementName="AtributoEntidadTieneEstiloCampoFormulario" MonikerTypeName="MonikerAtributoEntidadTieneEstiloCampoFormulario">
-        <DomainRelationshipMoniker Name="AtributoEntidadTieneEstiloCampoFormulario" />
-      </XmlClassData>
-      <XmlClassData TypeName="AtributosRelacionTieneEstiloCampoFormulario" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerAtributosRelacionTieneEstiloCampoFormulario" ElementName="AtributosRelacionTieneEstiloCampoFormulario" MonikerTypeName="MonikerAtributosRelacionTieneEstiloCampoFormulario">
-        <DomainRelationshipMoniker Name="AtributosRelacionTieneEstiloCampoFormulario" />
-      </XmlClassData>
-      <XmlClassData TypeName="ClavePrimariaTieneEstiloCampoFormulario" MonikerAttributeName="" SerializeId="true" MonikerElementName="MonikerClavePrimariaTieneEstiloCampoFormulario" ElementName="ClavePrimariaTieneEstiloCampoFormulario" MonikerTypeName="MonikerClavePrimariaTieneEstiloCampoFormulario">
-        <DomainRelationshipMoniker Name="ClavePrimariaTieneEstiloCampoFormulario" />
       </XmlClassData>
       <XmlClassData TypeName="MetaforaClavePrimaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaClavePrimariaMoniker" ElementName="metaforaClavePrimaria" MonikerTypeName="MetaforaClavePrimariaMoniker">
         <GeometryShapeMoniker Name="MetaforaClavePrimaria" />
       </XmlClassData>
       <XmlClassData TypeName="MetaforaRelBinaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaRelBinariaMoniker" ElementName="metaforaRelBinaria" MonikerTypeName="MetaforaRelBinariaMoniker">
         <ImageShapeMoniker Name="MetaforaRelBinaria" />
-      </XmlClassData>
-      <XmlClassData TypeName="MetaforaAtributoRel" MonikerAttributeName="" SerializeId="true" MonikerElementName="metaforaAtributoRelMoniker" ElementName="metaforaAtributoRel" MonikerTypeName="MetaforaAtributoRelMoniker">
-        <GeometryShapeMoniker Name="MetaforaAtributoRel" />
       </XmlClassData>
       <XmlClassData TypeName="EntidadReferencesRelacionBinaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesRelacionBinariaMoniker" ElementName="entidadReferencesRelacionBinaria" MonikerTypeName="EntidadReferencesRelacionBinariaMoniker">
         <DomainRelationshipMoniker Name="EntidadReferencesRelacionBinaria" />
@@ -913,14 +481,14 @@
       <XmlClassData TypeName="DERAWebBDModelHasFigurae" MonikerAttributeName="" SerializeId="true" MonikerElementName="dERAWebBDModelHasFiguraeMoniker" ElementName="dERAWebBDModelHasFigurae" MonikerTypeName="DERAWebBDModelHasFiguraeMoniker">
         <DomainRelationshipMoniker Name="DERAWebBDModelHasFigurae" />
       </XmlClassData>
-      <XmlClassData TypeName="EntidadReferencesAtributoEntidad" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesAtributoEntidadMoniker" ElementName="entidadReferencesAtributoEntidad" MonikerTypeName="EntidadReferencesAtributoEntidadMoniker">
-        <DomainRelationshipMoniker Name="EntidadReferencesAtributoEntidad" />
+      <XmlClassData TypeName="EntidadReferencesAtributo" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesAtributoMoniker" ElementName="entidadReferencesAtributo" MonikerTypeName="EntidadReferencesAtributoMoniker">
+        <DomainRelationshipMoniker Name="EntidadReferencesAtributo" />
       </XmlClassData>
       <XmlClassData TypeName="EntidadReferencesClavePrimaria" MonikerAttributeName="" SerializeId="true" MonikerElementName="entidadReferencesClavePrimariaMoniker" ElementName="entidadReferencesClavePrimaria" MonikerTypeName="EntidadReferencesClavePrimariaMoniker">
         <DomainRelationshipMoniker Name="EntidadReferencesClavePrimaria" />
       </XmlClassData>
-      <XmlClassData TypeName="RelacionBinariaReferencesAtributosRelacioned" MonikerAttributeName="" SerializeId="true" MonikerElementName="relacionBinariaReferencesAtributosRelacionedMoniker" ElementName="relacionBinariaReferencesAtributosRelacioned" MonikerTypeName="RelacionBinariaReferencesAtributosRelacionedMoniker">
-        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributosRelacioned" />
+      <XmlClassData TypeName="RelacionBinariaReferencesAtributo" MonikerAttributeName="" SerializeId="true" MonikerElementName="relacionBinariaReferencesAtributoMoniker" ElementName="relacionBinariaReferencesAtributo" MonikerTypeName="RelacionBinariaReferencesAtributoMoniker">
+        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributo" />
       </XmlClassData>
     </ClassData>
   </XmlSerializationBehavior>
@@ -964,9 +532,9 @@
         </TargetDirectives>
       </LinkConnectDirective>
     </ConnectionBuilder>
-    <ConnectionBuilder Name="EntidadReferencesAtributoEntidadBuilder">
+    <ConnectionBuilder Name="EntidadReferencesAtributoBuilder">
       <LinkConnectDirective>
-        <DomainRelationshipMoniker Name="EntidadReferencesAtributoEntidad" />
+        <DomainRelationshipMoniker Name="EntidadReferencesAtributo" />
         <SourceDirectives>
           <RolePlayerConnectDirective>
             <AcceptingClass>
@@ -977,7 +545,7 @@
         <TargetDirectives>
           <RolePlayerConnectDirective>
             <AcceptingClass>
-              <DomainClassMoniker Name="AtributoEntidad" />
+              <DomainClassMoniker Name="Atributo" />
             </AcceptingClass>
           </RolePlayerConnectDirective>
         </TargetDirectives>
@@ -1002,9 +570,9 @@
         </TargetDirectives>
       </LinkConnectDirective>
     </ConnectionBuilder>
-    <ConnectionBuilder Name="RelacionBinariaReferencesAtributosRelacionedBuilder">
+    <ConnectionBuilder Name="RelacionBinariaReferencesAtributoBuilder">
       <LinkConnectDirective>
-        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributosRelacioned" />
+        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributo" />
         <SourceDirectives>
           <RolePlayerConnectDirective>
             <AcceptingClass>
@@ -1015,7 +583,7 @@
         <TargetDirectives>
           <RolePlayerConnectDirective>
             <AcceptingClass>
-              <DomainClassMoniker Name="AtributosRelacion" />
+              <DomainClassMoniker Name="Atributo" />
             </AcceptingClass>
           </RolePlayerConnectDirective>
         </TargetDirectives>
@@ -1027,21 +595,6 @@
       <DomainClassMoniker Name="DERAWebBDModel" />
     </Class>
     <ShapeMaps>
-      <ShapeMap>
-        <DomainClassMoniker Name="ClavePrimaria" />
-        <ParentElementPath>
-          <DomainPath>DERAWebBDModelHasFigurae.DERAWebBDModel/!DERAWebBDModel</DomainPath>
-        </ParentElementPath>
-        <DecoratorMap>
-          <TextDecoratorMoniker Name="MetaforaClavePrimaria/nombreDec" />
-          <PropertyDisplayed>
-            <PropertyPath>
-              <DomainPropertyMoniker Name="ClavePrimaria/NombreClavePrimaria" />
-            </PropertyPath>
-          </PropertyDisplayed>
-        </DecoratorMap>
-        <GeometryShapeMoniker Name="MetaforaClavePrimaria" />
-      </ShapeMap>
       <ShapeMap>
         <DomainClassMoniker Name="RelacionBinaria" />
         <ParentElementPath>
@@ -1058,30 +611,7 @@
         <ImageShapeMoniker Name="MetaforaRelBinaria" />
       </ShapeMap>
       <ShapeMap>
-        <DomainClassMoniker Name="AtributosRelacion" />
-        <ParentElementPath>
-          <DomainPath>DERAWebBDModelHasFigurae.DERAWebBDModel/!DERAWebBDModel</DomainPath>
-        </ParentElementPath>
-        <DecoratorMap>
-          <TextDecoratorMoniker Name="MetaforaAtributoRel/nombreDec" />
-          <PropertyDisplayed>
-            <PropertyPath>
-              <DomainPropertyMoniker Name="AtributosRelacion/NombreAtribRel" />
-            </PropertyPath>
-          </PropertyDisplayed>
-        </DecoratorMap>
-        <DecoratorMap>
-          <TextDecoratorMoniker Name="MetaforaClavePrimaria/nombreDec" />
-          <PropertyDisplayed>
-            <PropertyPath>
-              <DomainPropertyMoniker Name="AtributosRelacion/NombreAtribRel" />
-            </PropertyPath>
-          </PropertyDisplayed>
-        </DecoratorMap>
-        <GeometryShapeMoniker Name="MetaforaAtributoRel" />
-      </ShapeMap>
-      <ShapeMap>
-        <DomainClassMoniker Name="AtributoEntidad" />
+        <DomainClassMoniker Name="Atributo" />
         <ParentElementPath>
           <DomainPath>DERAWebBDModelHasFigurae.DERAWebBDModel/!DERAWebBDModel</DomainPath>
         </ParentElementPath>
@@ -1089,7 +619,7 @@
           <TextDecoratorMoniker Name="MetaforaAtributoEnt/nombreDec" />
           <PropertyDisplayed>
             <PropertyPath>
-              <DomainPropertyMoniker Name="AtributoEntidad/NombreAtribEnt" />
+              <DomainPropertyMoniker Name="Atributo/NombreAtributo" />
             </PropertyPath>
           </PropertyDisplayed>
         </DecoratorMap>
@@ -1101,14 +631,38 @@
           <DomainPath>DERAWebBDModelHasFigurae.DERAWebBDModel/!DERAWebBDModel</DomainPath>
         </ParentElementPath>
         <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaClavePrimaria/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="Entidad/NombreEntidad" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <DecoratorMap>
           <TextDecoratorMoniker Name="MetaforaEntidad/nombreDec" />
           <PropertyDisplayed>
             <PropertyPath>
-              <DomainPropertyMoniker Name="Figura/nombreFig" />
+              <DomainPropertyMoniker Name="Entidad/NombreEntidad" />
+              <DomainPath />
             </PropertyPath>
           </PropertyDisplayed>
         </DecoratorMap>
         <GeometryShapeMoniker Name="MetaforaEntidad" />
+      </ShapeMap>
+      <ShapeMap>
+        <DomainClassMoniker Name="ClavePrimaria" />
+        <ParentElementPath>
+          <DomainPath>DERAWebBDModelHasFigurae.DERAWebBDModel/!DERAWebBDModel</DomainPath>
+        </ParentElementPath>
+        <DecoratorMap>
+          <TextDecoratorMoniker Name="MetaforaClavePrimaria/nombreDec" />
+          <PropertyDisplayed>
+            <PropertyPath>
+              <DomainPropertyMoniker Name="ClavePrimaria/NombreClavePrimaria" />
+            </PropertyPath>
+          </PropertyDisplayed>
+        </DecoratorMap>
+        <GeometryShapeMoniker Name="MetaforaClavePrimaria" />
       </ShapeMap>
     </ShapeMaps>
     <ConnectorMaps>
@@ -1137,16 +691,16 @@
         </DecoratorMap>
       </ConnectorMap>
       <ConnectorMap>
-        <ConnectorMoniker Name="RelBinConnector" />
-        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributosRelacioned" />
-      </ConnectorMap>
-      <ConnectorMap>
         <ConnectorMoniker Name="EntAtrConnector" />
-        <DomainRelationshipMoniker Name="EntidadReferencesAtributoEntidad" />
+        <DomainRelationshipMoniker Name="EntidadReferencesAtributo" />
       </ConnectorMap>
       <ConnectorMap>
         <ConnectorMoniker Name="EntClaveConnector" />
         <DomainRelationshipMoniker Name="EntidadReferencesClavePrimaria" />
+      </ConnectorMap>
+      <ConnectorMap>
+        <ConnectorMoniker Name="RelBinConnector" />
+        <DomainRelationshipMoniker Name="RelacionBinariaReferencesAtributo" />
       </ConnectorMap>
     </ConnectorMaps>
   </Diagram>

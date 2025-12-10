@@ -70,27 +70,15 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				typeof(DERAWebBDModel),
 				typeof(ClavePrimaria),
 				typeof(RelacionBinaria),
-				typeof(AtributosRelacion),
-				typeof(RestriccionDominio),
-				typeof(EstiloPortalWeb),
-				typeof(EstiloPaginaWeb),
-				typeof(EstiloCampoFormulario),
 				typeof(Entidad),
-				typeof(AtributoEntidad),
+				typeof(Atributo),
 				typeof(Figura),
-				typeof(DERAWebBDModelTieneEstiloPortalWeb),
-				typeof(AtributoEntidadTieneRestriccionDominio),
-				typeof(AtributosRelacionTieneRestriccionDominio),
-				typeof(ClavePrimariaTieneRestriccionDominio),
-				typeof(AtributoEntidadTieneEstiloCampoFormulario),
-				typeof(AtributosRelacionTieneEstiloCampoFormulario),
-				typeof(ClavePrimariaTieneEstiloCampoFormulario),
 				typeof(EntidadReferencesRelacionBinaria),
 				typeof(EntidadReferencesTargetEntidad),
 				typeof(DERAWebBDModelHasFigurae),
-				typeof(EntidadReferencesAtributoEntidad),
+				typeof(EntidadReferencesAtributo),
 				typeof(EntidadReferencesClavePrimaria),
-				typeof(RelacionBinariaReferencesAtributosRelacioned),
+				typeof(RelacionBinariaReferencesAtributo),
 				typeof(MATAAPCMR_ProyectoIPSDiagram),
 				typeof(RelBinConnector),
 				typeof(EntAtrConnector),
@@ -98,7 +86,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				typeof(EntRelConnector),
 				typeof(EntEntConnector),
 				typeof(MetaforaClavePrimaria),
-				typeof(MetaforaAtributoRel),
 				typeof(MetaforaEntidad),
 				typeof(MetaforaAtributoEnt),
 				typeof(MetaforaRelBinaria),
@@ -121,33 +108,13 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				new DomainMemberInfo(typeof(ClavePrimaria), "TipoDato", ClavePrimaria.TipoDatoDomainPropertyId, typeof(ClavePrimaria.TipoDatoPropertyHandler)),
 				new DomainMemberInfo(typeof(ClavePrimaria), "Longitud", ClavePrimaria.LongitudDomainPropertyId, typeof(ClavePrimaria.LongitudPropertyHandler)),
 				new DomainMemberInfo(typeof(RelacionBinaria), "NombreRelacion", RelacionBinaria.NombreRelacionDomainPropertyId, typeof(RelacionBinaria.NombreRelacionPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributosRelacion), "NombreAtribRel", AtributosRelacion.NombreAtribRelDomainPropertyId, typeof(AtributosRelacion.NombreAtribRelPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributosRelacion), "TipoDato", AtributosRelacion.TipoDatoDomainPropertyId, typeof(AtributosRelacion.TipoDatoPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributosRelacion), "Longitud", AtributosRelacion.LongitudDomainPropertyId, typeof(AtributosRelacion.LongitudPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributosRelacion), "EsRepetido", AtributosRelacion.EsRepetidoDomainPropertyId, typeof(AtributosRelacion.EsRepetidoPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributosRelacion), "EsNulo", AtributosRelacion.EsNuloDomainPropertyId, typeof(AtributosRelacion.EsNuloPropertyHandler)),
-				new DomainMemberInfo(typeof(RestriccionDominio), "ValorMin", RestriccionDominio.ValorMinDomainPropertyId, typeof(RestriccionDominio.ValorMinPropertyHandler)),
-				new DomainMemberInfo(typeof(RestriccionDominio), "ValorMax", RestriccionDominio.ValorMaxDomainPropertyId, typeof(RestriccionDominio.ValorMaxPropertyHandler)),
-				new DomainMemberInfo(typeof(RestriccionDominio), "ValoresEnumerados", RestriccionDominio.ValoresEnumeradosDomainPropertyId, typeof(RestriccionDominio.ValoresEnumeradosPropertyHandler)),
-				new DomainMemberInfo(typeof(RestriccionDominio), "TipoRestriccion", RestriccionDominio.TipoRestriccionDomainPropertyId, typeof(RestriccionDominio.TipoRestriccionPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPortalWeb), "AlineacionTitulo", EstiloPortalWeb.AlineacionTituloDomainPropertyId, typeof(EstiloPortalWeb.AlineacionTituloPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPortalWeb), "TituloPortal", EstiloPortalWeb.TituloPortalDomainPropertyId, typeof(EstiloPortalWeb.TituloPortalPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPortalWeb), "TipoLetraTitulo", EstiloPortalWeb.TipoLetraTituloDomainPropertyId, typeof(EstiloPortalWeb.TipoLetraTituloPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPortalWeb), "ColorFondo", EstiloPortalWeb.ColorFondoDomainPropertyId, typeof(EstiloPortalWeb.ColorFondoPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPaginaWeb), "ColorEnum", EstiloPaginaWeb.ColorEnumDomainPropertyId, typeof(EstiloPaginaWeb.ColorEnumPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPaginaWeb), "Alineacion", EstiloPaginaWeb.AlineacionDomainPropertyId, typeof(EstiloPaginaWeb.AlineacionPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloPaginaWeb), "DomainProperty3", EstiloPaginaWeb.DomainProperty3DomainPropertyId, typeof(EstiloPaginaWeb.DomainProperty3PropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloCampoFormulario), "ColorEtiqueta", EstiloCampoFormulario.ColorEtiquetaDomainPropertyId, typeof(EstiloCampoFormulario.ColorEtiquetaPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloCampoFormulario), "TamanoEtiqueta", EstiloCampoFormulario.TamanoEtiquetaDomainPropertyId, typeof(EstiloCampoFormulario.TamanoEtiquetaPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloCampoFormulario), "TipoLetraEtiqueta", EstiloCampoFormulario.TipoLetraEtiquetaDomainPropertyId, typeof(EstiloCampoFormulario.TipoLetraEtiquetaPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloCampoFormulario), "AlineacionEtiqueta", EstiloCampoFormulario.AlineacionEtiquetaDomainPropertyId, typeof(EstiloCampoFormulario.AlineacionEtiquetaPropertyHandler)),
-				new DomainMemberInfo(typeof(EstiloCampoFormulario), "FormatoCampo", EstiloCampoFormulario.FormatoCampoDomainPropertyId, typeof(EstiloCampoFormulario.FormatoCampoPropertyHandler)),
 				new DomainMemberInfo(typeof(Entidad), "NombreEntidad", Entidad.NombreEntidadDomainPropertyId, typeof(Entidad.NombreEntidadPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributoEntidad), "NombreAtribEnt", AtributoEntidad.NombreAtribEntDomainPropertyId, typeof(AtributoEntidad.NombreAtribEntPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributoEntidad), "Longitud", AtributoEntidad.LongitudDomainPropertyId, typeof(AtributoEntidad.LongitudPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributoEntidad), "EsNulo", AtributoEntidad.EsNuloDomainPropertyId, typeof(AtributoEntidad.EsNuloPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributoEntidad), "TipoDato", AtributoEntidad.TipoDatoDomainPropertyId, typeof(AtributoEntidad.TipoDatoPropertyHandler)),
-				new DomainMemberInfo(typeof(AtributoEntidad), "EsRepetido", AtributoEntidad.EsRepetidoDomainPropertyId, typeof(AtributoEntidad.EsRepetidoPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "NombreAtributo", Atributo.NombreAtributoDomainPropertyId, typeof(Atributo.NombreAtributoPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "Longitud", Atributo.LongitudDomainPropertyId, typeof(Atributo.LongitudPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "EsNulo", Atributo.EsNuloDomainPropertyId, typeof(Atributo.EsNuloPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "TipoDato", Atributo.TipoDatoDomainPropertyId, typeof(Atributo.TipoDatoPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "EsRepetido", Atributo.EsRepetidoDomainPropertyId, typeof(Atributo.EsRepetidoPropertyHandler)),
+				new DomainMemberInfo(typeof(Atributo), "NombreTipo", Atributo.NombreTipoDomainPropertyId, typeof(Atributo.NombreTipoPropertyHandler)),
 				new DomainMemberInfo(typeof(Figura), "nombreFig", Figura.nombreFigDomainPropertyId, typeof(Figura.nombreFigPropertyHandler)),
 				new DomainMemberInfo(typeof(EntidadReferencesRelacionBinaria), "cardinalidadArriba", EntidadReferencesRelacionBinaria.cardinalidadArribaDomainPropertyId, typeof(EntidadReferencesRelacionBinaria.cardinalidadArribaPropertyHandler)),
 				new DomainMemberInfo(typeof(EntidadReferencesTargetEntidad), "cardinalidadOrigin", EntidadReferencesTargetEntidad.cardinalidadOriginDomainPropertyId, typeof(EntidadReferencesTargetEntidad.cardinalidadOriginPropertyHandler)),
@@ -163,32 +130,18 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		{
 			return new DomainRolePlayerInfo[]
 			{
-				new DomainRolePlayerInfo(typeof(DERAWebBDModelTieneEstiloPortalWeb), "DERAWebBDModel", DERAWebBDModelTieneEstiloPortalWeb.DERAWebBDModelDomainRoleId),
-				new DomainRolePlayerInfo(typeof(DERAWebBDModelTieneEstiloPortalWeb), "EstiloPortalWeb", DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWebDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributoEntidadTieneRestriccionDominio), "AtributoEntidad", AtributoEntidadTieneRestriccionDominio.AtributoEntidadDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributoEntidadTieneRestriccionDominio), "RestriccionDominio", AtributoEntidadTieneRestriccionDominio.RestriccionDominioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributosRelacionTieneRestriccionDominio), "AtributosRelacion", AtributosRelacionTieneRestriccionDominio.AtributosRelacionDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributosRelacionTieneRestriccionDominio), "RestriccionDominio", AtributosRelacionTieneRestriccionDominio.RestriccionDominioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneRestriccionDominio), "ClavePrimaria", ClavePrimariaTieneRestriccionDominio.ClavePrimariaDomainRoleId),
-				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneRestriccionDominio), "RestriccionDominio", ClavePrimariaTieneRestriccionDominio.RestriccionDominioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributoEntidadTieneEstiloCampoFormulario), "AtributoEntidad", AtributoEntidadTieneEstiloCampoFormulario.AtributoEntidadDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributoEntidadTieneEstiloCampoFormulario), "EstiloCampoFormulario", AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributosRelacionTieneEstiloCampoFormulario), "AtributosRelacion", AtributosRelacionTieneEstiloCampoFormulario.AtributosRelacionDomainRoleId),
-				new DomainRolePlayerInfo(typeof(AtributosRelacionTieneEstiloCampoFormulario), "EstiloCampoFormulario", AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId),
-				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneEstiloCampoFormulario), "ClavePrimaria", ClavePrimariaTieneEstiloCampoFormulario.ClavePrimariaDomainRoleId),
-				new DomainRolePlayerInfo(typeof(ClavePrimariaTieneEstiloCampoFormulario), "EstiloCampoFormulario", ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesRelacionBinaria), "Entidad", EntidadReferencesRelacionBinaria.EntidadDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesRelacionBinaria), "RelacionBinaria", EntidadReferencesRelacionBinaria.RelacionBinariaDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesTargetEntidad), "SourceEntidad", EntidadReferencesTargetEntidad.SourceEntidadDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesTargetEntidad), "TargetEntidad", EntidadReferencesTargetEntidad.TargetEntidadDomainRoleId),
 				new DomainRolePlayerInfo(typeof(DERAWebBDModelHasFigurae), "DERAWebBDModel", DERAWebBDModelHasFigurae.DERAWebBDModelDomainRoleId),
 				new DomainRolePlayerInfo(typeof(DERAWebBDModelHasFigurae), "Figura", DERAWebBDModelHasFigurae.FiguraDomainRoleId),
-				new DomainRolePlayerInfo(typeof(EntidadReferencesAtributoEntidad), "Entidad", EntidadReferencesAtributoEntidad.EntidadDomainRoleId),
-				new DomainRolePlayerInfo(typeof(EntidadReferencesAtributoEntidad), "AtributoEntidad", EntidadReferencesAtributoEntidad.AtributoEntidadDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesAtributo), "Entidad", EntidadReferencesAtributo.EntidadDomainRoleId),
+				new DomainRolePlayerInfo(typeof(EntidadReferencesAtributo), "Atributo", EntidadReferencesAtributo.AtributoDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesClavePrimaria), "Entidad", EntidadReferencesClavePrimaria.EntidadDomainRoleId),
 				new DomainRolePlayerInfo(typeof(EntidadReferencesClavePrimaria), "ClavePrimaria", EntidadReferencesClavePrimaria.ClavePrimariaDomainRoleId),
-				new DomainRolePlayerInfo(typeof(RelacionBinariaReferencesAtributosRelacioned), "RelacionBinaria", RelacionBinariaReferencesAtributosRelacioned.RelacionBinariaDomainRoleId),
-				new DomainRolePlayerInfo(typeof(RelacionBinariaReferencesAtributosRelacioned), "AtributosRelacion", RelacionBinariaReferencesAtributosRelacioned.AtributosRelacionDomainRoleId),
+				new DomainRolePlayerInfo(typeof(RelacionBinariaReferencesAtributo), "RelacionBinaria", RelacionBinariaReferencesAtributo.RelacionBinariaDomainRoleId),
+				new DomainRolePlayerInfo(typeof(RelacionBinariaReferencesAtributo), "Atributo", RelacionBinariaReferencesAtributo.AtributoDomainRoleId),
 			};
 		}
 		#endregion
@@ -210,28 +163,22 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	
 			if (createElementMap == null)
 			{
-				createElementMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(22);
+				createElementMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(16);
 				createElementMap.Add(typeof(DERAWebBDModel), 0);
 				createElementMap.Add(typeof(ClavePrimaria), 1);
 				createElementMap.Add(typeof(RelacionBinaria), 2);
-				createElementMap.Add(typeof(AtributosRelacion), 3);
-				createElementMap.Add(typeof(RestriccionDominio), 4);
-				createElementMap.Add(typeof(EstiloPortalWeb), 5);
-				createElementMap.Add(typeof(EstiloPaginaWeb), 6);
-				createElementMap.Add(typeof(EstiloCampoFormulario), 7);
-				createElementMap.Add(typeof(Entidad), 8);
-				createElementMap.Add(typeof(AtributoEntidad), 9);
-				createElementMap.Add(typeof(MATAAPCMR_ProyectoIPSDiagram), 10);
-				createElementMap.Add(typeof(RelBinConnector), 11);
-				createElementMap.Add(typeof(EntAtrConnector), 12);
-				createElementMap.Add(typeof(EntClaveConnector), 13);
-				createElementMap.Add(typeof(EntRelConnector), 14);
-				createElementMap.Add(typeof(EntEntConnector), 15);
-				createElementMap.Add(typeof(MetaforaClavePrimaria), 16);
-				createElementMap.Add(typeof(MetaforaAtributoRel), 17);
-				createElementMap.Add(typeof(MetaforaEntidad), 18);
-				createElementMap.Add(typeof(MetaforaAtributoEnt), 19);
-				createElementMap.Add(typeof(MetaforaRelBinaria), 20);
+				createElementMap.Add(typeof(Entidad), 3);
+				createElementMap.Add(typeof(Atributo), 4);
+				createElementMap.Add(typeof(MATAAPCMR_ProyectoIPSDiagram), 5);
+				createElementMap.Add(typeof(RelBinConnector), 6);
+				createElementMap.Add(typeof(EntAtrConnector), 7);
+				createElementMap.Add(typeof(EntClaveConnector), 8);
+				createElementMap.Add(typeof(EntRelConnector), 9);
+				createElementMap.Add(typeof(EntEntConnector), 10);
+				createElementMap.Add(typeof(MetaforaClavePrimaria), 11);
+				createElementMap.Add(typeof(MetaforaEntidad), 12);
+				createElementMap.Add(typeof(MetaforaAtributoEnt), 13);
+				createElementMap.Add(typeof(MetaforaRelBinaria), 14);
 			}
 			int index;
 			if (!createElementMap.TryGetValue(elementType, out index))
@@ -248,24 +195,18 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 				case 0: return new DERAWebBDModel(partition, propertyAssignments);
 				case 1: return new ClavePrimaria(partition, propertyAssignments);
 				case 2: return new RelacionBinaria(partition, propertyAssignments);
-				case 3: return new AtributosRelacion(partition, propertyAssignments);
-				case 4: return new RestriccionDominio(partition, propertyAssignments);
-				case 5: return new EstiloPortalWeb(partition, propertyAssignments);
-				case 6: return new EstiloPaginaWeb(partition, propertyAssignments);
-				case 7: return new EstiloCampoFormulario(partition, propertyAssignments);
-				case 8: return new Entidad(partition, propertyAssignments);
-				case 9: return new AtributoEntidad(partition, propertyAssignments);
-				case 10: return new MATAAPCMR_ProyectoIPSDiagram(partition, propertyAssignments);
-				case 11: return new RelBinConnector(partition, propertyAssignments);
-				case 12: return new EntAtrConnector(partition, propertyAssignments);
-				case 13: return new EntClaveConnector(partition, propertyAssignments);
-				case 14: return new EntRelConnector(partition, propertyAssignments);
-				case 15: return new EntEntConnector(partition, propertyAssignments);
-				case 16: return new MetaforaClavePrimaria(partition, propertyAssignments);
-				case 17: return new MetaforaAtributoRel(partition, propertyAssignments);
-				case 18: return new MetaforaEntidad(partition, propertyAssignments);
-				case 19: return new MetaforaAtributoEnt(partition, propertyAssignments);
-				case 20: return new MetaforaRelBinaria(partition, propertyAssignments);
+				case 3: return new Entidad(partition, propertyAssignments);
+				case 4: return new Atributo(partition, propertyAssignments);
+				case 5: return new MATAAPCMR_ProyectoIPSDiagram(partition, propertyAssignments);
+				case 6: return new RelBinConnector(partition, propertyAssignments);
+				case 7: return new EntAtrConnector(partition, propertyAssignments);
+				case 8: return new EntClaveConnector(partition, propertyAssignments);
+				case 9: return new EntRelConnector(partition, propertyAssignments);
+				case 10: return new EntEntConnector(partition, propertyAssignments);
+				case 11: return new MetaforaClavePrimaria(partition, propertyAssignments);
+				case 12: return new MetaforaEntidad(partition, propertyAssignments);
+				case 13: return new MetaforaAtributoEnt(partition, propertyAssignments);
+				case 14: return new MetaforaRelBinaria(partition, propertyAssignments);
 				default: return null;
 			}
 		}
@@ -288,20 +229,13 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 	
 			if (createElementLinkMap == null)
 			{
-				createElementLinkMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(13);
-				createElementLinkMap.Add(typeof(DERAWebBDModelTieneEstiloPortalWeb), 0);
-				createElementLinkMap.Add(typeof(AtributoEntidadTieneRestriccionDominio), 1);
-				createElementLinkMap.Add(typeof(AtributosRelacionTieneRestriccionDominio), 2);
-				createElementLinkMap.Add(typeof(ClavePrimariaTieneRestriccionDominio), 3);
-				createElementLinkMap.Add(typeof(AtributoEntidadTieneEstiloCampoFormulario), 4);
-				createElementLinkMap.Add(typeof(AtributosRelacionTieneEstiloCampoFormulario), 5);
-				createElementLinkMap.Add(typeof(ClavePrimariaTieneEstiloCampoFormulario), 6);
-				createElementLinkMap.Add(typeof(EntidadReferencesRelacionBinaria), 7);
-				createElementLinkMap.Add(typeof(EntidadReferencesTargetEntidad), 8);
-				createElementLinkMap.Add(typeof(DERAWebBDModelHasFigurae), 9);
-				createElementLinkMap.Add(typeof(EntidadReferencesAtributoEntidad), 10);
-				createElementLinkMap.Add(typeof(EntidadReferencesClavePrimaria), 11);
-				createElementLinkMap.Add(typeof(RelacionBinariaReferencesAtributosRelacioned), 12);
+				createElementLinkMap = new global::System.Collections.Generic.Dictionary<global::System.Type, int>(6);
+				createElementLinkMap.Add(typeof(EntidadReferencesRelacionBinaria), 0);
+				createElementLinkMap.Add(typeof(EntidadReferencesTargetEntidad), 1);
+				createElementLinkMap.Add(typeof(DERAWebBDModelHasFigurae), 2);
+				createElementLinkMap.Add(typeof(EntidadReferencesAtributo), 3);
+				createElementLinkMap.Add(typeof(EntidadReferencesClavePrimaria), 4);
+				createElementLinkMap.Add(typeof(RelacionBinariaReferencesAtributo), 5);
 			}
 			int index;
 			if (!createElementLinkMap.TryGetValue(elementLinkType, out index))
@@ -316,19 +250,12 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 			}
 			switch (index)
 			{
-				case 0: return new DERAWebBDModelTieneEstiloPortalWeb(partition, roleAssignments, propertyAssignments);
-				case 1: return new AtributoEntidadTieneRestriccionDominio(partition, roleAssignments, propertyAssignments);
-				case 2: return new AtributosRelacionTieneRestriccionDominio(partition, roleAssignments, propertyAssignments);
-				case 3: return new ClavePrimariaTieneRestriccionDominio(partition, roleAssignments, propertyAssignments);
-				case 4: return new AtributoEntidadTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
-				case 5: return new AtributosRelacionTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
-				case 6: return new ClavePrimariaTieneEstiloCampoFormulario(partition, roleAssignments, propertyAssignments);
-				case 7: return new EntidadReferencesRelacionBinaria(partition, roleAssignments, propertyAssignments);
-				case 8: return new EntidadReferencesTargetEntidad(partition, roleAssignments, propertyAssignments);
-				case 9: return new DERAWebBDModelHasFigurae(partition, roleAssignments, propertyAssignments);
-				case 10: return new EntidadReferencesAtributoEntidad(partition, roleAssignments, propertyAssignments);
-				case 11: return new EntidadReferencesClavePrimaria(partition, roleAssignments, propertyAssignments);
-				case 12: return new RelacionBinariaReferencesAtributosRelacioned(partition, roleAssignments, propertyAssignments);
+				case 0: return new EntidadReferencesRelacionBinaria(partition, roleAssignments, propertyAssignments);
+				case 1: return new EntidadReferencesTargetEntidad(partition, roleAssignments, propertyAssignments);
+				case 2: return new DERAWebBDModelHasFigurae(partition, roleAssignments, propertyAssignments);
+				case 3: return new EntidadReferencesAtributo(partition, roleAssignments, propertyAssignments);
+				case 4: return new EntidadReferencesClavePrimaria(partition, roleAssignments, propertyAssignments);
+				case 5: return new RelacionBinariaReferencesAtributo(partition, roleAssignments, propertyAssignments);
 				default: return null;
 			}
 		}
@@ -499,13 +426,6 @@ namespace UPM_IPS.MATAAPCMR_ProyectoIPS
 		public MATAAPCMR_ProyectoIPSDeleteClosureBase()
 		{
 			#region Initialize DomainData Table
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelTieneEstiloPortalWeb.EstiloPortalWebDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneRestriccionDominio.RestriccionDominioDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneRestriccionDominio.RestriccionDominioDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneRestriccionDominio.RestriccionDominioDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributoEntidadTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.AtributosRelacionTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, true);
-			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.ClavePrimariaTieneEstiloCampoFormulario.EstiloCampoFormularioDomainRoleId, true);
 			DomainRoles.Add(global::UPM_IPS.MATAAPCMR_ProyectoIPS.DERAWebBDModelHasFigurae.FiguraDomainRoleId, true);
 			#endregion
 		}
